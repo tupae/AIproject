@@ -17,7 +17,7 @@
     "browser": "ELDO Browser (엘도 브라우저)",
     "profile": "Main Profile (메인 프로필)",
     "applies_to": ["antigravity", "metamuse", "pickle"],
-    "note": "세 에이전트 모두 GitHub 웹/동기화 접근 시 반드시 엘도 브라우저의 메인 프로필을 사용"
+    "note": "로컬 안티그래비티는 엘도 브라우저 메인 프로필 + 로컬 Git 사용. 클라우드 에이전트(메타뮤즈/피클)는 공개 GitHub URL 직접 열람 + 채팅 JSON 또는 연결 카드로 제출"
   },
   "platforms": {
     "youtube": {
@@ -27,31 +27,32 @@
       "studio_url": "https://studio.youtube.com"
     },
     "instagram": {
-      "handle": "TODO_INSTAGRAM_HANDLE",
-      "url": "https://www.instagram.com/TODO_INSTAGRAM_HANDLE/"
+      "handle": "@tupae95",
+      "url": "https://www.instagram.com/tupae95/"
     },
     "threads": {
-      "handle": "TODO_THREADS_HANDLE",
-      "url": "https://www.threads.net/@TODO_THREADS_HANDLE"
-    },
-    "linkedin": {
-      "handle": "TODO_LINKEDIN_HANDLE",
-      "url": "https://www.linkedin.com/in/TODO_LINKEDIN_HANDLE/"
-    },
-    "tiktok": {
-      "handle": "TODO_TIKTOK_HANDLE",
-      "url": "https://www.tiktok.com/@TODO_TIKTOK_HANDLE",
-      "studio_url": "https://www.tiktok.com/tiktokstudio"
+      "handle": "@tupae95",
+      "url": "https://www.threads.net/@tupae95"
     },
     "x": {
-      "handle": "TODO_X_HANDLE",
-      "url": "https://x.com/TODO_X_HANDLE",
+      "handle": "@taeungpae",
+      "url": "https://x.com/taeungpae",
       "analytics_url": "https://analytics.x.com"
     },
+    "tiktok": {
+      "handle": "@taeungpae",
+      "url": "https://www.tiktok.com/@taeungpae",
+      "studio_url": "https://www.tiktok.com/tiktokstudio"
+    },
+    "linkedin": {
+      "handle": "taeungpae",
+      "url": "https://www.linkedin.com/in/taeungpae/"
+    },
     "naver_clip": {
-      "handle": "TODO_NAVER_CLIP_HANDLE",
-      "url": "https://m.naver.com/TODO_NAVER_CLIP_HANDLE",
-      "creator_url": "https://creator.naver.com"
+      "handle": "@taeungpae",
+      "url": "https://m.blog.naver.com/taeungpae",
+      "creator_url": "https://creator.naver.com",
+      "note": "네이버 클립 / 블로그 ID: taeungpae"
     }
   }
 }
