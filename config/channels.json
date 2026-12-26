@@ -41,17 +41,18 @@
     "tiktok": {
       "handle": "@taeungpae",
       "url": "https://www.tiktok.com/@taeungpae",
-      "studio_url": "https://www.tiktok.com/tiktokstudio"
+      "studio_url": "https://www.tiktok.com/tiktokstudio",
+      "verified_title": "투패 (@taeungpae) | TikTok"
     },
     "linkedin": {
       "handle": "taeungpae",
       "url": "https://www.linkedin.com/in/taeungpae/"
     },
     "naver_clip": {
-      "handle": "@tupae95",
-      "url": "https://m.blog.naver.com/tupae95",
-      "creator_url": "https://creatoradvisor.naver.com",
-      "note": "ELDO 검증 완료: 실제 네이버 ID는 tupae95 (taeungpae는 블로그 접속 불가)"
+      "handle": "@taeungpae",
+      "url": "https://clip.naver.com/@taeungpae",
+      "verified_title": "taeungpae님의 네이버 클립 프로필",
+      "note": "ELDO 검증 완료: 투패(@taeungpae) 네이버 클립 (콘텐츠 7건 확인)"
     }
   }
 }
