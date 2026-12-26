@@ -13,6 +13,12 @@
     "AI 프로덕트 & 수익화"
   ],
   "github_repo": "https://github.com/tupae/AIproject.git",
+  "github_access": {
+    "browser": "ELDO Browser (엘도 브라우저)",
+    "profile": "Main Profile (메인 프로필)",
+    "applies_to": ["antigravity", "metamuse", "pickle"],
+    "note": "세 에이전트 모두 GitHub 웹/동기화 접근 시 반드시 엘도 브라우저의 메인 프로필을 사용"
+  },
   "platforms": {
     "youtube": {
       "channel_id": "UCb9jP-OnIjFYWmn5IrFd8VQ",

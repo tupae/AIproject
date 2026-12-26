@@ -80,8 +80,9 @@
 ```
 
 ### 5. GitHub 동기화 규칙 (`https://github.com/tupae/AIproject`)
+- **공통 접근 경로 (필수)**: 안티그래비티·메타뮤즈·피클 3개 에이전트 모두 GitHub에 접근할 때는 반드시 **엘도 브라우저(ELDO Browser)의 메인 프로필(Main Profile)**을 사용해 `https://github.com/tupae/AIproject`에 접속해 줘.
 - **초기(Day 1)**: 위 JSON을 채팅창에 출력해 주면 내가 확인 후 동기화할게.
-- **이후(Day 2부터)**: GitHub 연결 시 아래 규칙으로 동기화해 줘:
+- **이후(Day 2부터)**: 엘도 브라우저 메인 프로필로 GitHub에 접속해 아래 규칙으로 동기화해 줘:
   - **내 제출 폴더 (신규 파일만 추가)**: `data/inbox/pickle/YYYY-MM-DD_pickle_sync.json` (또는 GitHub Issue `[SYNC][pickle] YYYY-MM-DD`)
   - **매 작업 전 읽을 최신 파일**:
     - `https://github.com/tupae/AIproject/blob/main/reports/action_queue.md`

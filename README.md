@@ -14,6 +14,8 @@
 
 자세한 역할과 경쟁·견제 규칙은 [`docs/01_AGENT_ROLES_AND_WORKFLOW.md`](docs/01_AGENT_ROLES_AND_WORKFLOW.md)를 참고하세요.
 
+> **공통 GitHub 접근 규칙**: 안티그래비티 · 메타뮤즈 · 피클 3개 에이전트 모두 GitHub(`https://github.com/tupae/AIproject`) 접근 시 **엘도 브라우저(ELDO Browser)의 메인 프로필(Main Profile)**을 사용합니다.
+
 ---
 
 ## 2. 저장소 구조
