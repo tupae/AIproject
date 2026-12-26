@@ -1,17 +1,18 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "AIproject Agent Inbox Payload",
+  "title": "AIproject 3-Agent All-Platform Inbox Payload",
   "type": "object",
-  "required": ["agent", "collected_at", "metrics"],
+  "required": ["agent", "collected_at"],
   "properties": {
     "agent": {
       "type": "string",
-      "enum": ["metamuse", "pickle", "antigravity"]
+      "enum": ["antigravity", "metamuse", "pickle"]
     },
-    "collected_at": {
+    "role": {
       "type": "string",
-      "description": "ISO 8601 timestamp (e.g. 2026-12-27T09:30:00+09:00)"
+      "enum": ["hq_execution_hub", "creative_director", "frontend_customer_interface"]
     },
+    "collected_at": { "type": "string" },
     "metrics": {
       "type": "array",
       "items": {
@@ -20,20 +21,9 @@
         "properties": {
           "platform": {
             "type": "string",
-            "enum": [
-              "youtube",
-              "instagram",
-              "threads",
-              "x",
-              "tiktok",
-              "naver_clip",
-              "linkedin"
-            ]
+            "enum": ["youtube", "instagram", "threads", "x", "tiktok", "naver_clip", "linkedin"]
           },
-          "content_type": {
-            "type": "string",
-            "enum": ["longform", "shorts", "reels", "clip", "post_video", "other"]
-          },
+          "content_type": { "type": "string" },
           "video_id": { "type": "string" },
           "url": { "type": "string" },
           "title_or_hook": { "type": "string" },
@@ -65,6 +55,38 @@
           "hook_pattern": { "type": "string" },
           "why_it_works": { "type": ["string", "null"] },
           "recommended_angle": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "voc_insights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["platform", "raw_audience_quote"],
+        "properties": {
+          "platform": { "type": "string" },
+          "source_type": { "type": "string", "enum": ["comment", "dm", "meeting", "outreach", "other"] },
+          "raw_audience_quote": { "type": "string" },
+          "pain_point": { "type": ["string", "null"] },
+          "lead_priority": { "type": ["string", "null"], "enum": ["high", "medium", "low", null] },
+          "suggested_action": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "arena_proposals": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["round", "target_video", "platform", "track", "proposed_title"],
+        "properties": {
+          "round": { "type": "string" },
+          "target_video": { "type": "string" },
+          "platform": { "type": "string" },
+          "track": { "type": "string", "enum": ["A_antigravity", "B_metamuse", "C_pickle"] },
+          "proposed_title": { "type": "string" },
+          "thumbnail_concept": { "type": ["string", "null"] },
+          "first_3s_hook": { "type": ["string", "null"] },
+          "critique_on_others": { "type": ["string", "null"] }
         }
       }
     }

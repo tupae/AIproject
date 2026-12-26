@@ -1,5 +1,11 @@
 {
   "brand": "TUpreneur",
+  "operating_model": "all_agents_all_platforms_functional_split_with_abc_competition",
+  "agents": {
+    "antigravity": "HQ / Core Execution, Data Pipeline, CTR Logic Engine & GitHub Hub",
+    "metamuse": "Creative & Content Director (Branding, Visuals, Copy, Hooks, Packaging)",
+    "pickle": "Frontend / Audience & Customer Interface (Comments/DM VOC, Outreach, Live Avatar/Video Briefing & Demo)"
+  },
   "niche": [
     "AI 1인 기업 (Solopreneur)",
     "생성형 AI 실무 & 자동화",
@@ -9,41 +15,34 @@
   "github_repo": "https://github.com/tupae/AIproject.git",
   "platforms": {
     "youtube": {
-      "owner_agent": "pickle",
       "channel_id": "UCb9jP-OnIjFYWmn5IrFd8VQ",
       "handle": "@TUpreneur",
       "url": "https://www.youtube.com/@TUpreneur",
       "studio_url": "https://studio.youtube.com"
     },
     "instagram": {
-      "owner_agent": "metamuse",
       "handle": "TODO_INSTAGRAM_HANDLE",
       "url": "https://www.instagram.com/TODO_INSTAGRAM_HANDLE/"
     },
     "threads": {
-      "owner_agent": "metamuse",
       "handle": "TODO_THREADS_HANDLE",
       "url": "https://www.threads.net/@TODO_THREADS_HANDLE"
     },
     "linkedin": {
-      "owner_agent": "metamuse",
       "handle": "TODO_LINKEDIN_HANDLE",
       "url": "https://www.linkedin.com/in/TODO_LINKEDIN_HANDLE/"
     },
     "tiktok": {
-      "owner_agent": "pickle",
       "handle": "TODO_TIKTOK_HANDLE",
       "url": "https://www.tiktok.com/@TODO_TIKTOK_HANDLE",
       "studio_url": "https://www.tiktok.com/tiktokstudio"
     },
     "x": {
-      "owner_agent": "pickle",
       "handle": "TODO_X_HANDLE",
       "url": "https://x.com/TODO_X_HANDLE",
       "analytics_url": "https://analytics.x.com"
     },
     "naver_clip": {
-      "owner_agent": "pickle",
       "handle": "TODO_NAVER_CLIP_HANDLE",
       "url": "https://m.naver.com/TODO_NAVER_CLIP_HANDLE",
       "creator_url": "https://creator.naver.com"

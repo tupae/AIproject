@@ -1,24 +1,24 @@
-# Action Queue (에이전트 일일 미션 보드)
+# Action Queue (3-에이전트 일일 미션 보드)
 
-> 최종 업데이트: 2026-12-26 (Day 0 초기 세팅)  
+> 최종 업데이트: 2026-12-26 (기능별 역할 재정립 & A/B/C 경쟁 체계 가동)  
 > 다음 동기화 목표일: **2026-12-27 (Day 1)**
 
 ---
 
-## 메타뮤즈 (Meta Muse) — Day 1 미션
-- [ ] `config/channels.json`의 Instagram, Threads, LinkedIn 계정 확인
-- [ ] 3개 플랫폼 기존 업로드 영상 전수 지표 수집
-- [ ] 플랫폼별 AI/1인기업 급상승 트렌드 3건씩 (총 9건) 수집
-- [ ] `data/inbox/metamuse/2026-12-27_metamuse_metrics.json` 제출 (또는 채팅창 JSON 출력)
+## 🏢 안티그래비티 [본사 / 실행 엔진 & 통합 허브] — Day 1 미션
+- [ ] `config/channels.json` 7개 플랫폼 핸들 확정 및 API/데이터 수집 파이프라인 점검
+- [ ] 메타뮤즈·피클 Day 1 JSON 수신 및 `./scripts/sync_github.sh` 실행
+- [ ] 7개 플랫폼 통합 베이스라인 리포트(`reports/2026-12-27_report.md`) 발행
+- [ ] **Round 1 A/B/C 챌린지**: 저CTR 영상 Top 3 선정 및 **Track A (데이터 최적화안)** 출품 → `reports/arena_scoreboard.md` 업데이트
 
-## 피클 (Pickle) — Day 1 미션
-- [ ] `config/channels.json`의 YouTube, TikTok, X, Naver Clip 계정 확인
-- [ ] 4개 플랫폼 스튜디오 정밀 지표(특히 YouTube CTR·노출수·AVD, TikTok 완주율) 전수 수집
-- [ ] 플랫폼별 고CTR/바이럴 아웃라이어 벤치마크 3건씩 (총 12건) 수집
-- [ ] `data/inbox/pickle/2026-12-27_pickle_metrics.json` 제출 (또는 채팅창 JSON 출력)
+## 🎨 메타뮤즈 [크리에이티브 & 콘텐츠 디렉터] — Day 1 미션
+- [ ] 7개 플랫폼 전체 기존 영상 **크리에이티브 감사** (썸네일·제목·첫 3초 훅·브랜드 톤 약점 진단)
+- [ ] 7개 플랫폼 최신 시각·훅 트렌드 최소 7건 발굴
+- [ ] **Round 1 A/B/C 챌린지**: 대상 영상 3편에 대한 **Track B (크리에이티브/스토리 리패키징안)** 출품
+- [ ] `data/inbox/metamuse/2026-12-27_metamuse_sync.json` 제출 (또는 채팅창 JSON 출력)
 
-## 안티그래비티 (Antigravity) — Day 1 미션
-- [ ] 메타뮤즈·피클 Day 1 JSON 수신 및 `data/inbox/` 저장 검증
-- [ ] `./scripts/sync_github.sh` 실행 → 통합 CSV + `reports/2026-12-27_report.md` 생성
-- [ ] 기존 유튜브 영상 중 저CTR(4% 미만) 영상 Top 3 추출 & 썸네일/제목 B안 제안
-- [ ] Day 2 `action_queue.md` 갱신 후 GitHub Push
+## 🤝 피클 [프론트엔드 / 고객 접점 & 실시간 커뮤니케이션] — Day 1 미션
+- [ ] 7개 플랫폼 전체 **댓글·DM·문의 VOC 전수 스캔** + 스튜디오 정량 지표(CTR·완주율·조회수) 수집
+- [ ] 협업/비즈니스 문의 1차 필터링 브리핑 + 화상/아바타 1분 데모 시연 스크립트 초안 작성
+- [ ] **Round 1 A/B/C 챌린지**: 실제 시청자 언어 기반 **Track C (현장 밀착안)** 출품
+- [ ] `data/inbox/pickle/2026-12-27_pickle_sync.json` 제출 (또는 채팅창 JSON 출력)

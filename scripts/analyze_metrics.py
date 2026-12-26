@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-AIproject — Multi-Platform Video Metrics & CTR Logic Analyzer
-Merges JSON payloads from data/inbox/metamuse/ and data/inbox/pickle/,
-normalizes metrics across all 7 platforms, exports CSV/JSON, and writes
-a Markdown report with CTR optimization & growth recommendations.
+AIproject — All-Platform Video Metrics, VOC & A/B/C CTR Arena Analyzer
+Merges JSON payloads from data/inbox/ (antigravity, metamuse, pickle),
+normalizes metrics across all 7 platforms, aggregates VOC & A/B/C proposals,
+exports CSV/JSON, and writes Markdown reports.
 """
 
 from __future__ import annotations
@@ -74,7 +74,6 @@ def compute_derived(row: dict[str, Any]) -> dict[str, Any]:
     saves = safe_num(row.get("saves")) or 0.0
     follows = safe_num(row.get("follows_gained")) or 0.0
 
-    # Weighted Engagement Rate: comments(3x), saves(4x), shares(5x) weigh higher than likes(1x)
     if views > 0:
         weighted = likes + (comments * 3.0) + (saves * 4.0) + (shares * 5.0)
         er = round((weighted / views) * 100.0, 2)
@@ -88,9 +87,17 @@ def compute_derived(row: dict[str, Any]) -> dict[str, Any]:
     return row
 
 
-def load_inbox() -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str]]:
+def load_inbox() -> tuple[
+    list[dict[str, Any]],
+    list[dict[str, Any]],
+    list[dict[str, Any]],
+    list[dict[str, Any]],
+    list[str],
+]:
     all_snapshots: list[dict[str, Any]] = []
     all_trends: list[dict[str, Any]] = []
+    all_voc: list[dict[str, Any]] = []
+    all_proposals: list[dict[str, Any]] = []
     source_files: list[str] = []
 
     for json_path in sorted(INBOX_DIR.rglob("*.json")):
@@ -118,7 +125,19 @@ def load_inbox() -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str]]
             t["collected_at"] = collected_at
             all_trends.append(t)
 
-    return all_snapshots, all_trends, source_files
+        for voc in payload.get("voc_insights", []):
+            v = dict(voc)
+            v["agent"] = agent
+            v["collected_at"] = collected_at
+            all_voc.append(v)
+
+        for prop in payload.get("arena_proposals", []):
+            p = dict(prop)
+            p["agent"] = agent
+            p["collected_at"] = collected_at
+            all_proposals.append(p)
+
+    return all_snapshots, all_trends, all_voc, all_proposals, source_files
 
 
 def deduplicate_latest(snapshots: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -149,24 +168,25 @@ def fmt(val: float | None, suffix: str = "") -> str:
 def build_report(
     latest_rows: list[dict[str, Any]],
     trends: list[dict[str, Any]],
+    vocs: list[dict[str, Any]],
+    proposals: list[dict[str, Any]],
     source_files: list[str],
     today_str: str,
 ) -> str:
     lines: list[str] = []
-    lines.append(f"# AIproject 통합 성과 & CTR 분석 리포트 ({today_str})")
+    lines.append(f"# AIproject 7개 플랫폼 통합 성과 · VOC · CTR 분석 리포트 ({today_str})")
     lines.append("")
     lines.append(f"- **생성 시각**: `{datetime.now().strftime('%Y-%m-%d %H:%M:%S')}`")
     lines.append(f"- **반영된 Inbox 파일 수**: `{len(source_files)}`개")
-    lines.append(f"- **분석 대상 고유 영상 수**: `{len(latest_rows)}`개")
+    lines.append(f"- **분석 대상 고유 영상 수**: `{len(latest_rows)}`개 | **VOC**: `{len(vocs)}`건 | **A/B/C 출품안**: `{len(proposals)}`건")
     lines.append("")
 
-    if not latest_rows:
-        lines.append("## 현재 상태: Day 1 베이스라인 데이터 대기 중")
+    if not latest_rows and not vocs and not proposals:
+        lines.append("## 현재 상태: Day 1 합동 감사 & Round 1 A/B/C 출품 대기 중")
         lines.append("")
-        lines.append("아직 `data/inbox/metamuse/` 또는 `data/inbox/pickle/`에 수집된 JSON 파일이 없습니다.")
-        lines.append("1. `prompts/METAMUSE_KICKOFF.md`를 메타뮤즈에 실행해 3개 플랫폼 데이터를 수집하세요.")
-        lines.append("2. `prompts/PICKLE_KICKOFF.md`를 피클에 실행해 4개 플랫폼 데이터를 수집하세요.")
-        lines.append("3. JSON이 `data/inbox/`에 들어온 뒤 `./scripts/sync_github.sh`를 실행하면 이 리포트가 자동 갱신됩니다.")
+        lines.append("1. **메타뮤즈** [크리에이티브 디렉터]: `prompts/METAMUSE_KICKOFF.md` 실행 → 7개 플랫폼 크리에이티브 감사 + Track B 출품")
+        lines.append("2. **피클** [프론트엔드/고객 접점]: `prompts/PICKLE_KICKOFF.md` 실행 → 7개 플랫폼 VOC·지표 감사 + Track C 출품")
+        lines.append("3. **안티그래비티** [본사/실행 엔진]: `./scripts/sync_github.sh` 실행 → 통합 분석 + Track A 출품 & 스코어보드 판정")
         return "\n".join(lines) + "\n"
 
     # Platform Summary
@@ -174,7 +194,7 @@ def build_report(
     for r in latest_rows:
         by_platform[r["platform"]].append(r)
 
-    lines.append("## 1. 7개 플랫폼 요약 대시보드")
+    lines.append("## 1. 7개 플랫폼 통합 대시보드")
     lines.append("")
     lines.append("| 플랫폼 | 영상 수 | 총 조회수 | 평균 조회수 | 평균 CTR (%) | 평균 완주율 (%) | 가중 참여율 (%) | 1K 조회당 팔로우 |")
     lines.append("|---|---:|---:|---:|---:|---:|---:|---:|")
@@ -199,24 +219,7 @@ def build_report(
         )
     lines.append("")
 
-    # Top 5 Performers
-    top5 = sorted(latest_rows, key=lambda r: (safe_num(r.get("views")) or 0), reverse=True)[:5]
-    lines.append("## 2. 상위 성과 영상 Top 5 (조회수 기준)")
-    lines.append("")
-    lines.append("| 순위 | 플랫폼 | 제목 / 첫 줄 훅 | 조회수 | CTR (%) | 가중 참여율 (%) | 팔로우 증감 |")
-    lines.append("|---:|---|---|---:|---:|---:|---:|")
-    for idx, r in enumerate(top5, 1):
-        title = str(r.get("title_or_hook", "")).replace("|", "/")[:48]
-        ctr_v = safe_num(r.get("ctr_percent"))
-        lines.append(
-            f"| {idx} | `{r['platform']}` | {title} | {int(safe_num(r.get('views')) or 0):,} | "
-            f"{fmt(ctr_v, '%') if ctr_v is not None else '-'} | "
-            f"{fmt(safe_num(r.get('engagement_rate_percent')), '%')} | "
-            f"{int(safe_num(r.get('follows_gained')) or 0)} |"
-        )
-    lines.append("")
-
-    # CTR Quick Wins
+    # Low-CTR Quick Wins
     low_ctr = [
         r for r in latest_rows
         if safe_num(r.get("ctr_percent")) is not None
@@ -225,7 +228,7 @@ def build_report(
     ]
     low_ctr.sort(key=lambda r: safe_num(r.get("ctr_percent")) or 999)
 
-    lines.append("## 3. CTR 즉시 개선 대상 (Quick Wins: 노출 100+ & CTR < 4.5%)")
+    lines.append("## 2. CTR 즉시 리패키징 대상 (A/B/C 경쟁 후보)")
     lines.append("")
     if not low_ctr:
         lines.append("- 현재 기준 조건(노출 100+ & CTR 4.5% 미만)에 해당하는 영상이 없습니다.")
@@ -233,13 +236,42 @@ def build_report(
         for r in low_ctr[:5]:
             lines.append(
                 f"- **[{r['platform']}]** `{r.get('title_or_hook')}` — "
-                f"노출 `{int(safe_num(r.get('impressions')) or 0):,}`, CTR `{fmt(safe_num(r.get('ctr_percent')), '%')}` "
-                f"→ **액션**: 썸네일 텍스트 3단어 이내 압축 + 호기심 갭/숫자 제목 B안 테스트 권장"
+                f"노출 `{int(safe_num(r.get('impressions')) or 0):,}`, CTR `{fmt(safe_num(r.get('ctr_percent')), '%')}`"
             )
     lines.append("")
 
-    # Trend Radar Digest
-    lines.append("## 4. 플랫폼별 최신 트렌드 & 훅 레이더")
+    # VOC Digest (Pickle)
+    lines.append("## 3. 현장 시청자 · 고객 VOC 하이라이트 (피클 수집)")
+    lines.append("")
+    if not vocs:
+        lines.append("- 아직 수집된 VOC 항목이 없습니다.")
+    else:
+        for v in vocs[-15:]:
+            lines.append(
+                f"- **[{v.get('platform', 'unknown')} / {v.get('source_type', 'voc')}]** "
+                f"\"{v.get('raw_audience_quote', '')}\" "
+                f"(우선순위: `{v.get('lead_priority', '-')}` · 액션: {v.get('suggested_action', '-')})"
+            )
+    lines.append("")
+
+    # Arena Proposals & Mutual Critique
+    lines.append("## 4. A/B/C CTR 챌린지 출품안 & 상호 견제 코멘트")
+    lines.append("")
+    if not proposals:
+        lines.append("- 아직 출품된 A/B/C 제안이 없습니다.")
+    else:
+        for pr in proposals[-15:]:
+            lines.append(
+                f"- **[{pr.get('round', 'R1')} · {pr.get('track', '')} · {pr.get('platform', '')}]** "
+                f"대상: `{pr.get('target_video', '')}`\n"
+                f"  - 제안 제목: {pr.get('proposed_title', '-')}\n"
+                f"  - 썸네일/훅: {pr.get('thumbnail_concept', '-')} / {pr.get('first_3s_hook', '-')}\n"
+                f"  - 상호 견제 의견: {pr.get('critique_on_others', '-')}"
+            )
+    lines.append("")
+
+    # Trends
+    lines.append("## 5. 7개 플랫폼 크리에이티브 · 훅 트렌드 (메타뮤즈 중심)")
     lines.append("")
     if not trends:
         lines.append("- 아직 수집된 트렌드 항목이 없습니다.")
@@ -247,10 +279,7 @@ def build_report(
         for t in trends[-15:]:
             lines.append(
                 f"- **[{t.get('platform', 'unknown')}] {t.get('topic', '')}** "
-                f"(by `{t.get('agent', '')}`)\n"
-                f"  - 훅 패턴: {t.get('hook_pattern', '-')}\n"
-                f"  - 성공 요인: {t.get('why_it_works', '-')}\n"
-                f"  - TUpreneur 적용안: {t.get('recommended_angle', '-')}"
+                f"(by `{t.get('agent', '')}`): {t.get('hook_pattern', '-')} → {t.get('recommended_angle', '-')}"
             )
     lines.append("")
 
@@ -261,22 +290,24 @@ def main() -> None:
     PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
     REPORTS_DIR.mkdir(parents=True, exist_ok=True)
 
-    snapshots, trends, source_files = load_inbox()
+    snapshots, trends, vocs, proposals, source_files = load_inbox()
     latest_rows = deduplicate_latest(snapshots)
 
     write_csv(PROCESSED_DIR / "snapshots.csv", snapshots)
     write_csv(PROCESSED_DIR / "all_videos.csv", latest_rows)
-    (PROCESSED_DIR / "trends.json").write_text(
-        json.dumps(trends, ensure_ascii=False, indent=2), encoding="utf-8"
-    )
+    (PROCESSED_DIR / "trends.json").write_text(json.dumps(trends, ensure_ascii=False, indent=2), encoding="utf-8")
+    (PROCESSED_DIR / "voc_insights.json").write_text(json.dumps(vocs, ensure_ascii=False, indent=2), encoding="utf-8")
+    (PROCESSED_DIR / "arena_proposals.json").write_text(json.dumps(proposals, ensure_ascii=False, indent=2), encoding="utf-8")
 
     today_str = datetime.now().strftime("%Y-%m-%d")
-    report_md = build_report(latest_rows, trends, source_files, today_str)
+    report_md = build_report(latest_rows, trends, vocs, proposals, source_files, today_str)
     (REPORTS_DIR / f"{today_str}_report.md").write_text(report_md, encoding="utf-8")
     (REPORTS_DIR / "latest_report.md").write_text(report_md, encoding="utf-8")
 
-    print(f"[OK] Processed {len(latest_rows)} unique videos ({len(snapshots)} snapshots), {len(trends)} trends.")
-    print(f"[OK] Updated reports/latest_report.md and reports/{today_str}_report.md")
+    print(
+        f"[OK] Processed {len(latest_rows)} unique videos, {len(trends)} trends, "
+        f"{len(vocs)} VOCs, {len(proposals)} A/B/C proposals."
+    )
 
 
 if __name__ == "__main__":
