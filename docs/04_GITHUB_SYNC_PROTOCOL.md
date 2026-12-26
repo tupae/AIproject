@@ -4,13 +4,14 @@
 
 ---
 
-## 0. 공통 GitHub 접근 규칙 (필수 — 3개 에이전트 전체 적용)
+## 0. 에이전트별 GitHub 접근 규칙 (실환경 기준)
 
-- **접근 브라우저**: **엘도 브라우저 (ELDO Browser)**
-- **사용 프로필**: **메인 프로필 (Main Profile)**
-- **적용 대상**: **안티그래비티 · 메타뮤즈 · 피클 3개 에이전트 모두 동일 적용**
-  - **메타뮤즈 / 피클**: GitHub 파일 업로드, Issue 등록, `reports/` 및 `config/` 열람 시 반드시 **엘도 브라우저의 메인 프로필**로 `https://github.com/tupae/AIproject`에 접근합니다.
-  - **안티그래비티**: GitHub 웹 UI 확인·Issue 처리·동기화 점검 시 **엘도 브라우저 메인 프로필**을 사용하며, 로컬 자동화 동기화(`scripts/sync_github.sh`)와 연동합니다.
+- **안티그래비티 (로컬 본사)**: **엘도 브라우저(ELDO Browser) 메인 프로필** + 로컬 `git` (`scripts/sync_github.sh`)로 GitHub 읽기/쓰기 총괄.
+- **메타뮤즈 / 피클 (클라우드 VM 브라우저)**:
+  - **읽기(Read)**: 공개 저장소 `https://github.com/tupae/AIproject`의 `prompts/`, `reports/`, `config/` 페이지를 클라우드 브라우저에서 직접 열람.
+  - **쓰기(Write — 택 1)**:
+    1. **(기본 · 가장 안전)** 채팅창에 표준 JSON 출력 → 사용자/안티그래비티가 `data/inbox/<agent>/`에 저장 후 GitHub Push.
+    2. **(직접 동기화 원할 때)** 각 에이전트 자체 클라우드 브라우저에 GitHub 로그인을 연결해 `data/inbox/<agent>/` 파일 추가 또는 `[SYNC][<agent>]` GitHub Issue 등록.
 
 ---
 
