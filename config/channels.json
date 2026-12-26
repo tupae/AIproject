@@ -14,10 +14,11 @@
   ],
   "github_repo": "https://github.com/tupae/AIproject.git",
   "github_access": {
-    "browser": "ELDO Browser (엘도 브라우저)",
-    "profile": "Main Profile (메인 프로필)",
-    "applies_to": ["antigravity", "metamuse", "pickle"],
-    "note": "로컬 안티그래비티는 엘도 브라우저 메인 프로필 + 로컬 Git 사용. 클라우드 에이전트(메타뮤즈/피클)는 공개 GitHub URL 직접 열람 + 채팅 JSON 또는 연결 카드로 제출"
+    "mode": "full_auto_github_sync",
+    "antigravity": "ELDO Browser Main Profile + local git (scripts/sync_github.sh)",
+    "metamuse": "Direct GitHub connection -> data/inbox/metamuse/",
+    "pickle": "Direct GitHub connection -> data/inbox/pickle/",
+    "note": "3개 에이전트 모두 GitHub 직접 읽기/쓰기 연결 완료 (수동 복붙 불필요)"
   },
   "platforms": {
     "youtube": {

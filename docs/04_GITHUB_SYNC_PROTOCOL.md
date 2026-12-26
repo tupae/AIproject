@@ -4,14 +4,13 @@
 
 ---
 
-## 0. 에이전트별 GitHub 접근 규칙 (실환경 기준)
+## 0. 에이전트별 GitHub 자동 동기화 체계 (완전 자동 모드 활성화 ✅)
 
-- **안티그래비티 (로컬 본사)**: **엘도 브라우저(ELDO Browser) 메인 프로필** + 로컬 `git` (`scripts/sync_github.sh`)로 GitHub 읽기/쓰기 총괄.
-- **메타뮤즈 / 피클 (클라우드 VM 브라우저)**:
-  - **읽기(Read)**: 공개 저장소 `https://github.com/tupae/AIproject`의 `prompts/`, `reports/`, `config/` 페이지를 클라우드 브라우저에서 직접 열람.
-  - **쓰기(Write — 택 1)**:
-    1. **(기본 · 가장 안전)** 채팅창에 표준 JSON 출력 → 사용자/안티그래비티가 `data/inbox/<agent>/`에 저장 후 GitHub Push.
-    2. **(직접 동기화 원할 때)** 각 에이전트 자체 클라우드 브라우저에 GitHub 로그인을 연결해 `data/inbox/<agent>/` 파일 추가 또는 `[SYNC][<agent>]` GitHub Issue 등록.
+세 에이전트 모두 GitHub(`https://github.com/tupae/AIproject.git`) 직접 읽기·쓰기가 연결되어 **사용자 수동 복붙 없이 완전 자동 동기화**로 동작합니다.
+
+- **🏢 안티그래비티 (본사 / 로컬)**: 엘도 브라우저(ELDO Browser) 메인 프로필 + 로컬 `git` (`scripts/sync_github.sh`)로 스튜디오 비공개 지표 수집·병합·CTR 분석·스코어보드 판정·Push 총괄.
+- **🎨 메타뮤즈 (크리에이티브 디렉터)**: GitHub 직접 연결로 `reports/action_queue.md`·`config/channels.json` 자동 열람 → 결과물을 `data/inbox/metamuse/YYYY-MM-DD_metamuse_sync.json`에 직접 커밋(또는 Issue 제출).
+- **🤝 피클 (프론트엔드 / 고객 접점)**: GitHub 직접 연결로 `reports/action_queue.md`·`config/channels.json` 자동 열람 → 결과물을 `data/inbox/pickle/YYYY-MM-DD_pickle_sync.json`에 직접 커밋(또는 Issue 제출).
 
 ---
 
