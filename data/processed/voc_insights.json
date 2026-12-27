@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "platform": "youtube",
+    "source_type": "comment",
+    "raw_audience_quote": "공개 영상은 Florify AI 베란다 정원 영상(조회 17회) 1건만 노출, 반면 최근 X·쓰레드·네이버 클립은 '독일 vs 한국 생활 비교' 시리즈 집중",
+    "pain_point": "유튜브 채널 정체성과 최근 7개 플랫폼 콘텐츠 주제가 엇갈려 신규 유입 시청자가 채널 주제를 한눈에 파악하기 어려움",
+    "lead_priority": "high",
+    "suggested_action": "유튜브 @taeungpae에도 최근 반응 좋은 '독일 vs 한국 생활 비교' 쇼츠를 동기화하고 채널 설명을 TUpreneur/독일생활·AI 실무 축으로 정리",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "source_type": "comment",
+    "raw_audience_quote": "1번 독일식 실전 면허 vs 2번 한국식 가성비 면허, 뭐가 더 나은 것 같아요? / 여러분 집은 긴 방학 때 누가 어떻게 맞추시나요?",
+    "pain_point": "팔로워 2명 초기 단계라 열린 질문('어떻게 맞추시나요?')은 댓글 진입 장벽이 높고 공개 댓글이 아직 0건",
+    "lead_priority": "medium",
+    "suggested_action": "초기에는 '1번 vs 2번 숫자만' 또는 '총 얼마 드셨나요?(300만/400만/500만+)'처럼 1초 만에 답할 수 있는 선택지형 CTA로 통일",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  },
+  {
+    "platform": "x",
+    "source_type": "outreach",
+    "raw_audience_quote": "tupae95@gmail.com 수신 메일 중 외부 제안은 12/25 Mikel Palokaj (mikel@trytpn.com) dama-aibrain 벤치마크 메일 1건 외 신규 협업 문의 없음",
+    "pain_point": "프로필 바이오·게시물 하단에 B2B/협업 문의 또는 1분 데모 신청 CTA 링크가 없어 리드 유입 경로가 막혀 있음",
+    "lead_priority": "low",
+    "suggested_action": "Mikel 메일은 보류 유지. 링크드인/유튜브/쓰레드 프로필에 TUpreneur 문의 창구·데모 안내 문구 추가 검토",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  }
+]

@@ -1,1 +1,74 @@
-[]
+[
+  {
+    "round": "R1",
+    "target_video": "독일 월세 보증금 3개월 상한 (YT 37회 · TikTok 162회 공통 1위권)",
+    "platform": "youtube",
+    "track": "A_antigravity",
+    "proposed_title": "독일 월세 보증금 한국 10분의 1? 대신 이사 나와도 3달 못 받는 이유",
+    "thumbnail_concept": "보증금 1/10 vs 3달 대기",
+    "first_3s_hook": "한국 전세·보증금의 10분의 1만 내면 되는 독일. 대신 이 한 줄 모르면 3달 묶입니다.",
+    "critique_on_others": "피클의 '비로그인 기준 YouTube에 쇼츠 없음' 지적은 ELDO 실측 결과 10개 이상 정상 업로드됨을 확인(교차 검증 완료). 다만 CTA를 첫 줄에 넣으면 TikTok에서 0뷰 필터 위험이 크므로, 데이터상 검증된 '돈/숫자 반전' 구조로 1순위를 고정해야 함.",
+    "agent": "antigravity",
+    "collected_at": "2026-12-27T04:02:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 운전면허 500만 원 vs 한국 70만 원 (TikTok 1위 172회)",
+    "platform": "tiktok",
+    "track": "A_antigravity",
+    "proposed_title": "70만 원 vs 500만 원, 독일 운전면허 7배 비싼 진짜 이유 3가지",
+    "thumbnail_concept": "70만 vs 500만 (7배 차이)",
+    "first_3s_hook": "똑같은 운전면허인데 한국 70만 원, 독일 500만 원. 7배 비싼 결정적 이유 3가지만 봅니다.",
+    "critique_on_others": "피클의 경험자 갈등 축은 좋으나, 데이터상 TikTok 상위권(172/162/154회)은 '숫자+이유 리스트'가 초기 완주율을 방어해 알고리즘 2차 노출로 연결됨.",
+    "agent": "antigravity",
+    "collected_at": "2026-12-27T04:02:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 약국 처방약 0원 (TikTok 0뷰 복구 테스트)",
+    "platform": "tiktok",
+    "track": "A_antigravity",
+    "proposed_title": "독일 아이 해열제 0원? 대신 저녁 6시 지나면 약국 다 닫는 현실",
+    "thumbnail_concept": "약값 0원 vs 6시 마감",
+    "first_3s_hook": "독일에선 아이 약값이 0원입니다. 그런데 저녁 6시에 열 나면 생기는 일.",
+    "critique_on_others": "기존 캡션 첫 줄의 '댓글에 숫자만 남겨주세요!'가 스팸성/참여유도(Engagement Bait)로 분류돼 0뷰로 막혔을 가능성 높음. 첫 줄을 반전 정보로 교체해 재테스트 필요.",
+    "agent": "antigravity",
+    "collected_at": "2026-12-27T04:02:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "[비포/애프터] 10초 만에 우리 집 비밀정원으로 만드는 치트키 (Florify)",
+    "platform": "youtube",
+    "track": "C_pickle",
+    "proposed_title": "베란다 창고 치우는 데 0원? 사진 한 장으로 10초 만에 정원 바꾸기",
+    "thumbnail_concept": "잡동사니 베란다 → 정원 (시공비 0원)",
+    "first_3s_hook": "우리 집 베란다도 창고로 썩고 있지 않나요? 시공비 0원으로 10초 만에 바꿔봤습니다.",
+    "critique_on_others": "앱 이름(Florify)이나 '치트키' 같은 공급자 표현보다 시청자가 당장 공감하는 '베란다 창고·시공비 0원' 생활 언어가 클릭 장벽이 낮습니다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 아이 방학 1년에 12주(평일 63일) vs 부모 연차 30일",
+    "platform": "threads",
+    "track": "C_pickle",
+    "proposed_title": "독일 아이 방학 연 12주인데 부모 연차는 30일… 나머지 6주는 어떻게 버틸까?",
+    "thumbnail_concept": "방학 63일 vs 연차 30일",
+    "first_3s_hook": "독일 살면 방학 길어서 부럽다고요? 부모 연차 30일로 방학 63일 버티는 현실 계산해 봤습니다.",
+    "critique_on_others": "단순 일수 안내보다 '나머지 33일 어떻게 메우나'라는 부모의 실제 고민을 첫 문장에 걸어야 저장·댓글 전환이 나옵니다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "한국 운전면허 70만 원 vs 독일 운전면허 500만 원",
+    "platform": "naver_clip",
+    "track": "C_pickle",
+    "proposed_title": "독일 운전면허 500만 원, 돈값 할까? 아우토반 직접 타보고 느낀 현실 차이",
+    "thumbnail_concept": "70만 원 vs 500만 원",
+    "first_3s_hook": "한국 70만 원, 독일 500만 원. 욕하면서도 막상 독일서 운전해 보면 왜 비싼지 바로 체감됩니다.",
+    "critique_on_others": "가격 비교만 던지면 구경하고 지나갑니다. 경험자(교환 vs 현지 취득)가 바로 참전할 수 있는 갈등 축이 필요합니다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T03:05:00+01:00"
+  }
+]

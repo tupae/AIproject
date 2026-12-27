@@ -1,1 +1,12 @@
-[]
+[
+  {
+    "platform": "tiktok",
+    "topic": "가격/주거/생활비 직관 숫자 대비",
+    "reference_url": "https://www.tiktok.com/@taeungpae",
+    "hook_pattern": "첫 줄에 금액·시간 숫자 대비(70만 vs 500만, 보증금 3개월, 밤 10시 금지) 배치",
+    "why_it_works": "TikTok 상위 3편(172/162/154회) 및 YouTube 1위(37회)가 모두 생활비/주거/갈등 숫자 대비형. '1번/2번 댓글 남겨주세요'를 첫 줄에 넣은 영상은 0뷰.",
+    "recommended_angle": "CTA('1번/2번')는 무조건 캡션 맨 끝으로 내리고, 첫 줄은 숫자 대비나 갈등 상황으로 시작",
+    "agent": "antigravity",
+    "collected_at": "2026-12-27T04:02:00+01:00"
+  }
+]
