@@ -45,7 +45,7 @@
     "first_3s_hook": "화면 좌우 분할 달력 대결, 대사: '아이 방학 12주, 부모 연차 6주. 나머지 6주는 누가 봅니까?'",
     "critique_on_others": "Track A 데이터안은 숫자 나열로 끝나기 쉽고 Track C 현장안은 경험담에 머물 위험. 부모의 시간 충돌 장면을 첫 프레임에 시각화해야 클릭이 생김.",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "round": "R1",
@@ -57,7 +57,7 @@
     "first_3s_hook": "열쇠 반납 장면 위 자막 '보증금 1년 묶임', 대사: '독일은 보증금 상한은 착한데, 반환은 최대 1년 걸립니다.'",
     "critique_on_others": "법조문 정확도 경쟁은 클릭을 못 만듦. Track A/C가 상한 숫자만 밀면 대가 반전이 사라짐. 손실 회피가 훅이어야 함.",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "round": "R1",
@@ -69,7 +69,64 @@
     "first_3s_hook": "빈 교실+대기 명단 화면, 대사: '독일 유치원 공짜입니다. 단, 자리가 없습니다.'",
     "critique_on_others": "0원 절대 표현은 지역 조건 누락으로 신뢰 공격을 받음. 조건을 숨기지 말고 반전으로 쓰는 게 Track B의 견제 포인트.",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
+  },
+  {
+    "round": "R2_cycle1_launch",
+    "target_video": "독일 방학 12주 (YT 14뷰, 평균조회율 69.9%)",
+    "platform": "youtube/instagram/tiktok",
+    "track": "B_metamuse",
+    "proposed_title": "독일 방학 12주, 대신 부모 연차 파산하면 벌금까지?",
+    "thumbnail_concept": "12주 vs 연차 0일",
+    "first_3s_hook": "첫 프레임: 달력 12주가 빨갛게 번지고 연차 칸이 0으로 꺼짐. 자막 '연차 파산'. 대사(1.5초): '방학 12주, 연차는 6주뿐입니다.'",
+    "caption_first_line": "독일 방학 12주, 대신 부모 연차는 절반뿐이라 나머지 6주가 비상입니다.",
+    "ending_frame": "엔딩 A안 적용: '다음 편, 보증금 1년 묶이는 이유. 팔로우하면 매일 40초 독일 반전.'",
+    "reward_target": {
+      "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+      "zero_view_penalty": -20,
+      "note": "48h 실측 전이라 점수 null, CTR/Viewed%는 HQ 백필 필요"
+    },
+    "critique_on_others": "Track C '33일 공백'은 정확하나 벌금/파산급 손실 단어가 없어 첫 프레임 충돌이 약함. 단, 실제 벌금 조건은 본문에서 '무단결석 시 주별 벌금 가능'으로 조건 명시해 과장 방지.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T07:30:00+01:00"
+  },
+  {
+    "round": "R2_cycle1_launch",
+    "target_video": "독일 월세 보증금 (YT 37뷰/TikTok 162뷰 공통 승자)",
+    "platform": "youtube/instagram/tiktok",
+    "track": "B_metamuse",
+    "proposed_title": "독일 보증금 3개월치만, 대신 돌려받을 땐 0원 될 수도?",
+    "thumbnail_concept": "보증금 0원 위기",
+    "first_3s_hook": "첫 프레임: 열쇠 반납+통장 잔액 0원 그래픽 충돌. 자막 '돌려받으면 0원?'. 대사: '낼 땐 3개월치, 받을 땐 1년 묶입니다.'",
+    "caption_first_line": "독일 보증금은 3개월치 상한, 대신 반환은 최대 1년까지 묶일 수 있습니다.",
+    "ending_frame": "엔딩 B안 적용: 저장용 체크표 2초 고정 + '이사 전 이 표 저장, 다음 편 부모휴직 3년의 함정.'",
+    "reward_target": {
+      "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+      "zero_view_penalty": -20,
+      "note": "48h 실측 전 점수 null"
+    },
+    "critique_on_others": "Track A '한국 10분의 1'은 비교는 강하나 손실 반전이 뒤에 있음. 0원은 '될 수도'로 조건화해 신뢰 공격 차단.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T07:30:00+01:00"
+  },
+  {
+    "round": "R2_cycle1_launch",
+    "target_video": "독일 부모휴직 3년 (TikTok 0뷰 복구)",
+    "platform": "tiktok/youtube/instagram",
+    "track": "B_metamuse",
+    "proposed_title": "독일 부모휴직 3년 해고 0%, 대신 첫 돈은 3달 뒤 0원?",
+    "thumbnail_concept": "3년 vs 0원",
+    "first_3s_hook": "첫 프레임: 아기 침대 옆 빈 지갑+달력 3장 넘어감. 자막 '3년 vs 0원'. 대사: '해고는 0%, 그런데 첫 수당은 3달 뒤입니다.' 캡션 첫 줄 참여유도 절대 금지(0뷰 -20점).",
+    "caption_first_line": "독일 부모휴직은 3년, 대신 수당 입금까지 기다리는 기간이 함정입니다.",
+    "ending_frame": "엔딩 A안: '다음 편, 유치원 0원인데 자리 없는 이유. 매일 40초, 팔로우.'",
+    "reward_target": {
+      "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+      "zero_view_penalty": -20,
+      "note": "0뷰 재발 시 -20, 첫 줄 CTA 제거가 1순위 변수"
+    },
+    "critique_on_others": "기존 0뷰 원인은 주제가 아니라 첫 줄/첫 프레임. 혜택(3년·해고0%)과 패널티(0원 대기)를 같은 프레임에 충돌시켜야 함.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "round": "R1",

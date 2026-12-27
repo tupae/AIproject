@@ -17,7 +17,7 @@
     "why_it_works": "스와이프 결정이 1.5초 안에 일어나고 느린 인트로는 채널 평균 대비 조회수 하락과 연관",
     "recommended_angle": "'독일 초등 1시 하교, 대신 부모가 죽습니다'처럼 숫자+대가 한 문장 훅",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "instagram",
@@ -27,7 +27,7 @@
     "why_it_works": "저장은 유틸리티 신호, 공유는 사회적 신호로 비팔로워 도달을 키움",
     "recommended_angle": "릴스 마지막 2초에 한독 비교표 고정, 캡션 첫 줄은 숫자 훅으로 교체",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "threads",
@@ -37,7 +37,7 @@
     "why_it_works": "질문 마감 글이 상위 20% 진입 확률 약 2배라는 데이터, 답글이 핵심 신호",
     "recommended_angle": "영상 대신 숫자 카드 사진 1장 + '방학 12주 vs 연차 6주, 누가 이기나요?'",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "tiktok",
@@ -47,7 +47,7 @@
     "why_it_works": "바이럴 영상 72%가 대사와 화면 텍스트 동시 사용, 첫 3초에 요점 제시 권고",
     "recommended_angle": "첫 프레임 '보증금 1년 묶임' 3단어 자막 + 대사 반전",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "naver_clip",
@@ -57,7 +57,7 @@
     "why_it_works": "고조회 제목 절반에 숫자가 있고 전후 대비형이 반복 등장",
     "recommended_angle": "'한국 학원 월20만, 독일 클럽 월2만' 검색형 제목으로 클립·블로그 동시 최적화",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "x",
@@ -67,7 +67,7 @@
     "why_it_works": "랭킹이 답글·인용·체류시간을 예측해 가중, 링크 글은 약함",
     "recommended_angle": "영상 링크 대신 '독일 연차 30일, 대신 담당자 휴가면 병원 예약 3주 대기' 텍스트+질문",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
   },
   {
     "platform": "linkedin",
@@ -77,6 +77,42 @@
     "why_it_works": "업무 중 스크롤하는 시청자는 직무 관련 구체 숫자와 의견에 반응",
     "recommended_angle": "'아이 아프면 각자 15일, 한국 회사였다면?' 직장인 언어 재포장",
     "agent": "metamuse",
-    "collected_at": "2026-12-27T03:00:00+01:00"
+    "collected_at": "2026-12-27T07:30:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "topic": "벤치마크 10채널 중 바이오에 관점 한 줄+외부 링크/이메일을 둔 채널이 다수 — 프로필이 '팔로우 랜딩'",
+    "hook_pattern": "'Korean in der deutschen Küche'(985.8K) / 'Germany in the eyes of a 🇻🇳 gal'(1.6M) / 'Day N of my new life in 🇩🇪'(IG 140K) / '오늘 배워, 바로 쓰는 AI'(100.8K) — 관점·번호 연재·직함을 바이오 첫 줄에 고정",
+    "why_it_works": "조회는 알고리즘이 주지만 팔로우는 프로필 방문에서 결정된다. 관점 한 줄이 '이 채널을 더 보면 무엇을 얻는지'를 즉시 답한다.",
+    "recommended_angle": "우리 바이오: '독일 vs 한국 현실 반전 🇩🇪🇰🇷 | 매일 40초 1편' + 제목에 '독일 반전 #NN' 번호 시리즈",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T07:55:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "topic": "'60초 정보/반전' 길이+대상+권위 배지 포지셔닝이 상위 클립 채널의 공통 문법",
+    "hook_pattern": "'골퍼도 몰랐던 60초 골프 이야기'(1.3만) / '2026 네이버 공식 클립 크리에이터'(9,608·6,722) / 주제 키워드 3개 나열",
+    "why_it_works": "네이버 검색·피드에서 '길이·대상·주제'가 제목/소개에 명시돼야 탐색 의도와 매칭된다. 소개문 없는 대량 업로드형(1.2만 콘텐츠→2.3만 팔로워)보다 포지셔닝형이 전환이 좋다.",
+    "recommended_angle": "네이버 클립 소개에 '매일 40초, 독일 vs 한국 현실 반전 1편' + 주제 키워드(병원·육아·운전·직장·벌금) 나열, 문의 이메일 추가",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T07:55:00+01:00"
+  },
+  {
+    "platform": "linkedin",
+    "topic": "따옴표 대사 오프닝 + 국기 대비 항목 3개 + 'let's connect' 명시 CTA",
+    "hook_pattern": "'„Aber ich dachte immer, die Deutschen antworten nicht“'(3,589) / 'One platform, different rules: LinkedIn in Korea vs. Germany 🇰🇷🇩🇪'(653, 35 반응) / 'If that interests you, leave a like and let's connect. 🙏 What is your experience?'",
+    "why_it_works": "LinkedIn은 댓글·연결이 랭킹 신호다. 대화형 오프닝과 명시적 연결 CTA가 댓글을 부른다. 큰 채널(오용석 16,500)은 고정 시간대 매일 게시로 B2B 신뢰를 쌓는다.",
+    "recommended_angle": "우리 LinkedIn 게시물: '독일 팀장 10시 이후 메일 안 보내는 이유' 같은 따옴표/장면 오프닝 + 한국 vs 독일 항목 3개 + '어느 쪽이 낫다고 보시나요? 연결 부탁드립니다' CTA",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T07:55:00+01:00"
+  },
+  {
+    "platform": "x",
+    "topic": "'독일 vs 한국' 한국어 X 니치는 7.7K 수준으로 비어 있고, 1만~4만 구간은 AI·자동화 튜토리얼·HR 축이 차지",
+    "hook_pattern": "@ohtaeshik(7.7K, 'since 2012 in Germany', '한국사람들은 절대 못보는 테슬라 경고문..') vs @goan999999(3.5만, #Tutorials #Workflows) / @travelman777(1만, '이것저것 시리즈') / @Hayami_kiraa(4.2만, 베를린 AI 빌더)",
+    "why_it_works": "X는 저장(리스트)·답글·인용이 랭킹 신호다. 시리즈명·튜토리얼·저장형 체크리스트가 팔로우로 이어지고, 회색지대 없이 '독일 vs 한국' 숫자 대비를 매일 1포스트로 고정하면 선점 여지가 크다.",
+    "recommended_angle": "X: 아침 1포스트 '한국 [숫자] vs 독일 [숫자]' + 1번/2번 질문(맨 끝), 주 1회 '독일 생활 체크리스트' 스레드로 저장 유도",
+    "agent": "pickle",
+    "collected_at": "2026-12-27T07:55:00+01:00"
   }
 ]
