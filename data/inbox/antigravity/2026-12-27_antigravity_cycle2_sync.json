@@ -1,0 +1,80 @@
+{
+  "agent": "antigravity",
+  "role": "hq_execution_hub",
+  "collected_at": "2026-12-27T18:02:00+01:00",
+  "metrics": [
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "RRO_XuRETS8",
+      "url": "https://www.youtube.com/watch?v=RRO_XuRETS8",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 40,
+      "impressions": null,
+      "views": 23,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 55.8,
+      "likes": 0,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (18:01 ELDO 실측): 17:30(19회)→18:01(23회). 평균 조회율 55.8%로 전일 방학12주(69.9%) 대비 -14.1%p 하락. 댓글 1건 확인."
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "shorts",
+      "video_id": "tt_train_delay_20261227",
+      "url": "https://www.tiktok.com/@taeungpae",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 40,
+      "impressions": null,
+      "views": 89,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (18:01 ELDO 실측): 신규 업로드 89회 (0뷰 회피 성공! 첫 줄 Engagement Bait 제거 효과)."
+    },
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "gVcZA1Dpt8Y",
+      "url": "https://www.youtube.com/@taeungpae/shorts",
+      "title_or_hook": "독일 학교 방학 1년에 12주(2026년), 맞벌이 부모가 비상 걸리는 이유",
+      "published_at": "2026-12-26",
+      "duration_sec": 40,
+      "impressions": null,
+      "views": 20,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 69.9,
+      "likes": 0,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (18:01 ELDO 실측): 04:00(14회)→18:01(20회, +6회)."
+    }
+  ],
+  "trends": [],
+  "arena_proposals": [
+    {
+      "round": "R3_cycle2_voice_v2_1",
+      "target_video": "독일 약국 처방약 0원 / 독일 부모휴직 3년 (TikTok 0뷰 14시간 고착 복구)",
+      "platform": "tiktok",
+      "track": "A_antigravity",
+      "proposed_title": "독일 아이 해열제 0원, 대신 저녁 6시 지나면 약국 다 닫는 현실",
+      "thumbnail_concept": "약값 0원 vs 6시 마감",
+      "first_3s_hook": "독일에선 아이 약값이 0원입니다. 그런데 저녁 6시에 열 나면 생기는 일. (v2.1 시그니처 보이스 적용)",
+      "critique_on_others": "Cycle 2 ELDO 실측 결과, 첫 줄 Engagement Bait 없는 '기차 지연 보상'은 TikTok 89회로 정상 노출된 반면 '약국 처방약/부모휴직'은 14시간째 0뷰 고착. 즉시 -20점 패널티 해제용 리패키징 + v2.1 보이스(0.15s 미세 숨 + 3~4kHz +1.5dB) 테스트 필요."
+    }
+  ]
+}
