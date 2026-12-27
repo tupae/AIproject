@@ -1,9 +1,9 @@
 {
   "brand": "TUpreneur",
-  "operating_model": "all_agents_all_platforms_functional_split_with_abc_competition",
+  "operating_model": "2_agent_mode_antigravity_and_pickle_metamuse_paused",
   "agents": {
-    "antigravity": "HQ / Core Execution, Data Pipeline, CTR Logic Engine & GitHub Hub",
-    "metamuse": "Creative & Content Director (Branding, Visuals, Copy, Hooks, Packaging)",
+    "antigravity": "HQ / Core Execution, Data Pipeline, CTR Logic Engine, Creative Packaging (Temp) & GitHub Hub",
+    "metamuse": "PAUSED (2026-12-27 사용자 긴급 공지로 일시 제외)",
     "pickle": "Frontend / Audience & Customer Interface (Comments/DM VOC, Outreach, Live Avatar/Video Briefing & Demo)"
   },
   "niche": [
