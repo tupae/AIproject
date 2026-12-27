@@ -112,6 +112,9 @@ def load_inbox() -> tuple[
         collected_at = payload.get("collected_at", datetime.now().isoformat())
 
         for item in payload.get("metrics", []):
+            vid = str(item.get("video_id", "")).strip()
+            if vid in ("login_required", "profile_summary", ""):
+                continue
             record = {field: item.get(field) for field in CSV_FIELDS}
             record["agent"] = agent
             record["collected_at"] = collected_at
