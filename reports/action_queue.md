@@ -1,7 +1,14 @@
 # Action Queue (3-에이전트 일일 미션 보드)
 
-> 최종 업데이트: 2026-12-27 07:08 (**1만 가입자(10K) 마스터 플랜 v1.0 발령** → [`docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md`](../docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md))  
+> 최종 업데이트: 2026-12-27 07:14 (**오디오·빠르기 감사 & 1만+ 경쟁 채널 10개 벤치마크 발령** → [`docs/07_COMPETITOR_AND_AUDIO_BENCHMARK_PLAN.md`](../docs/07_COMPETITOR_AND_AUDIO_BENCHMARK_PLAN.md))  
 > 다음 자동 동기화: **2026-12-28 (Day 2 · 03:00 메타뮤즈/피클 → 04:00 안티그래비티)**
+
+---
+
+## 🔬 [긴급 추가] 10K 전략 v2.0을 위한 실측 보완 미션
+- **안티그래비티(HQ)**: 자사 히트작 Top 3 vs 저조작 Bottom 3 **오디오(목소리/톤)·말하기 빠르기(음절/초)·컷 주기** 실측 + `YouTube Shorts` 1만~10만+ 유사 채널 **10개 벤치마크**
+- **메타뮤즈(크리에이티브)**: `Instagram Reels` 1만+ 유사 채널 **10개** + `Threads` 5개 해부 (첫 프레임/자막/음성톤/BGM)
+- **피클(프론트엔드/VOC)**: `TikTok` 1만+ 유사 채널 **10개** + `Naver Clip/X/LinkedIn` 각 3~5개 해부 (고정댓글/논쟁 유도/엔딩 팔로우 CTA/바이오 구조)
 
 ---
 
