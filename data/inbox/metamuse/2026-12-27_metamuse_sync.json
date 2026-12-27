@@ -1,7 +1,7 @@
 {
   "agent": "metamuse",
   "role": "creative_director",
-  "collected_at": "2026-12-27T03:00:00+01:00",
+  "collected_at": "2026-12-27T07:30:00+01:00",
   "metrics": [
     {
       "platform": "instagram",
@@ -492,6 +492,57 @@
       "thumbnail_concept": "0원인데 자리 없음",
       "first_3s_hook": "빈 교실+대기 명단 화면, 대사: '독일 유치원 공짜입니다. 단, 자리가 없습니다.'",
       "critique_on_others": "0원 절대 표현은 지역 조건 누락으로 신뢰 공격을 받음. 조건을 숨기지 말고 반전으로 쓰는 게 Track B의 견제 포인트."
+    },
+    {
+      "round": "R2_cycle1_launch",
+      "target_video": "독일 방학 12주 (YT 14뷰, 평균조회율 69.9%)",
+      "platform": "youtube/instagram/tiktok",
+      "track": "B_metamuse",
+      "proposed_title": "독일 방학 12주, 대신 부모 연차 파산하면 벌금까지?",
+      "thumbnail_concept": "12주 vs 연차 0일",
+      "first_3s_hook": "첫 프레임: 달력 12주가 빨갛게 번지고 연차 칸이 0으로 꺼짐. 자막 '연차 파산'. 대사(1.5초): '방학 12주, 연차는 6주뿐입니다.'",
+      "caption_first_line": "독일 방학 12주, 대신 부모 연차는 절반뿐이라 나머지 6주가 비상입니다.",
+      "ending_frame": "엔딩 A안 적용: '다음 편, 보증금 1년 묶이는 이유. 팔로우하면 매일 40초 독일 반전.'",
+      "reward_target": {
+        "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+        "zero_view_penalty": -20,
+        "note": "48h 실측 전이라 점수 null, CTR/Viewed%는 HQ 백필 필요"
+      },
+      "critique_on_others": "Track C '33일 공백'은 정확하나 벌금/파산급 손실 단어가 없어 첫 프레임 충돌이 약함. 단, 실제 벌금 조건은 본문에서 '무단결석 시 주별 벌금 가능'으로 조건 명시해 과장 방지."
+    },
+    {
+      "round": "R2_cycle1_launch",
+      "target_video": "독일 월세 보증금 (YT 37뷰/TikTok 162뷰 공통 승자)",
+      "platform": "youtube/instagram/tiktok",
+      "track": "B_metamuse",
+      "proposed_title": "독일 보증금 3개월치만, 대신 돌려받을 땐 0원 될 수도?",
+      "thumbnail_concept": "보증금 0원 위기",
+      "first_3s_hook": "첫 프레임: 열쇠 반납+통장 잔액 0원 그래픽 충돌. 자막 '돌려받으면 0원?'. 대사: '낼 땐 3개월치, 받을 땐 1년 묶입니다.'",
+      "caption_first_line": "독일 보증금은 3개월치 상한, 대신 반환은 최대 1년까지 묶일 수 있습니다.",
+      "ending_frame": "엔딩 B안 적용: 저장용 체크표 2초 고정 + '이사 전 이 표 저장, 다음 편 부모휴직 3년의 함정.'",
+      "reward_target": {
+        "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+        "zero_view_penalty": -20,
+        "note": "48h 실측 전 점수 null"
+      },
+      "critique_on_others": "Track A '한국 10분의 1'은 비교는 강하나 손실 반전이 뒤에 있음. 0원은 '될 수도'로 조건화해 신뢰 공격 차단."
+    },
+    {
+      "round": "R2_cycle1_launch",
+      "target_video": "독일 부모휴직 3년 (TikTok 0뷰 복구)",
+      "platform": "tiktok/youtube/instagram",
+      "track": "B_metamuse",
+      "proposed_title": "독일 부모휴직 3년 해고 0%, 대신 첫 돈은 3달 뒤 0원?",
+      "thumbnail_concept": "3년 vs 0원",
+      "first_3s_hook": "첫 프레임: 아기 침대 옆 빈 지갑+달력 3장 넘어감. 자막 '3년 vs 0원'. 대사: '해고는 0%, 그런데 첫 수당은 3달 뒤입니다.' 캡션 첫 줄 참여유도 절대 금지(0뷰 -20점).",
+      "caption_first_line": "독일 부모휴직은 3년, 대신 수당 입금까지 기다리는 기간이 함정입니다.",
+      "ending_frame": "엔딩 A안: '다음 편, 유치원 0원인데 자리 없는 이유. 매일 40초, 팔로우.'",
+      "reward_target": {
+        "formula": "R=0.25*S_hook+0.25*S_retention+0.20*S_viral+0.20*S_follow+0.10*S_comment",
+        "zero_view_penalty": -20,
+        "note": "0뷰 재발 시 -20, 첫 줄 CTA 제거가 1순위 변수"
+      },
+      "critique_on_others": "기존 0뷰 원인은 주제가 아니라 첫 줄/첫 프레임. 혜택(3년·해고0%)과 패널티(0원 대기)를 같은 프레임에 충돌시켜야 함."
     }
   ],
   "audit_notes": {
@@ -509,5 +560,230 @@
       "최신 2편(방학·보증금) Views 4 급락은 설명문형 첫 줄과 대가 반전 부재가 원인 후보, Round1 재포장 대상",
       "브랜드 톤 '부럽지만 대가 있는 독일 생활'은 일관되나 0원/100% 절대 표현과 운전·3D 등 타깃 이탈 주제가 신뢰와 정체성을 희석"
     ]
+  },
+  "ending_templates": [
+    {
+      "id": "ending_A_series_lockin",
+      "duration_sec": 3,
+      "visual": "다음 편 썸네일 카드가 오른쪽에서 슬라이드, 하단 고정 바 '매일 40초 독일 vs 한국 반전'",
+      "script": "다음 편은 [주제 예고]. 팔로우하면 매일 40초, 독일 반전 하나씩 갑니다.",
+      "caption_last_line_only": "팔로우하고 다음 편 놓치지 마세요 (캡션 맨 끝에만)",
+      "targets": "S_follow"
+    },
+    {
+      "id": "ending_B_save_table",
+      "duration_sec": 3,
+      "visual": "한독 비교표/체크리스트 풀프레임 2초 고정, 저장 아이콘 위치에 손가락 포인터",
+      "script": "이 표 저장해두세요. 다음 편 [주제]에서 더 센 반전 갑니다.",
+      "caption_last_line_only": "저장해두고 이사/입학 전에 다시 보세요 (캡션 맨 끝에만)",
+      "targets": "S_viral(저장/공유)+S_follow"
+    }
+  ],
+  "competitor_benchmarks": [
+    {
+      "platform": "instagram",
+      "username": "candy__wellness",
+      "followers": 86259,
+      "reference_url": "https://www.instagram.com/reel/DOAz8sBjNCA/",
+      "likes": 1000,
+      "comments": 73,
+      "views": null,
+      "first_frame_hook": "독일 엄마 정체성+질문형 첫 자막, 얼굴 클로즈업 거리 촬영",
+      "voice_tone_bgm": null,
+      "why_it_works": "전문성(골반기저근)+엄마 고통 = 저장/상담 전환, 바이오에 무료상담 링크",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "juragermanlog",
+      "followers": 140785,
+      "reference_url": "https://www.instagram.com/reel/DVQjvsFgjfI/",
+      "likes": 10000,
+      "comments": 36,
+      "views": null,
+      "first_frame_hook": "한독 가족 식탁 장면 자체가 썸네일, 자막은 가족 역학 프레임",
+      "voice_tone_bgm": null,
+      "why_it_works": "인물/가족 서사가 정보보다 강함, 유튜브 링크 바이오",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "everxnest",
+      "followers": 18934,
+      "reference_url": "https://www.instagram.com/reel/DOdHzhEDFFf/",
+      "likes": 1300,
+      "comments": 44,
+      "views": null,
+      "first_frame_hook": "원룸 침대정리 루틴+독일 일상 자막, 차분한 톤",
+      "voice_tone_bgm": null,
+      "why_it_works": "가이드북 링크로 저장 전환, 방문학생 니치 명확",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "flyingmom123",
+      "followers": 33837,
+      "reference_url": "https://www.instagram.com/reel/DUROSwciKgt/",
+      "likes": 800,
+      "comments": 26,
+      "views": null,
+      "first_frame_hook": "독일 시골+딸 둘 사진 오프닝, 내레이션 서사",
+      "voice_tone_bgm": null,
+      "why_it_works": "20년차 승무원 워킹맘 권위+가족, 마켓 링크 다수",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "stonegg_life",
+      "followers": 48202,
+      "reference_url": "https://www.instagram.com/reel/DUhVCZVDwRB/",
+      "likes": 340,
+      "comments": 18,
+      "views": null,
+      "first_frame_hook": "거울 메이크업 하며 한독 연애문화 차이 토킹",
+      "voice_tone_bgm": null,
+      "why_it_works": "뷰티 루틴에 문화비교 얹기, 얼굴 노출 신뢰",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "guribb177",
+      "followers": 37261,
+      "reference_url": "https://www.instagram.com/reel/DVBapbpiB6e/",
+      "likes": 630,
+      "comments": 6,
+      "views": null,
+      "first_frame_hook": "'자린고비 독일 교환학생 한달비용' 비용 숫자 제목",
+      "voice_tone_bgm": null,
+      "why_it_works": "금액 공개형은 저장 강함, 패션 링크 병행",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "studyrock2",
+      "followers": 58167,
+      "reference_url": "https://www.instagram.com/reel/DeWqX2-Rh3N/",
+      "likes": 450,
+      "comments": 23,
+      "views": null,
+      "first_frame_hook": "물병 들고 카메라 직시, 석사 자비유학 Q&A",
+      "voice_tone_bgm": null,
+      "why_it_works": "질문에 답하는 형식=댓글 재생산, 유튜브 연결",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "uyenninh",
+      "followers": 2240197,
+      "reference_url": "https://www.instagram.com/reel/DZshrhkOFzK/",
+      "likes": 42000,
+      "comments": 300,
+      "views": null,
+      "first_frame_hook": "'가구 있는 집' 반전 한 문장 토킹, 영어 자막",
+      "voice_tone_bgm": null,
+      "why_it_works": "독일 생활 반전을 글로벌 언어로, 협업 메일 바이오",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "sportlehrer_chong",
+      "followers": 13541,
+      "reference_url": "https://www.instagram.com/reel/Dcy0piEs_PB/",
+      "likes": 86000,
+      "comments": 1700,
+      "views": null,
+      "first_frame_hook": "밤 21시 한국 거리 셀피+'이 전환 미쳤다' 자막",
+      "voice_tone_bgm": null,
+      "why_it_works": "한독 시간대/활기 대비 한 장면, 댓글 폭발",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "instagram",
+      "username": "mayuri_in_germany",
+      "followers": 198413,
+      "reference_url": "https://www.instagram.com/reel/DN8pnxIDHcC/",
+      "likes": 330,
+      "comments": 17,
+      "views": null,
+      "first_frame_hook": "여행 풍경+독일 직장문화 정보 캡션",
+      "voice_tone_bgm": null,
+      "why_it_works": "육아+커리어 니치, 링크 허브 바이오",
+      "apply_to_track_b": "얼굴/가족/증빙 장면을 첫 프레임에, 숫자+반전 자막 6단어 이내, 바이오에 시리즈 약속+링크"
+    },
+    {
+      "platform": "threads",
+      "username": "jai___m1222",
+      "followers": null,
+      "reference_url": "https://www.threads.com/@jai___m1222/post/DhUgK56mPAi",
+      "likes": 180,
+      "comments": 17,
+      "views": null,
+      "first_frame_hook": "귀국 후 안 답답한 것들 리스트형 텍스트",
+      "voice_tone_bgm": null,
+      "why_it_works": "목록+공감, 답글 유도",
+      "apply_to_track_b": "영상 대신 숫자 리스트/비교 이미지 1장+판정 질문 마감, 팔로워 수 미확인이라 null 유지"
+    },
+    {
+      "platform": "threads",
+      "username": "yourlife_abroad",
+      "followers": null,
+      "reference_url": "https://www.threads.com/@yourlife_abroad/post/DhakBrsoORZ",
+      "likes": 16,
+      "comments": 6,
+      "views": null,
+      "first_frame_hook": "부모휴직 중 한국에서 그리운 독일 5가지 리스트",
+      "voice_tone_bgm": null,
+      "why_it_works": "숫자 리스트+역방향 그리움",
+      "apply_to_track_b": "영상 대신 숫자 리스트/비교 이미지 1장+판정 질문 마감, 팔로워 수 미확인이라 null 유지"
+    },
+    {
+      "platform": "threads",
+      "username": "daylog_de",
+      "followers": null,
+      "reference_url": "https://www.threads.com/@daylog_de/post/DgfE6cFiDDP",
+      "likes": 97,
+      "comments": 22,
+      "views": null,
+      "first_frame_hook": "독일 모순 3가지(무설탕 등) 텍스트",
+      "voice_tone_bgm": null,
+      "why_it_works": "모순 지적=논쟁 댓글",
+      "apply_to_track_b": "영상 대신 숫자 리스트/비교 이미지 1장+판정 질문 마감, 팔로워 수 미확인이라 null 유지"
+    },
+    {
+      "platform": "threads",
+      "username": "parksundal.insta",
+      "followers": null,
+      "reference_url": "https://www.threads.com/@parksundal.insta/post/DgZnZ-qkyzi",
+      "likes": 96,
+      "comments": 3,
+      "views": null,
+      "first_frame_hook": "한일독스페인 저녁 8시 3컷 만화",
+      "voice_tone_bgm": null,
+      "why_it_works": "이미지 비교 한 장, 저장/공유",
+      "apply_to_track_b": "영상 대신 숫자 리스트/비교 이미지 1장+판정 질문 마감, 팔로워 수 미확인이라 null 유지"
+    },
+    {
+      "platform": "threads",
+      "username": "dokhanjumma",
+      "followers": null,
+      "reference_url": "https://www.threads.com/@dokhanjumma/post/DZU7pWIAkRc",
+      "likes": 22,
+      "comments": 9,
+      "views": null,
+      "first_frame_hook": "독일 임차인 보호→내집마련 유인 약화 논쟁 글",
+      "voice_tone_bgm": null,
+      "why_it_works": "주거 논쟁형, 반박 댓글",
+      "apply_to_track_b": "영상 대신 숫자 리스트/비교 이미지 1장+판정 질문 마감, 팔로워 수 미확인이라 null 유지"
+    }
+  ],
+  "cycle1_launch_checklist": {
+    "caption_first_line_engagement_bait": "금지 (0뷰 -20점)",
+    "formula": "[숫자/혜택]+[대신/그런데]+[벌금·제적·0원·100% 폐쇄 반전]",
+    "priority_order": [
+      "부모휴직 0뷰 복구(첫 줄 교체)",
+      "보증금 공통 승자 리패키징",
+      "방학 12주 연차 파산 프레임"
+    ],
+    "plan_review_note": "10K plan_review는 action_queue 지시대로 2026-12-28 파일에 제출 예정"
   }
 }
