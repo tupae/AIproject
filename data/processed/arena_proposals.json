@@ -37,38 +37,74 @@
   },
   {
     "round": "R1",
-    "target_video": "[비포/애프터] 10초 만에 우리 집 비밀정원으로 만드는 치트키 (Florify)",
+    "target_video": "독일 아이 방학 1년에 12주 (DhZzMzGKeRV, Views 4)",
+    "platform": "instagram",
+    "track": "B_metamuse",
+    "proposed_title": "방학 12주, 연차는 6주뿐인 독일 부모의 계산법",
+    "thumbnail_concept": "12주 vs 6주",
+    "first_3s_hook": "화면 좌우 분할 달력 대결, 대사: '아이 방학 12주, 부모 연차 6주. 나머지 6주는 누가 봅니까?'",
+    "critique_on_others": "Track A 데이터안은 숫자 나열로 끝나기 쉽고 Track C 현장안은 경험담에 머물 위험. 부모의 시간 충돌 장면을 첫 프레임에 시각화해야 클릭이 생김.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 월세 보증금 3개월치 상한 (DhXJMIsKEV7, Views 4)",
+    "platform": "instagram",
+    "track": "B_metamuse",
+    "proposed_title": "독일 보증금, 낼 땐 3개월치 돌려받을 땐 최대 1년",
+    "thumbnail_concept": "보증금 1년 묶임",
+    "first_3s_hook": "열쇠 반납 장면 위 자막 '보증금 1년 묶임', 대사: '독일은 보증금 상한은 착한데, 반환은 최대 1년 걸립니다.'",
+    "critique_on_others": "법조문 정확도 경쟁은 클릭을 못 만듦. Track A/C가 상한 숫자만 밀면 대가 반전이 사라짐. 손실 회피가 훅이어야 함.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 유치원 보육료 0원 (DhHlDq0Ks5n, Views 123, 캡션 첫 줄 CTA)",
+    "platform": "instagram",
+    "track": "B_metamuse",
+    "proposed_title": "독일 유치원 0원인데, 태어나자마자 원서 20곳 쓰는 이유",
+    "thumbnail_concept": "0원인데 자리 없음",
+    "first_3s_hook": "빈 교실+대기 명단 화면, 대사: '독일 유치원 공짜입니다. 단, 자리가 없습니다.'",
+    "critique_on_others": "0원 절대 표현은 지역 조건 누락으로 신뢰 공격을 받음. 조건을 숨기지 말고 반전으로 쓰는 게 Track B의 견제 포인트.",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "round": "R1",
+    "target_video": "독일 초등학교 오후 1시 하교? 사교육·시험 0개인데 10살에 진로 결정",
     "platform": "youtube",
     "track": "C_pickle",
-    "proposed_title": "베란다 창고 치우는 데 0원? 사진 한 장으로 10초 만에 정원 바꾸기",
-    "thumbnail_concept": "잡동사니 베란다 → 정원 (시공비 0원)",
-    "first_3s_hook": "우리 집 베란다도 창고로 썩고 있지 않나요? 시공비 0원으로 10초 만에 바꿔봤습니다.",
-    "critique_on_others": "앱 이름(Florify)이나 '치트키' 같은 공급자 표현보다 시청자가 당장 공감하는 '베란다 창고·시공비 0원' 생활 언어가 클릭 장벽이 낮습니다.",
+    "proposed_title": "10살에 인생 진로가 결정된다고? 한국 엄마들이 보면 충격받는 독일 초등 현실",
+    "thumbnail_concept": "10살 = 진로 확정 (시험 0개)",
+    "first_3s_hook": "사교육도 시험도 없는데 만 10살에 대학 갈 애랑 기술 배울 애를 나눈다면 믿으시겠어요?",
+    "critique_on_others": "조회수 2회로 가장 낮았던 이유는 '오후 1시 하교'가 평범하게 들려서입니다. 상위 1.2천회 쇼츠처럼 '10살 진로 확정'의 충격 반전을 제일 앞에 세워야 합니다.",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   },
   {
     "round": "R1",
-    "target_video": "독일 아이 방학 1년에 12주(평일 63일) vs 부모 연차 30일",
-    "platform": "threads",
+    "target_video": "독일 학교 방학 1년에 12주(2026년), 맞벌이 부모가 비상 걸리는 이유",
+    "platform": "youtube",
     "track": "C_pickle",
-    "proposed_title": "독일 아이 방학 연 12주인데 부모 연차는 30일… 나머지 6주는 어떻게 버틸까?",
+    "proposed_title": "독일 방학 63일 vs 부모 연차 30일… 나머지 33일은 법적으로 누가 볼까?",
     "thumbnail_concept": "방학 63일 vs 연차 30일",
-    "first_3s_hook": "독일 살면 방학 길어서 부럽다고요? 부모 연차 30일로 방학 63일 버티는 현실 계산해 봤습니다.",
-    "critique_on_others": "단순 일수 안내보다 '나머지 33일 어떻게 메우나'라는 부모의 실제 고민을 첫 문장에 걸어야 저장·댓글 전환이 나옵니다.",
+    "first_3s_hook": "독일 살면 방학 길어서 부럽다고요? 부모 연차 다 써도 33일이 빕니다.",
+    "critique_on_others": "단순 제도 안내보다 '33일 공백'이라는 구체적 숫자 대비가 시청자 궁금증을 훨씬 강하게 찌릅니다.",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   },
   {
     "round": "R1",
-    "target_video": "한국 운전면허 70만 원 vs 독일 운전면허 500만 원",
-    "platform": "naver_clip",
+    "target_video": "독일 운전면허 500만 원 vs 한국 70만 원, 아우토반까지 필수",
+    "platform": "youtube",
     "track": "C_pickle",
-    "proposed_title": "독일 운전면허 500만 원, 돈값 할까? 아우토반 직접 타보고 느낀 현실 차이",
+    "proposed_title": "500만 원 내고 따는 독일 운전면허, 대신 아우토반 사고율이 낮은 진짜 이유",
     "thumbnail_concept": "70만 원 vs 500만 원",
     "first_3s_hook": "한국 70만 원, 독일 500만 원. 욕하면서도 막상 독일서 운전해 보면 왜 비싼지 바로 체감됩니다.",
-    "critique_on_others": "가격 비교만 던지면 구경하고 지나갑니다. 경험자(교환 vs 현지 취득)가 바로 참전할 수 있는 갈등 축이 필요합니다.",
+    "critique_on_others": "현재 607회로 중상위권인데, 아우토반(1.1천회) 수요와 결합해 '가격 이유/안전 체감'으로 넓히면 1천회 이상 재도약 여지가 큽니다.",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   }
 ]

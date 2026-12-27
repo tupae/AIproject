@@ -2,12 +2,12 @@
   {
     "platform": "youtube",
     "source_type": "comment",
-    "raw_audience_quote": "공개 영상은 Florify AI 베란다 정원 영상(조회 17회) 1건만 노출, 반면 최근 X·쓰레드·네이버 클립은 '독일 vs 한국 생활 비교' 시리즈 집중",
-    "pain_point": "유튜브 채널 정체성과 최근 7개 플랫폼 콘텐츠 주제가 엇갈려 신규 유입 시청자가 채널 주제를 한눈에 파악하기 어려움",
+    "raw_audience_quote": "상위 5편(지하철 개찰구 1.2천, 공병 보증금 1.2천, 일요일 휴무 1.2천, 아우토반 1.1천, 대학 제적 1천) vs 하위 5편(초등 1시 하교 2회, 돌봄 휴가 9회, 방학 12주 14회, 부모휴직 23회, 약국 27회)",
+    "pain_point": "한국인 누구나 상상 가능한 '벌금·0원 반전·생활 규칙'(1,000~1,200회)과 달리 '독일 맞벌이/육아/세입자 제도' 주제는 타깃이 좁아 유튜브 쇼츠 초기 노출이 2~36회로 급감",
     "lead_priority": "high",
-    "suggested_action": "유튜브 @taeungpae에도 최근 반응 좋은 '독일 vs 한국 생활 비교' 쇼츠를 동기화하고 채널 설명을 TUpreneur/독일생활·AI 실무 축으로 정리",
+    "suggested_action": "쇼츠 훅을 '독일 육아 제도'에서 '한국과 정반대인 생활 반전/숫자 충격' 중심으로 넓히고, 상위 1,000회+ 시리즈의 후속편(독일 마트/교통/벌금)을 우선 배치",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   },
   {
     "platform": "threads",
@@ -17,7 +17,7 @@
     "lead_priority": "medium",
     "suggested_action": "초기에는 '1번 vs 2번 숫자만' 또는 '총 얼마 드셨나요?(300만/400만/500만+)'처럼 1초 만에 답할 수 있는 선택지형 CTA로 통일",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   },
   {
     "platform": "x",
@@ -27,6 +27,6 @@
     "lead_priority": "low",
     "suggested_action": "Mikel 메일은 보류 유지. 링크드인/유튜브/쓰레드 프로필에 TUpreneur 문의 창구·데모 안내 문구 추가 검토",
     "agent": "pickle",
-    "collected_at": "2026-12-27T03:05:00+01:00"
+    "collected_at": "2026-12-27T06:58:00+01:00"
   }
 ]

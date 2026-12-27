@@ -8,5 +8,75 @@
     "recommended_angle": "CTA('1번/2번')는 무조건 캡션 맨 끝으로 내리고, 첫 줄은 숫자 대비나 갈등 상황으로 시작",
     "agent": "antigravity",
     "collected_at": "2026-12-27T04:02:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "topic": "첫 3초 대사 밀도: 잘되는 Shorts는 10-11단어, 약한 쪽 8-9단어",
+    "reference_url": "https://shortsdna.com/guides/youtube-shorts-hooks",
+    "hook_pattern": "인사·설정 삭제, 첫 문장에 숫자 결론+반전 예고, 빠른 발화와 잦은 화면 전환",
+    "why_it_works": "스와이프 결정이 1.5초 안에 일어나고 느린 인트로는 채널 평균 대비 조회수 하락과 연관",
+    "recommended_angle": "'독일 초등 1시 하교, 대신 부모가 죽습니다'처럼 숫자+대가 한 문장 훅",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "instagram",
+    "topic": "저장·공유가 좋아요보다 강한 랭킹 신호, 캐러셀 저장 설계",
+    "reference_url": "https://henify.com/blog/instagram-saves-and-shares",
+    "hook_pattern": "첫 프레임 훅, 마지막 프레임 저장할 표/체크리스트, 배우자에게 보내기 CTA",
+    "why_it_works": "저장은 유틸리티 신호, 공유는 사회적 신호로 비팔로워 도달을 키움",
+    "recommended_angle": "릴스 마지막 2초에 한독 비교표 고정, 캡션 첫 줄은 숫자 훅으로 교체",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "topic": "판정 질문으로 끝나는 대화형 글, 사진+짧은 글 우세",
+    "reference_url": "https://delta240mvt.com/en/blog/how-to-get-followers-on-threads/",
+    "hook_pattern": "숫자 있는 장면 한 줄 + A or B 판정 질문 마감, 링크·해시태그 벽 제거",
+    "why_it_works": "질문 마감 글이 상위 20% 진입 확률 약 2배라는 데이터, 답글이 핵심 신호",
+    "recommended_angle": "영상 대신 숫자 카드 사진 1장 + '방학 12주 vs 연차 6주, 누가 이기나요?'",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "topic": "첫 프레임 자막 6단어 이내 + 대사 동시 훅, 무음 시청 대응",
+    "reference_url": "https://getprooven.com/guides/tiktok-hooks/",
+    "hook_pattern": "반박형 주장/장면 투입형 오프닝, 화면 텍스트는 짧은 약속 한 줄",
+    "why_it_works": "바이럴 영상 72%가 대사와 화면 텍스트 동시 사용, 첫 3초에 요점 제시 권고",
+    "recommended_angle": "첫 프레임 '보증금 1년 묶임' 3단어 자막 + 대사 반전",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "topic": "100만뷰 제목 공식: 금액·기간·개수 숫자와 전후 대비",
+    "reference_url": "https://blog.mugimaker.com/video-titles-100",
+    "hook_pattern": "처음과 지금, 한국과 독일을 한 줄에 병치하는 숫자 제목",
+    "why_it_works": "고조회 제목 절반에 숫자가 있고 전후 대비형이 반복 등장",
+    "recommended_angle": "'한국 학원 월20만, 독일 클럽 월2만' 검색형 제목으로 클립·블로그 동시 최적화",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "x",
+    "topic": "답글·인용이 좋아요보다 훨씬 강한 신호, 텍스트 우선",
+    "reference_url": "https://hypeshifu.com/learn/x-marketing/",
+    "hook_pattern": "구체 숫자 하나+답할 거리 있는 주장, 첫 글이 전체 요점을 담는 스레드",
+    "why_it_works": "랭킹이 답글·인용·체류시간을 예측해 가중, 링크 글은 약함",
+    "recommended_angle": "영상 링크 대신 '독일 연차 30일, 대신 담당자 휴가면 병원 예약 3주 대기' 텍스트+질문",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
+  },
+  {
+    "platform": "linkedin",
+    "topic": "첫 10초에 문제·숫자·의견 제시, 무음 자막 설계",
+    "reference_url": "https://www.asendify.co/blog/is-there-a-guide-on-hooks-for-linkedin-video-posts/",
+    "hook_pattern": "자기소개 삭제, 첫 문장 직무 문제 제기, 화면 텍스트 5-10단어",
+    "why_it_works": "업무 중 스크롤하는 시청자는 직무 관련 구체 숫자와 의견에 반응",
+    "recommended_angle": "'아이 아프면 각자 15일, 한국 회사였다면?' 직장인 언어 재포장",
+    "agent": "metamuse",
+    "collected_at": "2026-12-27T03:00:00+01:00"
   }
 ]
