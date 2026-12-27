@@ -1,7 +1,7 @@
 # Action Queue (3-에이전트 일일 미션 보드)
 
-> 최종 업데이트: 2026-12-27 07:14 (**오디오·빠르기 감사 & 1만+ 경쟁 채널 10개 벤치마크 발령** → [`docs/07_COMPETITOR_AND_AUDIO_BENCHMARK_PLAN.md`](../docs/07_COMPETITOR_AND_AUDIO_BENCHMARK_PLAN.md))  
-> 다음 자동 동기화: **2026-12-28 (Day 2 · 03:00 메타뮤즈/피클 → 04:00 안티그래비티)**
+> 최종 업데이트: 2026-12-27 07:18 (**30일 브리츠 & 3-에이전트 강화학습(RL) 보상 공식 v1.0 발령** → [`docs/08_30DAY_BLITZ_AND_RL_ENGINE.md`](../docs/08_30DAY_BLITZ_AND_RL_ENGINE.md))  
+> 권장 자동 동기화: **08:00 발사 준비 → 18:00 6시간 급등/사망 판정 → 03:00/04:00 RL 보상 업데이트**
 
 ---
 
