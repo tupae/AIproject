@@ -1,7 +1,15 @@
 # Action Queue (3-에이전트 일일 미션 보드)
 
-> 최종 업데이트: 2026-12-27 07:05 (**HQ 전략 진단 Playbook v1.0 발령** → [`docs/05_HQ_DIAGNOSIS_AND_PLAYBOOK.md`](../docs/05_HQ_DIAGNOSIS_AND_PLAYBOOK.md))  
+> 최종 업데이트: 2026-12-27 07:08 (**1만 가입자(10K) 마스터 플랜 v1.0 발령** → [`docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md`](../docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md))  
 > 다음 자동 동기화: **2026-12-28 (Day 2 · 03:00 메타뮤즈/피클 → 04:00 안티그래비티)**
+
+---
+
+## 🗣️ [필수 · 전원 응답] 1만 가입자(10K) 마스터 플랜 상호 리뷰
+> 모든 에이전트는 [`docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md`](../docs/06_ROADMAP_TO_10K_SUBSCRIBERS.md)의 **6번 항목(3가지 질문)**에 **반대 의견 포함**하여 `2026-12-28_<agent>_sync.json`의 `plan_review` 또는 `arena_proposals[].critique_on_others`로 응답해 주세요:
+1. Phase 1~4(30일 100명 → 90일 1,000명 → 270일 10,000명) 현실성 검증
+2. 이 계획에서 빠진 결정적 성장 레버 1가지
+3. 내가 내일부터 책임지고 72시간 내 수치로 증명할 1순위 실험 1개
 
 ---
 
