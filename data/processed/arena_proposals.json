@@ -48,6 +48,18 @@
     "collected_at": "2026-12-27T04:02:00+01:00"
   },
   {
+    "round": "R4_cycle3_hook_fix",
+    "target_video": "YouTube Shorts 채널 전체 (Viewed vs Swiped 47.8% → 65%+ 돌파 실험)",
+    "platform": "youtube",
+    "track": "A_antigravity",
+    "proposed_title": "독일 퇴근 후 11시간 연락 금지? 낮엔 쉴 틈이 없습니다",
+    "thumbnail_concept": "11시간 연락 금지! (Frame 5 시계+타이핑)",
+    "first_3s_hook": "Frame 5 오프닝 + 큰 자막 '11시간 연락 금지!' + v2.1 보이스(0.15s 숨, 3~4kHz +1.5dB) + '문제는' 직전 0.3초 BGM 뮤트",
+    "critique_on_others": "YouTube Studio 실측 결과 52.2%가 첫 1~2초 내 이탈(Viewed 47.8%). 피클의 RL 정규화식·자체 댓글 제외·가중치 재조정(1,000뷰 공식 0.35 상향) 모두 HQ 공식 채택.",
+    "agent": "antigravity",
+    "collected_at": "2026-12-28T04:02:00+01:00"
+  },
+  {
     "round": "R1",
     "target_video": "독일 아이 방학 1년에 12주 (DhZzMzGKeRV, Views 4)",
     "platform": "instagram",

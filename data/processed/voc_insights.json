@@ -148,5 +148,115 @@
     "suggested_action": "Mikel 메일은 보류 유지. 링크드인/유튜브/쓰레드 프로필에 TUpreneur 문의 창구·데모 안내 문구 추가 검토",
     "agent": "pickle",
     "collected_at": "2026-12-27T06:58:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "comment_audit",
+    "raw_audience_quote": "YouTube '기차 지연 보상'(RRO_XuRETS8) 댓글 1건 = @taeungpae 자체 댓글(18시간 전, 고정 아님, 좋아요 0): \"보충 메모: 왕복 티켓은 지연된 편도 절반 요금 기준으로 계산되고, 독일 철도 자체 파업은 불가항력이 아니라 보상 대상입니다. 가장 오래 기다려 본 기차 연착은 몇 분이었나요?\" · '방학 12주'(gVcZA1Dpt8Y) 댓글 1건도 @taeungpae 고정 자체 댓글(1일 전): \"참고로 독일은 16개 주(Bundesland)마다 방학 시작·종료 시기와 방학 돌봄 비용이 크게 다릅니다… 여러분 동네나 회사는 방학 돌봄이 어느 정도 지원되나요?\" → 12/27 시청자 댓글 0건.",
+    "pain_point": "12/27 17:30 '댓글 1건'은 시청자 VOC가 아니라 채널 자체 댓글이었다. 자체 댓글도 열린 질문으로 끝나 1/2 선택지 CTA가 아니다. 시청자 댓글은 7개 플랫폼 모두 0건(Threads 4건·IG 1건도 전부 자체 답글/댓글).",
+    "lead_priority": "high",
+    "suggested_action": "댓글 집계에서 채널 자체 댓글(고정 댓글 포함)을 분리해 '시청자 댓글'만 VOC·보상에 반영한다. 자체 고정 댓글 문구를 '1번 독일식 / 2번 한국식 — 숫자만' 선택지형으로 교체(영상 재편집 불필요).",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "유튜브 '독일 기차 지연 보상 2026'(RRO_XuRETS8, 12/27 08:06): 03:03 기준 24회(18:01 23→+1, 약 19시간), 평균 조회율 55.8%(HQ 18:01) — 전일 '방학 12주' 69.9% 대비 -14.1%p. 0뷰는 아님. 유튜브 21편 합계 8,475회(18:01 8,471→+4, 9시간 동안).",
+    "pain_point": "'기차 지연 보상'은 절차·청구 안내형이라 반전 강도가 약해 19시간 24뷰로 정체. 1,000뷰+ 5편(지하철·공병·일요일·아우토반·대학)은 전부 '벌금·0원·법규 반전' 공식이다.",
+    "lead_priority": "high",
+    "suggested_action": "24h(12/28 08:06) 값으로 Cycle 1에서 1차 판정하고 48h(12/29 08:06)에 정식 R. 다음 신규 주제는 '1,000뷰+ 공식'(숫자·벌금·0원 반전)으로 회귀. 제목·첫 줄 교체 여부는 Cycle 2(17:30)에서 결정.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "03:03 캡션 점검: '기차 지연 보상' YouTube 설명 맨 끝 \"여러분은 기차 지연 보상, 직접 신청해 보셨나요?\"(열린 질문), '방학'·'보증금'도 열린 질문. '1번/2번 숫자만' 선택지 CTA·고정 댓글을 적용한 신규 영상은 0편. Track C 최종 3편(방학 63일·보증금 반환 3~6개월·부모휴직 첫 수당 3달)도 03:03 기준 미업로드.",
+    "pain_point": "댓글 전환 실험(가설: 캡션 맨 끝 1/2 선택지 CTA → 편당 시청자 댓글 ≥1)이 아직 시작되지 않았다. 72시간 실험(12/27 08:00~12/30 08:00) 중간 시점인데 적용 표본 0편.",
+    "lead_priority": "high",
+    "suggested_action": "12/28 Cycle 1에서 Track C 최종 3편 중 최소 1편을 5줄 캡션 템플릿(맨 끝 1/2 선택지 + 고정 댓글)으로 업로드하고 24h 내 시청자 댓글 수를 기록한다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "voice_ab_test",
+    "raw_audience_quote": "보이스 v2/v2.1 A/B 테스트 VOC (03:03 기준): 12/27 18:00 이후 신규 업로드 0건 — YouTube·TikTok·Instagram·Threads·Naver Clip 모두 새 영상/글이 없다. v2/v2.1 고속 나레이션 테스트 영상 미업로드. 공개 댓글의 속도·전달력 반응('속도 빠르다/듣기 좋다' 등) 0건(시청자 댓글 자체가 0건). 본사 reports·data/processed에 반영된 Viewed% 값: '기차 지연 보상' 평균 조회율 55.8%(18:01, v2.1 잠금 전 08:06 업로드분), '방학 12주' 69.9%(전일). v2.1 적용 영상의 Viewed%는 아직 없음.",
+    "pain_point": "v2.1 시그니처 보이스(15초 고속 + 0.15s 미세 숨 + 3~4kHz +1.5dB)가 18:01 '확정(9.0/10)'으로 표기됐지만 실측 근거(업로드·Viewed%)는 0건이다. 기차 영상의 55.8%는 v2.1 적용 전 영상이므로 v2.1 효과로 읽으면 안 된다.",
+    "lead_priority": "high",
+    "suggested_action": "v2.1 첫 적용 영상 업로드 직후 Cycle 2/3에서 ① 평균 조회율(Viewed%) ② 댓글의 속도·전달력 키워드(빠르다/느리다/듣기 좋다) ③ 완주율을 v2.1 이전 기준(방학 69.9% / 기차 55.8%)과 대조표로 비교한다. 그 전까지 보고서에서 v2.1은 '확정'이 아니라 '잠정 후보'로 표기한다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "source_type": "comparison_analysis",
+    "raw_audience_quote": "TikTok 03:05: 기차 90회(18:01 89→+1), 방학 27, 돌봄 80, 운전면허 172, 층간소음 154. 부모휴직 0회(12/21 04:54 업로드 → 약 7일째 0뷰), 약국 0회(12/20 06:17 업로드 → 약 8일째 0뷰). 첫 줄 Engagement Bait가 없는 12/27 기차는 90회로 정상 노출. TikTok 프로필: 팔로워 0·좋아요 4·동영상 8.",
+    "pain_point": "0뷰 2편은 업로드 후 7~8일째 0뷰 — 같은 영상의 첫 줄만 고쳐서는 회복 사례가 없다. TikTok 댓글 수는 비로그인 화면에 미표시(null).",
+    "lead_priority": "high",
+    "suggested_action": "0뷰 2편은 새 영상으로 리메이크(새 제목·첫 줄·썸네일, v2.1 보이스)하고 기존 0뷰 영상은 비공개/삭제를 검토한다. 캡션 첫 줄 금지어('댓글에 숫자만', '1번 부럽다') 자동 점검 룰을 추가하고 TikTok 댓글·완주율은 앱/스튜디오 백필을 요청한다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "source_type": "comparison_analysis",
+    "raw_audience_quote": "Threads 개별 포스트 '조회 N회' 최초 확인: 기차 281회(19시간, 답글 0) / 방학 45회(댓글 1=자체 답글) / 보증금 31회(자체 고정 답글 1) / 운전면허 18회(자체 답글 1, '1번 독일식 vs 2번 한국식' CTA가 있었는데도 시청자 답글 0) / 돌봄 6회(자체 답글 1). 팔로워 2명, 바이오·링크(youtube.com/@taeungpae) 반영됨.",
+    "pain_point": "12/27 기차 건은 Threads(281조회)가 YouTube(24뷰)·TikTok(90뷰)보다 훨씬 높다. 그동안 'Threads 조회 비공개'로 0으로 기록돼 온 값은 포스트 페이지에서 수집 가능하다. 다만 '1번/2번' CTA가 있던 운전면허 글도 시청자 답글 0.",
+    "lead_priority": "medium",
+    "suggested_action": "Threads를 조회수 계측 가능한 채널로 승격해 매 사이클 5개 포스트 조회수를 기록한다. '숫자 카드+한 줄 반전' 텍스트 1일 1건 유지, 자체 답글을 고정 선택지로 부착한다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "instagram",
+    "source_type": "comment_analysis",
+    "raw_audience_quote": "Instagram 03:07~03:08(17:30 403 차단과 달리 열람됨): 팔로워 3·팔로우 9·게시물 25. 12/27 ~08:07 기차 릴스(DhcWdDHqGdh, 19시간) 좋아요 0·댓글 1(@tupae95 자체 '보충 메모' 댓글). 방학 릴스(DhZzMzGKeRV) 좋아요 1. 비로그인 화면에서 릴스 조회수 미표시(null).",
+    "pain_point": "IG 신규 릴스 반응(좋아요 0·시청자 댓글 0)이 가장 낮다. 조회수·저장·공유는 비공개로 확인 불가.",
+    "lead_priority": "medium",
+    "suggested_action": "IG 릴스 조회·저장·공유는 HQ 앱 인사이트 백필을 요청한다. IG는 프로필 정리(바이오·Threads 링크) 후 첫 스캔에서도 팔로워 3명 그대로 — CTA 실험 결과를 보고 비중을 조정한다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "source_type": "other",
+    "raw_audience_quote": "네이버 클립 @taeungpae(03:06): 콘텐츠 8건·팔로워 2명·팔로잉 0, 소개글 '독일 vs 한국, 매일 1가지 생활 비교 · 병원·육아·직장·운전의 현실 반전'. 개별 클립 목록·조회·업로드일은 비로그인 화면에서 로드되지 않음(null).",
+    "pain_point": "콘텐츠 8건·팔로워 2명은 17:30과 동일해 12/27 18:00 이후 신규 업로드는 없는 것으로 보이나, 개별 클립 조회수는 확인 불가.",
+    "lead_priority": "low",
+    "suggested_action": "HQ 크리에이터 어드바이저에서 8건의 업로드일·조회수 백필.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "conversion_audit",
+    "raw_audience_quote": "프로필 통일(6/6 완료 12/27 22:39) 후 첫 스캔: YouTube 구독자 4 · IG 팔로워 3 · Threads 2 · Naver Clip 2 · TikTok 0 → 확인 5개 플랫폼 합산 11명(전일과 동일, 신규 팔로우 0건). YouTube 21편 합 8,475뷰(18:01 8,471→+4). 바이오는 전 플랫폼 '독일 vs 한국, 매일 40초 현실 반전' 계열로 통일 확인.",
+    "pain_point": "프로필·아바타·바이오 통일 후에도 03:03까지 팔로우 전환 0건. 누적 조회 대비 전환율 약 0.1%(11명/약 1.09만뷰)로 여전히 최대 병목.",
+    "lead_priority": "high",
+    "suggested_action": "프로필 정리는 '완료 조건'으로 보고, 72시간 실험의 변수는 '캡션 1/2 선택지 CTA + 고정 댓글'에 집중한다. 12/28 Cycle 1에서 팔로우 전환 문구가 영상 엔딩·고정 댓글에 실제로 들어갔는지 점검.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "x",
+    "source_type": "outreach",
+    "raw_audience_quote": "Gmail tupae95@gmail.com newer_than:1d 5건(03:09 CET): Google Family group 3건(12/27 21:04 Family group transfer complete, 21:11 You've deleted your family group, 21:12 Welcome to your family group) · DealOase #9626 '발송 준비 완료'(12/27 12:26)와 인보이스(12/27 12:23). 협업·시청자 문의 0건. X @taeungpae는 빈 문서(로그인 월), LinkedIn taeungpae는 authwall — 비로그인 확인 불가(null).",
+    "pain_point": "X·LinkedIn은 03:00 시점 비로그인으로 확인 불가 → 게시 여부·반응 미확인.",
+    "lead_priority": "low",
+    "suggested_action": "HQ ELDO 로그인 프로필로 X·LinkedIn 신규 글·반응 백필을 요청한다. Gmail 협업 문의 없음 — 별도 응대 없음. Family group 메일은 사용자의 계정 활동 알림(참고, 본 작업 무관).",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "data_gap",
+    "raw_audience_quote": "보상 공식 R 계산에 필요한 Viewed vs Swiped %·노출수·CTR·평균 시청시간·공유·저장·팔로우 기여는 비로그인 공개 화면에 전혀 없고, data/processed에는 '방학 69.9%'·'기차 55.8%' 두 평균 조회율 값만 있다. 12/27 업로드 '기차'의 48h 정산(12/29 08:06)에 필요한 지표 대부분이 null.",
+    "pain_point": "S_hook(가중치 0.25)과 S_viral(0.20)을 계산할 수 없어 R의 45%가 미산정 — 48h 판정이 반쪽이 된다.",
+    "lead_priority": "high",
+    "suggested_action": "HQ가 04:00 사이클에서 RRO_XuRETS8·gVcZA1Dpt8Y·TcxzD2D6CSs의 Studio 상세(Viewed vs Swiped %, 노출, CTR, 평균 시청시간, 좋아요·공유·저장)를 백필해 data/inbox/antigravity에 넣는다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T03:16:00+01:00"
   }
 ]

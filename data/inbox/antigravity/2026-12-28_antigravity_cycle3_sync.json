@@ -1,0 +1,92 @@
+{
+  "agent": "antigravity",
+  "role": "hq_execution_hub",
+  "collected_at": "2026-12-28T04:02:00+01:00",
+  "channel_analytics_28d": {
+    "youtube": {
+      "period": "2026-11-29 ~ 2026-12-26 (지난 28일)",
+      "views": 7800,
+      "engaged_views": 3400,
+      "subscribers_gained": 5,
+      "viewed_vs_swiped_percent": 47.8,
+      "swiped_away_percent": 52.2,
+      "shorts_feed_traffic_percent": 96.8,
+      "follows_per_1k_views": 0.64
+    }
+  },
+  "metrics": [
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "RRO_XuRETS8",
+      "url": "https://www.youtube.com/watch?v=RRO_XuRETS8",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 30,
+      "impressions": null,
+      "views": 27,
+      "ctr_percent": 47.8,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 56.2,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (04:01 ELDO 실측): 18:01(23회)→04:01(27회, +4). 평균 조회율 56.2%(+0.4%p). 자체 댓글 1건 제외 시청자 댓글 0건. ctr_percent 칸에는 채널 28일 Shorts 계속 시청함(Viewed vs Swiped) 47.8% 참고 기입."
+    },
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "gVcZA1Dpt8Y",
+      "url": "https://www.youtube.com/@taeungpae/shorts",
+      "title_or_hook": "독일 학교 방학 1년에 12주(2026년), 맞벌이 부모가 비상 걸리는 이유",
+      "published_at": "2026-12-26",
+      "duration_sec": 40,
+      "impressions": null,
+      "views": 21,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 69.9,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (04:01 ELDO 실측): 18:01(20회)→04:01(21회, +1). 평균 조회율 69.9% 유지."
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "shorts",
+      "video_id": "tt_train_delay_20261227",
+      "url": "https://www.tiktok.com/@taeungpae",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 30,
+      "impressions": null,
+      "views": 90,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (04:01 ELDO 실측): 18:01(89회)→04:01(90회, +1). 프로필 이름/소개 '투패 | 독일 vs 한국' 반영 완료 확인."
+    }
+  ],
+  "trends": [],
+  "arena_proposals": [
+    {
+      "round": "R4_cycle3_hook_fix",
+      "target_video": "YouTube Shorts 채널 전체 (Viewed vs Swiped 47.8% → 65%+ 돌파 실험)",
+      "platform": "youtube",
+      "track": "A_antigravity",
+      "proposed_title": "독일 퇴근 후 11시간 연락 금지? 낮엔 쉴 틈이 없습니다",
+      "thumbnail_concept": "11시간 연락 금지! (Frame 5 시계+타이핑)",
+      "first_3s_hook": "Frame 5 오프닝 + 큰 자막 '11시간 연락 금지!' + v2.1 보이스(0.15s 숨, 3~4kHz +1.5dB) + '문제는' 직전 0.3초 BGM 뮤트",
+      "critique_on_others": "YouTube Studio 실측 결과 52.2%가 첫 1~2초 내 이탈(Viewed 47.8%). 피클의 RL 정규화식·자체 댓글 제외·가중치 재조정(1,000뷰 공식 0.35 상향) 모두 HQ 공식 채택."
+    }
+  ]
+}

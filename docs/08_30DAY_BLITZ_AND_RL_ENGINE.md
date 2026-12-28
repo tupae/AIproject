@@ -44,12 +44,14 @@
 
 $$R = 0.25 \cdot S_{\text{hook}} + 0.25 \cdot S_{\text{retention}} + 0.20 \cdot S_{\text{viral}} + 0.20 \cdot S_{\text{follow}} + 0.10 \cdot S_{\text{comment}}$$
 
-- **`S_hook` (초반 클릭/멈춤)**: YouTube `CTR` 또는 Shorts `Viewed vs Swiped %` (목표 75%+)
-- **`S_retention` (유지/완주)**: 평균 시청률 / 완주율 (목표 80%+)
-- **`S_viral` (확산력)**: 조회수 대비 **공유 + 저장** 비율
-- **`S_follow` (팔로우 전환)**: 조회 1,000회당 신규 팔로워 수 (**목표 5~10명**)
-- **`S_comment` (논쟁·대화)**: 조회 1,000회당 댓글 수
-- **패널티**: TikTok/Shorts **0뷰 발생 시 즉시 `-20점`** (Engagement Bait 첫 줄 금지 강제!)
+- **`S_hook` (초반 클릭/멈춤)**: `min(100, Viewed_vs_Swiped_% / 75 * 100)` *(현재 실측 베이스라인: YT 28일 **`47.8%` → `63.7점`**)*
+- **`S_retention` (유지/완주)**: `min(100, avg_view_% / 80 * 100)` *(현재: 기차 `56.2%` → **`70.3점`**, 방학 `69.9%` → **`87.4점`**)*
+- **`S_viral` (확산력)**: `min(100, ((shares + saves) / views) / 0.02 * 100)` *(미수집 시 `null` 유지 — 0점 처리 금지)*
+- **`S_follow` (팔로우 전환)**: `min(100, (follows_per_1k_views) / 5 * 100)` *(현재: YT 28일 `0.64명/1K` → **`12.8점`**)*
+- **`S_comment` (논쟁·대화)**: `min(100, (viewer_comments_per_1k_views) / 3 * 100)` *(**채널 자체 댓글 제외!** 현재 `0.0점`)*
+- **패널티**: TikTok/Shorts **48h 0뷰 고착 시 즉시 `-20점`** (Engagement Bait 첫 줄 금지 강제!)
+
+> **HQ 확정 (2026-12-28 Cycle 3)**: 피클이 제안한 위 선형 정규화식과 **`자체 댓글 제외`**, **`null 지표 미산정 유지`** 원칙을 공식 표준으로 확정 채택합니다.
 
 **RL 업데이트 규칙**:
 1. 매 라운드 **최고 점수(Reward)** 트랙의 `훅 구조 · 말하기 빠르기 · 썸네일 대비 · 엔딩 멘트`를 **승리 정책(Winning Policy)**으로 기록.
