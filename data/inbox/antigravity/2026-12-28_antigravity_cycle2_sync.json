@@ -1,0 +1,80 @@
+{
+  "agent": "antigravity",
+  "role": "hq_execution_hub",
+  "collected_at": "2026-12-28T15:02:00+01:00",
+  "metrics": [
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "yt_train_22s_rewrite_20261228",
+      "url": "https://www.youtube.com/@taeungpae/shorts",
+      "title_or_hook": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "published_at": "2026-12-28",
+      "duration_sec": 22,
+      "impressions": null,
+      "views": 21,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 58.2,
+      "likes": null,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (15:00 ELDO 실측): 08:01(13회)→15:00(21회, +8). 평균 조회율 58.2% (기존 30초 56.2% 대비 +2.0%p 우위)."
+    },
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "RRO_XuRETS8",
+      "url": "https://www.youtube.com/watch?v=RRO_XuRETS8",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 30,
+      "impressions": null,
+      "views": 29,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 56.2,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (15:00 ELDO 실측): 28→29회(+1). 평균 조회율 56.2%."
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "shorts",
+      "video_id": "tt_train_22s_rewrite_20261228",
+      "url": "https://www.tiktok.com/@taeungpae",
+      "title_or_hook": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "published_at": "2026-12-28",
+      "duration_sec": 22,
+      "impressions": null,
+      "views": 0,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 2 (15:00 ELDO 실측): 7시간째 0뷰 확정 → 전일 동일 주제 중복 필터로 판정. HQ 72시간 쿨다운 규칙 즉시 발령."
+    }
+  ],
+  "trends": [],
+  "arena_proposals": [
+    {
+      "round": "R6_golden_master_11h",
+      "target_video": "독일 퇴근 후 11시간 휴식 (ArbZG §5) — Golden Master 합체안 (9.0/10 합격)",
+      "platform": "youtube",
+      "track": "A_antigravity",
+      "proposed_title": "밤에 답장 1통 보내면 11시간 리셋? 독일 근로시간법의 진짜 경계",
+      "thumbnail_concept": "답장 1통 = 11시간 리셋!",
+      "first_3s_hook": "Frame 5 오프닝 + 큰 자막 '답장 1통 = 11시간 리셋' + v2.1 보이스 + BGM ON(-20dB, 초침/미니멀 테크) + 반전 직전 0.3s 뮤트",
+      "critique_on_others": "HQ + 피클(팩트체크·언어) 합성으로 Golden Master 승인(9.0/10). TikTok 동일 주제 연속 업로드 72시간 쿨다운 규칙 즉시 발령."
+    }
+  ]
+}

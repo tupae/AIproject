@@ -231,6 +231,96 @@
   },
   {
     "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "14:36 CET YouTube '독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건'(ClOT1NA0TjY, 22초) — 업로드 약 9시간 10분 시점 20뷰(07:33 10 → 08:01 13 → 14:36 20), 좋아요 0, 댓글 1개(@taeungpae 고정 자체 댓글) → 시청자 댓글 0. 30초 RRO_XuRETS8은 9시간 24분 시점 19뷰(현재 26뷰)로 22초가 +1뷰 앞섬.",
+    "pain_point": "22초 리라이트는 0뷰는 아니지만 급등도 아님. Viewed%·평균 시청시간이 없어 리텐션 개선 여부는 판정 불가(null). 설명 맨 끝·고정 댓글이 여전히 열린 질문이라 댓글 전환 장치가 없는 상태.",
+    "lead_priority": "high",
+    "suggested_action": "지금 즉시 설명 맨 끝 줄·고정 댓글을 '1번 환급이라도 받는다 / 2번 제시간 도착이 낫다 — 숫자만'으로 교체(재편집 0). 24h(12/29 05:30)까지 제목 유지, HQ Studio Viewed% 백필 후 56.2% 대비 승패 판정.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "source_type": "other",
+    "raw_audience_quote": "14:38 CET TikTok 최신 영상 7724205640251477270(05:22:50 CET, 22초, '독일 기차 2시간 늦으면 반값 환급? …')이 업로드 9시간 15분 경과 시점에도 0뷰. 좋아요 0·댓글 0·즐겨찾기 0·공유 0. 기존 0뷰 2건(부모휴직 7721600695228468502 약 7일, 약국 7721251067521977622 약 8일)도 0뷰 그대로.",
+    "pain_point": "TikTok 0뷰가 3건(8편 중 3편)으로 고착. 12/27 같은 주제 30초 영상(90뷰)이 노출된 것과 대조 — 최신 영상은 21시간 간격 같은 주제 재업로드·22초 파일·업로드/검수 상태 중 무엇이 원인인지 공개 정보로 확정 불가.",
+    "lead_priority": "high",
+    "suggested_action": "72시간 동일 주제 쿨다운(12/30 05:22까지 기차 주제 TikTok 재업로드 금지). 지금은 재업로드 없이 캡션만 교체, 48h까지 0뷰면 -20점 확정 후 삭제/비공개→리메이크. HQ가 TikTok 앱/스튜디오 업로드 상태를 확인해야 함.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "instagram",
+    "source_type": "other",
+    "raw_audience_quote": "14:36 CET Instagram /reels/ 탭: 신규 DheoZPOKwUV 115회(9시간 전, 07:35 114 → +1), 12/27 30초 기차 릴스 DhcWdDHqGdh 0회(약 30시간), 방학·보증금 4회, 나머지 112~136회. 댓글 1건은 @tupae95 자체 댓글 → 시청자 0. 프로필 게시물 meta 26개(07:34 25개).",
+    "pain_point": "같은 주제 30초 릴스는 0뷰인데 22초 릴스는 2시간 만에 114뷰 → 재업로드·질문형 제목이 IG에서 통했다. 다만 이후 7시간 +1뷰로 확산 정체. 프로필에 0뷰 30초 릴스가 남아 있음.",
+    "lead_priority": "medium",
+    "suggested_action": "0뷰 30초 릴스는 보관(숨김)하고 22초 릴스 DheoZPOKwUV를 대표 릴스로 유지. IG 좋아요·저장·공유는 HQ 앱 인사이트 백필 요청.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "source_type": "other",
+    "raw_audience_quote": "14:37 CET Threads 신규 글 DheMS4CjVdJ(9시간) 조회 9회(07:34 2 → +7), 자체 고정 답글 1뿐 시청자 답글 0. 12/27 기차 글 DhcWtrJjfb- 300회(07:34 297 → +3), 답글 0. 팔로워 2명 그대로.",
+    "pain_point": "신규 글 반응이 약함(9회/9시간). 전날 글(300회)과 같은 기차 주제인데 훨씬 낮다 — 링크 영상 글보다 텍스트+숫자 카드가 나았을 가능성.",
+    "lead_priority": "medium",
+    "suggested_action": "Threads 신규 글은 '숫자 카드+한 줄 반전+1번/2번 판정 질문' 텍스트형으로 전환 검토(링크 영상 글 비중 축소). 오늘 글은 24h까지 추이만 관찰.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "x",
+    "source_type": "other",
+    "raw_audience_quote": "14:37 CET X @taeungpae: 게시물 22개·팔로잉 24·팔로워 0, 표시 이름 'TaeUng Pae' 그대로. 신규 2137403711228149957(05:22 CET) 21뷰(07:36 14 → +7), 자체 답글 1·좋아요 0·재게시 0. 12/27 동영상 글 118뷰(117→+1), 텍스트 글 86뷰(85→+1), 12/26 32뷰, 12/25 38뷰.",
+    "pain_point": "신규 영상 글 반응 약함. 표시 이름이 브랜드('투패 | 독일 vs 한국')와 여전히 불일치(07:36 이후 미변경).",
+    "lead_priority": "medium",
+    "suggested_action": "X 표시 이름을 '투패 | 독일 vs 한국'으로 변경(프로필 편집). 영상 첨부 글(118뷰)이 텍스트(86뷰)보다 높으니 영상 첨부는 유지.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "source_type": "other",
+    "raw_audience_quote": "14:38 CET 네이버 클립 @taeungpae: 콘텐츠 8건·팔로워 3명(07:36 2명 → +1, 6개 플랫폼 합산 11→12명)·팔로잉 0. 조회수: 기차 0, 방학 3, 보증금 0, 돌봄 5(+1), 운전면허 6, 층간소음 19(+2), 부모휴직 1, 약국 1(합 35, +3). 신규 업로드 없음.",
+    "pain_point": "신규 팔로워 1명은 Naver Clip에서 나옴(전 플랫폼 중 유일한 팔로우 증가). 다만 12/27 기차·보증금 클립은 0뷰, 최고 층간소음 19뷰로 전반적으로 노출이 약함.",
+    "lead_priority": "low",
+    "suggested_action": "0뷰 클립(기차·보증금) 제목을 검색형 숫자·반전 제목으로 교체(예: '독일 기차 2시간 늦으면 반값 환급… 단 4유로 미만은 0원').",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "linkedin",
+    "source_type": "other",
+    "raw_audience_quote": "14:38 CET https://www.linkedin.com/in/taeungpae/ → authwall(회원가입/로그인) 리다이렉트. 비로그인 확인 불가(null).",
+    "pain_point": "이번 사이클도 LinkedIn 접근 차단 — 프로필·신규 글·반응 모두 null.",
+    "lead_priority": "low",
+    "suggested_action": "HQ ELDO 로그인 프로필로 LinkedIn 프로필 상태·신규 글 백필 요청.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "보이스 v2/v2.1 VOC(12/27 18:00 ~ 12/28 14:39 CET): 신규 업로드는 05:22~05:35 CET 22초 기차 리라이트 1건뿐. 공개 댓글의 속도·전달력 반응('빠르다/느리다/듣기 좋다') 0건 — 시청자 댓글 자체가 0건. reports·data/processed의 Viewed%는 채널 47.8%·RRO 56.2%·방학 69.9%뿐이고 ClOT1NA0TjY의 Viewed%는 아직 없음(null).",
+    "pain_point": "v2.1 적용 여부·Viewed% 없이 v2.1 효과를 판정할 수 없는 상태. 22초는 30초 대비 +1뷰(9시간대)로 차이 미미.",
+    "lead_priority": "high",
+    "suggested_action": "v2.1은 '잠정 후보' 유지. HQ가 ClOT1NA0TjY Studio 상세(Viewed vs Swiped %, 평균 시청시간, 노출, CTR)와 22초 파일 보이스 버전을 백필한 뒤 방학 69.9%·기차 56.2%와 대조표로 비교.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "6개 플랫폼 팔로워(14:38): YouTube 구독자 4 · Instagram 3 · Threads 2 · Naver Clip 3(+1) · TikTok 0 · X 0 → 합산 12명(07:33 11명 대비 +1). 신규 팔로우는 Naver Clip에서만 발생.",
+    "pain_point": "S_follow(0.64/1K, 12.8점) 반등이 아직 YouTube·IG에는 안 붙음. Naver Clip에서 첫 팔로우가 나온 것은 의미 있음.",
+    "lead_priority": "medium",
+    "suggested_action": "오늘 업로드(11시간 휴식)에 4줄 고정 엔딩 팔로우 CTA·맨 끝 1/2 CTA를 반드시 적용해 24h 내 팔로우·댓글 전환을 측정. Naver Clip 제목·소개 개선 지속.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "platform": "youtube",
     "source_type": "comment_audit",
     "raw_audience_quote": "YouTube '기차 지연 보상'(RRO_XuRETS8) 댓글 1건 = @taeungpae 자체 댓글(18시간 전, 고정 아님, 좋아요 0): \"보충 메모: 왕복 티켓은 지연된 편도 절반 요금 기준으로 계산되고, 독일 철도 자체 파업은 불가항력이 아니라 보상 대상입니다. 가장 오래 기다려 본 기차 연착은 몇 분이었나요?\" · '방학 12주'(gVcZA1Dpt8Y) 댓글 1건도 @taeungpae 고정 자체 댓글(1일 전): \"참고로 독일은 16개 주(Bundesland)마다 방학 시작·종료 시기와 방학 돌봄 비용이 크게 다릅니다… 여러분 동네나 회사는 방학 돌봄이 어느 정도 지원되나요?\" → 12/27 시청자 댓글 0건.",
     "pain_point": "12/27 17:30 '댓글 1건'은 시청자 VOC가 아니라 채널 자체 댓글이었다. 자체 댓글도 열린 질문으로 끝나 1/2 선택지 CTA가 아니다. 시청자 댓글은 7개 플랫폼 모두 0건(Threads 4건·IG 1건도 전부 자체 답글/댓글).",
