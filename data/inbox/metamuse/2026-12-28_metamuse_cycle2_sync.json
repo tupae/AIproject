@@ -1,0 +1,165 @@
+{
+  "agent": "metamuse",
+  "role": "creative_director",
+  "track": "B",
+  "cycle": "2026-12-28_cycle2_1430",
+  "collected_at": "2026-12-28T14:30:00+01:00",
+  "brand": "투패 | 독일 vs 한국 현실 반전",
+  "source_files": [
+    "config/channels.json",
+    "reports/action_queue.md (2026-12-28 10:25)",
+    "reports/arena_scoreboard.md",
+    "reports/latest_report.md (2026-12-28 08:01)",
+    "data/processed/all_videos.csv (07:40 CET snapshot)",
+    "docs/09_HQ_QUALITY_GATE_AND_SYNTHESIS.md"
+  ],
+  "metrics": [
+    {
+      "platform": "youtube",
+      "video_id": "ClOT1NA0TjY",
+      "title": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "duration_sec": 22,
+      "views_0740": 10,
+      "views_queue": 13,
+      "viewed_vs_swiped_pct": null,
+      "avg_view_pct": null,
+      "viewer_comments": 0,
+      "verdict": "slow_not_dead",
+      "note": "30초 기존본 28회/56.2% 대비 초기 속도 낮음. 평균조회율은 HQ 15:00 Studio 백필 대기, 추정 금지"
+    },
+    {
+      "platform": "instagram",
+      "video_id": "DheoZPOKwUV",
+      "views_0740": 114,
+      "viewer_comments": 0,
+      "verdict": "surge_relative",
+      "note": "같은 22초 소재가 IG에서만 2시간 114회 — 소재 사망이 아닌 플랫폼별 첫프레임/노출 차이"
+    },
+    {
+      "platform": "tiktok",
+      "video_id": "7724205640251477270",
+      "views_0740": 0,
+      "verdict": "dead_risk_minus20",
+      "note": "업로드 2시간12분 0뷰. 전일 동일주제 연속 업로드 중복필터 의심, Pickle/HQ 확정 판정 필요. R 패널티 -20 후보"
+    },
+    {
+      "platform": "threads",
+      "video_id": "DheMS4CjVdJ",
+      "views_0740": 2,
+      "viewer_comments": 0,
+      "verdict": "weak"
+    },
+    {
+      "platform": "x",
+      "video_id": "2137403711228149957",
+      "views_0740": 14,
+      "viewer_comments": 0,
+      "verdict": "weak"
+    },
+    {
+      "platform": "youtube_channel",
+      "viewed_vs_swiped_pct": 47.8,
+      "target_pct": 65,
+      "s_hook_score": 63.7,
+      "s_follow_score": 12.8,
+      "s_comment_score": 0.0,
+      "note": "arena_scoreboard 실측 기준선"
+    }
+  ],
+  "trends": [
+    {
+      "trend": "숫자 충돌 첫프레임",
+      "evidence": "IG 114 vs YT 10 vs TikTok 0 — 동일 소재, 첫프레임·플랫폼 노출이 결과를 가름",
+      "implication": "11시간 편은 숫자 11을 화면 절반 크기로, 설명 없이 충돌부터"
+    },
+    {
+      "trend": "동일주제 연속 업로드 쿨다운",
+      "evidence": "기차 주제 12/27 30초 → 12/28 22초 연속, TikTok 0뷰",
+      "implication": "72시간 쿨다운 규칙 HQ 발령 지지, 다음 편은 직장/휴식 축으로 전환"
+    }
+  ],
+  "diagnosis_22s_vs_30s": {
+    "visual": "22초본 제목은 '반전 조건'으로 끝나 첫프레임에서 보상액(반값)이 아닌 조건 궁금증만 남김. 30초본(56.2%) 대비 압축은 됐으나 첫 1.5초에 '2시간=반값' 숫자 충돌이 제목 뒤쪽에 배치돼 스와이프 방어 약함",
+    "caption": "5줄 템플릿·맨끝 1/2 선택지 미적용, 열린 질문으로 종료 — S_comment 0 지속 원인",
+    "fix": "재업로드 대신 고정댓글만 1번/2번 선택지로 교체, 썸네일 텍스트 '2시간=반값' 3단어 이하로 축소 검토(HQ 승인 시)"
+  },
+  "arena_proposals": [
+    {
+      "id": "B_cycle2_11h_main",
+      "track": "B",
+      "target": "독일 퇴근 후 11시간 휴식 (R5_cycle1_swipe_defense)",
+      "title": "독일 퇴근 후 11시간 연속 휴식, 그런데 답장 1통이면 리셋됩니다",
+      "thumbnail_3words": "11시간 리셋?",
+      "first_1_5s_frame": "0.0s 검은 화면에 거대한 '11:00' 카운트다운 + 침대 위 휴대폰 진동 클로즈업 동시 충돌 → 0.7s 손이 휴대폰 집는 순간 카운트다운이 '00:00'으로 깨지며 붉은 '리셋' 스탬프 → 1.5s 자막 '답장 1통 = 11시간 리셋'",
+      "hook_formula": "[11시간 연속 휴식 혜택]+[그런데]+[답장 1통 리셋 반전]",
+      "fact_basis": "ArbZG §5 11시간 연속 휴식. '연락 금지' 표현 사용 금지",
+      "audio": "v2.1 보이스 + BGM -20dB 초침/피치카토, '리셋' 직전 0.3s 뮤트",
+      "caption_first_line": "독일 퇴근 후 11시간 연속 휴식, 답장 1통이면 처음부터 다시 셉니다",
+      "caption_last_line": "1번 독일식 11시간 보장 / 2번 한국식 빠른 답장 — 숫자만 남겨주세요. 다음 편: 독일 연차 30일, 그런데 못 쓰면 소멸?",
+      "quality_gate_self_score": 9.0,
+      "predicted_R_components": {
+        "S_hook": 80,
+        "S_retention": 75,
+        "S_viral": 65,
+        "S_follow": 55,
+        "S_comment": 60
+      },
+      "predicted_R": 68.75,
+      "raises": "S_hook (47.8→65%+)"
+    },
+    {
+      "id": "B_cycle2_11h_alt",
+      "track": "B",
+      "target": "11시간 휴식 썸네일 A/B 대안",
+      "title": "밤 10시 퇴근, 아침 9시까지 11시간 — 독일은 이걸 법으로 셉니다",
+      "thumbnail_3words": "밤10시→아침9시",
+      "first_1_5s_frame": "좌 '22:00 퇴근' 우 '09:00 출근' 시계 2개 충돌, 가운데 자물쇠 아이콘 위 '11시간'",
+      "hook_formula": "[22시→9시 숫자]+[그런데]+[법으로 세는 반전]",
+      "fact_basis": "ArbZG §5, 예시 시간은 산술 예시임을 캡션에 명시",
+      "quality_gate_self_score": 8.6,
+      "predicted_R_components": {
+        "S_hook": 72,
+        "S_retention": 70,
+        "S_viral": 55,
+        "S_follow": 50,
+        "S_comment": 55
+      },
+      "predicted_R": 61.0,
+      "raises": "S_hook/S_retention"
+    },
+    {
+      "id": "B_cycle2_train_rescue",
+      "track": "B",
+      "target": "기차 22초본 TikTok 0뷰/YT 저조 복구 (재업로드 아님)",
+      "title": "독일 기차 2시간 늦으면 반값 환급, 그런데 4유로 미만은 0원",
+      "thumbnail_3words": "2시간=반값",
+      "first_1_5s_frame": "기차 전광판 '+120분' 클로즈업 → 티켓 가격 절반으로 찢어지는 모션 → '4유로 미만 0원' 스탬프",
+      "hook_formula": "[2시간 반값]+[그런데]+[4유로 미만 0원]",
+      "fact_basis": "60분 25%/120분 50%, 4유로 이상 조건 (action_queue·CSV 캡션 기준)",
+      "action": "TikTok 0뷰 지속 시 동일주제 재업로드 금지, 72h 쿨다운 후 이 프레임으로 리메이크. 당장은 고정댓글 1/2 선택지 교체만",
+      "quality_gate_self_score": 8.8,
+      "predicted_R_components": {
+        "S_hook": 75,
+        "S_retention": 68,
+        "S_viral": 60,
+        "S_follow": 45,
+        "S_comment": 65
+      },
+      "predicted_R": 63.25,
+      "raises": "S_comment/S_hook, -20 패널티 회피"
+    }
+  ],
+  "red_team": [
+    {
+      "target": "Track A '밤에 답장 1통 보내면 리셋됩니다'",
+      "objection": "자발적 답장이 항상 휴식 중단으로 산정되는지는 업무 지시 여부 등 맥락 의존 — 단정하면 팩트 게이트 위반 소지",
+      "fix": "'업무 답장 1통이면 11시간 다시 셉니다'로 한정, 캡션에 ArbZG §5 근거 명시 (반론1=해결책1, docs/09)"
+    },
+    {
+      "target": "Track C '연락하면 불법일까?'",
+      "objection": "'불법'은 연락 자체가 위법이라는 오독 유발",
+      "fix": "'11시간 연속 휴식, 어디까지가 업무일까?'로 교체 제안"
+    }
+  ],
+  "private_metrics_note": "Viewed vs Swiped 개별값·평균조회율·IG 저장/공유는 비공개라 null 유지"
+}
