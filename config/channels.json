@@ -3,11 +3,12 @@
   "identity_decision": "UNIFIED (2026-12-27 사용자 확정 — 7개 플랫폼 전체 '독일 vs 한국 현실 반전' 단일화)",
   "bio_standard": "독일 vs 한국, 매일 40초 현실 반전 🇩🇪🇰🇷\n벌금·월세·육아·직장, 진짜 차이만 정리합니다\n👇 다음 편 & 전체 영상",
   "avatar_asset": "assets/tupae_avatar_3d.jpg",
-  "operating_model": "3_agent_mode_all_active_unified_brand_abc_rl",
+  "operating_model": "4_agent_mode_all_active_unified_brand_abcd_rl",
   "agents": {
     "antigravity": "HQ / Core Execution, Data Pipeline, CTR Logic Engine & GitHub Hub (Track A)",
-    "metamuse": "Creative & Content Director — RESUMED 2026-12-28 (Branding, Visual Hooks, Thumbnails, Copy & Track B)",
-    "pickle": "Frontend / Audience & Customer Interface (Comments/DM VOC, Outreach, Live Avatar/Video Briefing & Track C)"
+    "metamuse": "Creative & Content Director (Branding, Visual Hooks, Thumbnails, Copy & Track B)",
+    "pickle": "Frontend / Audience & Customer Interface (Comments/DM VOC, Outreach, Live Avatar/Video Briefing & Track C)",
+    "bird": "NAVER Bird — Korean Search, Real-Time Trend & Naver Ecosystem Earlybird (JOINED 2026-12-28 · Track D)"
   },
   "niche": [
     "독일 vs 한국 현실 반전 (매일 40초)",

@@ -6,7 +6,7 @@
   "properties": {
     "agent": {
       "type": "string",
-      "enum": ["antigravity", "metamuse", "pickle"]
+      "enum": ["antigravity", "metamuse", "pickle", "bird"]
     },
     "role": {
       "type": "string",
@@ -82,7 +82,7 @@
           "round": { "type": "string" },
           "target_video": { "type": "string" },
           "platform": { "type": "string" },
-          "track": { "type": "string", "enum": ["A_antigravity", "B_metamuse", "C_pickle"] },
+          "track": { "type": "string", "enum": ["A_antigravity", "B_metamuse", "C_pickle", "D_bird"] },
           "proposed_title": { "type": "string" },
           "thumbnail_concept": { "type": ["string", "null"] },
           "first_3s_hook": { "type": ["string", "null"] },
