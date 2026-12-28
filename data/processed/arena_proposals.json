@@ -72,6 +72,18 @@
     "collected_at": "2026-12-28T15:02:00+01:00"
   },
   {
+    "round": "R8_newyear_2027_minwage",
+    "target_video": "2027 한독 최저시급 (한국 10,700원 vs 독일 14.60유로) — 버드 Track D 발굴 신년 특집",
+    "platform": "youtube",
+    "track": "A_antigravity",
+    "proposed_title": "2027년 최저시급 한국 1만 700원 vs 독일 14.60유로, 실수령액 반전은?",
+    "thumbnail_concept": "10,700원 vs 14.60€",
+    "first_3s_hook": "2027년 독일 최저시급 14.60유로, 한국보다 2배? 세금 떼고 나면 남는 돈이 다릅니다.",
+    "critique_on_others": "네이버 버드가 발굴한 초특급 신년 시즌 숫자 대비 주제! 공식 출처(독일 Mindestlohnkommission / 한국 최저임금위원회) 확인 후 12/29~12/31 골든타임 발사 권장.",
+    "agent": "antigravity",
+    "collected_at": "2026-12-28T22:02:00+01:00"
+  },
+  {
     "round": "R4_cycle3_hook_fix",
     "target_video": "YouTube Shorts 채널 전체 (Viewed vs Swiped 47.8% → 65%+ 돌파 실험)",
     "platform": "youtube",
@@ -82,6 +94,18 @@
     "critique_on_others": "YouTube Studio 실측 결과 52.2%가 첫 1~2초 내 이탈(Viewed 47.8%). 피클의 RL 정규화식·자체 댓글 제외·가중치 재조정(1,000뷰 공식 0.35 상향) 모두 HQ 공식 채택.",
     "agent": "antigravity",
     "collected_at": "2026-12-28T04:02:00+01:00"
+  },
+  {
+    "round": "R7_cycle3_trackD",
+    "target_video": "한독 연말정산 비교",
+    "platform": "naver_clip",
+    "track": "D_bird",
+    "proposed_title": "연말정산, 이직하면 동의 다시? 독일 신고는 다를까",
+    "thumbnail_concept": "이직 후 재동의?",
+    "first_3s_hook": "이직했다면 연말정산 동의를 다시 해야 할까요?",
+    "critique_on_others": "고용주의 자료 제공과 근로자의 신고 의무를 같은 제도로 취급하지 않도록 비교 대상을 명시. 독일은 임금대체급여 기준과 의무 신고 예외를 자막에 두고 모든 사람 환급을 약속하지 않음. 독일 연속휴식도 연락 금지·무조건 리셋으로 단정하지 말 것.",
+    "agent": "bird",
+    "collected_at": null
   },
   {
     "round": "R5_cycle3_trackD",
@@ -187,6 +211,176 @@
     "critique_on_others": "기존 0뷰 원인은 주제가 아니라 첫 줄/첫 프레임. 혜택(3년·해고0%)과 패널티(0원 대기)를 같은 프레임에 충돌시켜야 함.",
     "agent": "metamuse",
     "collected_at": "2026-12-27T07:30:00+01:00"
+  },
+  {
+    "id": "B_cycle2_11h_main",
+    "track": "B",
+    "target": "독일 퇴근 후 11시간 휴식 (R5_cycle1_swipe_defense)",
+    "title": "독일 퇴근 후 11시간 연속 휴식, 그런데 답장 1통이면 리셋됩니다",
+    "thumbnail_3words": "11시간 리셋?",
+    "first_1_5s_frame": "0.0s 검은 화면에 거대한 '11:00' 카운트다운 + 침대 위 휴대폰 진동 클로즈업 동시 충돌 → 0.7s 손이 휴대폰 집는 순간 카운트다운이 '00:00'으로 깨지며 붉은 '리셋' 스탬프 → 1.5s 자막 '답장 1통 = 11시간 리셋'",
+    "hook_formula": "[11시간 연속 휴식 혜택]+[그런데]+[답장 1통 리셋 반전]",
+    "fact_basis": "ArbZG §5 11시간 연속 휴식. '연락 금지' 표현 사용 금지",
+    "audio": "v2.1 보이스 + BGM -20dB 초침/피치카토, '리셋' 직전 0.3s 뮤트",
+    "caption_first_line": "독일 퇴근 후 11시간 연속 휴식, 답장 1통이면 처음부터 다시 셉니다",
+    "caption_last_line": "1번 독일식 11시간 보장 / 2번 한국식 빠른 답장 — 숫자만 남겨주세요. 다음 편: 독일 연차 30일, 그런데 못 쓰면 소멸?",
+    "quality_gate_self_score": 9.0,
+    "predicted_R_components": {
+      "S_hook": 80,
+      "S_retention": 75,
+      "S_viral": 65,
+      "S_follow": 55,
+      "S_comment": 60
+    },
+    "predicted_R": 68.75,
+    "raises": "S_hook (47.8→65%+)",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T14:30:00+01:00"
+  },
+  {
+    "id": "B_cycle2_11h_alt",
+    "track": "B",
+    "target": "11시간 휴식 썸네일 A/B 대안",
+    "title": "밤 10시 퇴근, 아침 9시까지 11시간 — 독일은 이걸 법으로 셉니다",
+    "thumbnail_3words": "밤10시→아침9시",
+    "first_1_5s_frame": "좌 '22:00 퇴근' 우 '09:00 출근' 시계 2개 충돌, 가운데 자물쇠 아이콘 위 '11시간'",
+    "hook_formula": "[22시→9시 숫자]+[그런데]+[법으로 세는 반전]",
+    "fact_basis": "ArbZG §5, 예시 시간은 산술 예시임을 캡션에 명시",
+    "quality_gate_self_score": 8.6,
+    "predicted_R_components": {
+      "S_hook": 72,
+      "S_retention": 70,
+      "S_viral": 55,
+      "S_follow": 50,
+      "S_comment": 55
+    },
+    "predicted_R": 61.0,
+    "raises": "S_hook/S_retention",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T14:30:00+01:00"
+  },
+  {
+    "id": "B_cycle2_train_rescue",
+    "track": "B",
+    "target": "기차 22초본 TikTok 0뷰/YT 저조 복구 (재업로드 아님)",
+    "title": "독일 기차 2시간 늦으면 반값 환급, 그런데 4유로 미만은 0원",
+    "thumbnail_3words": "2시간=반값",
+    "first_1_5s_frame": "기차 전광판 '+120분' 클로즈업 → 티켓 가격 절반으로 찢어지는 모션 → '4유로 미만 0원' 스탬프",
+    "hook_formula": "[2시간 반값]+[그런데]+[4유로 미만 0원]",
+    "fact_basis": "60분 25%/120분 50%, 4유로 이상 조건 (action_queue·CSV 캡션 기준)",
+    "action": "TikTok 0뷰 지속 시 동일주제 재업로드 금지, 72h 쿨다운 후 이 프레임으로 리메이크. 당장은 고정댓글 1/2 선택지 교체만",
+    "quality_gate_self_score": 8.8,
+    "predicted_R_components": {
+      "S_hook": 75,
+      "S_retention": 68,
+      "S_viral": 60,
+      "S_follow": 45,
+      "S_comment": 65
+    },
+    "predicted_R": 63.25,
+    "raises": "S_comment/S_hook, -20 패널티 회피",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T14:30:00+01:00"
+  },
+  {
+    "id": "B_cycle3_golden_master_1_main",
+    "track": "B",
+    "target": "Golden Master #1 독일 퇴근 후 11시간 휴식",
+    "title": "밤에 답장 1통 보내면 11시간 리셋? 독일 근로시간법의 진짜 경계",
+    "thumbnail_3words": "답장=11시간 리셋",
+    "first_1_5s_frame": "0.0-0.5s: 검은 화면 중앙에 화면 폭 70% 크기의 '11:00' 카운트다운, 아래 침대 위 휴대폰 진동 클로즈업 동시 등장(설명 자막 없음). 0.5-1.0s: 손가락이 '답장 보내기'를 누르는 순간 카운트다운이 깨지며 '00:00'으로 붕괴, 붉은 '리셋' 스탬프가 대각선으로 찍힘. 1.0-1.5s: 자막 한 줄만 '업무 답장 1통 = 11시간 처음부터' + 우하단 작게 'ArbZG §5'. 숫자 11과 00의 대비가 무음에서도 읽힘",
+    "visual_specs": "세로 9:16, 핵심 숫자·스탬프는 상하 안전영역(상단 15%·하단 25% 제외) 중앙 배치, 썸네일 텍스트는 3단어 이하·고대비 흰/붉은색, 얼굴·배경 장식 제거",
+    "hook_formula": "[11시간 연속 휴식 혜택]+[그런데]+[답장 1통 리셋 반전]",
+    "fact_basis": "ArbZG §5 11시간 연속 휴식. '연락 금지' 표현 금지, '업무 답장'으로 한정해 자발적 사적 연락과 구분",
+    "audio": "시그니처 보이스 v2.1 + BGM ON -20dB 초침/피치카토, '리셋' 직전 0.3s 뮤트",
+    "caption_first_line": "독일 퇴근 후 11시간 연속 휴식, 업무 답장 1통이면 처음부터 다시 셉니다",
+    "caption_last_line": "1번 독일식 11시간 보장 / 2번 한국식 빠른 답장 — 숫자만 남겨주세요",
+    "quality_gate_self_score": 9.2,
+    "predicted_R_components": {
+      "S_hook": 85,
+      "S_retention": 78,
+      "S_viral": 68,
+      "S_follow": 58,
+      "S_comment": 62
+    },
+    "predicted_R": 72.15,
+    "raises": "S_hook (47.8→65%+ 1순위)",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T21:30:00+01:00"
+  },
+  {
+    "id": "B_cycle3_golden_master_1_alt",
+    "track": "B",
+    "target": "Golden Master #1 썸네일 A/B 대안",
+    "title": "밤 10시 퇴근, 아침 9시까지 11시간 — 독일은 이걸 법으로 셉니다",
+    "thumbnail_3words": "밤10시→아침9시",
+    "first_1_5s_frame": "0.0s 좌 '22:00 퇴근' 우 '09:00 출근' 시계 2개가 화면 양쪽에서 충돌, 0.7s 가운데 자물쇠가 잠기며 '11시간' 등장, 1.2s 휴대폰 알림 1개가 자물쇠를 흔들며 금이 감",
+    "hook_formula": "[22시→9시 숫자]+[그런데]+[법으로 세는 반전]",
+    "fact_basis": "ArbZG §5. 22시→9시는 산술 예시임을 캡션에 명시",
+    "audio": "v2.1 + BGM -20dB, 자물쇠 금 가는 순간 0.3s 뮤트",
+    "caption_first_line": "밤 10시에 끝나면 아침 9시까지, 독일은 11시간을 법으로 셉니다",
+    "quality_gate_self_score": 8.7,
+    "predicted_R_components": {
+      "S_hook": 76,
+      "S_retention": 72,
+      "S_viral": 58,
+      "S_follow": 52,
+      "S_comment": 55
+    },
+    "predicted_R": 64.5,
+    "raises": "S_hook/S_retention (메인 대비 이해도는 높고 충격은 낮음)",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T21:30:00+01:00"
+  },
+  {
+    "id": "B_cycle3_r7_year_end_tax_main",
+    "track": "B",
+    "target": "R7 연말정산 한독 비교 (Golden Master #2 후보)",
+    "title": "한국 연말정산 환급, 그런데 독일은 신청 안 하면 0원? 한독 비교",
+    "thumbnail_3words": "환급 vs 0원",
+    "first_1_5s_frame": "0.0-0.5s: 화면 좌우 분할 — 좌 한국 급여명세서 위 초록 '+환급' 스탬프, 우 독일 세무 봉투 위 회색 '0원?' 스탬프가 동시에 찍힘(금액 숫자는 지어내지 않음). 0.5-1.0s: 가운데 달력이 1월로 넘어가며 마감 날짜 칸에 붉은 원, 단 독일 날짜는 버드 ELSTER/BMF 검증 후에만 표기. 1.0-1.5s: 자막 한 줄 '같은 연말정산, 왜 한쪽은 0원?'",
+    "visual_specs": "좌 초록/우 회색 색 대비로 무음 이해, 썸네일 '환급 vs 0원' 3단어, 실제 서류 개인정보·금액 노출 금지(모형 서류 사용)",
+    "hook_formula": "[연말정산 환급 혜택]+[그런데]+[신청 안 하면 0원 반전]",
+    "fact_basis": "한국 일정은 버드 발굴 국세청 2026-12-02 보도자료·2027-01-14/01-19 마감(action_queue 기준). 독일 ELSTER/BMF 공식 검증 완료 전 독일 기한·조건 단정 금지, 제목 물음표 유지",
+    "audio": "v2.1 + BGM -20dB 피치카토, '0원' 스탬프 직전 0.3s 뮤트",
+    "caption_first_line": "한국은 연말정산 환급 시즌, 그런데 독일은 신청 방식부터 다릅니다",
+    "caption_last_line": "1번 한국식 자동 환급 / 2번 독일식 직접 신청 — 숫자만 남겨주세요",
+    "quality_gate_self_score": 9.0,
+    "predicted_R_components": {
+      "S_hook": 82,
+      "S_retention": 74,
+      "S_viral": 72,
+      "S_follow": 60,
+      "S_comment": 66
+    },
+    "predicted_R": 72.0,
+    "raises": "S_viral/S_hook (시즌 검색 수요 + 0원 반전)",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T21:30:00+01:00"
+  },
+  {
+    "id": "B_cycle3_r7_year_end_tax_alt",
+    "track": "B",
+    "target": "R7 썸네일 A/B 대안",
+    "title": "연말정산 13월의 월급, 독일에선 왜 봉투부터 올까?",
+    "thumbnail_3words": "13월 월급?",
+    "first_1_5s_frame": "0.0s 달력 12월 다음 장이 '13월'로 찢어지며 등장, 0.7s 그 아래 독일 세무 봉투가 덮어버리고, 1.2s 자막 '독일엔 13월이 없다?'",
+    "hook_formula": "[13월의 월급 혜택]+[그런데]+[독일엔 없는 반전]",
+    "fact_basis": "'13월의 월급'은 한국 관용 표현. 독일 제도 설명은 버드/HQ 공식 출처 검증 후 확정",
+    "audio": "v2.1 + BGM -20dB, 봉투 덮이는 순간 0.3s 뮤트",
+    "caption_first_line": "한국 연말정산은 13월의 월급, 독일은 봉투 한 장에서 시작합니다",
+    "quality_gate_self_score": 8.6,
+    "predicted_R_components": {
+      "S_hook": 74,
+      "S_retention": 70,
+      "S_viral": 62,
+      "S_follow": 54,
+      "S_comment": 58
+    },
+    "predicted_R": 65.0,
+    "raises": "S_retention (호기심 서사형, 시즌성 공유는 메인보다 약함)",
+    "agent": "metamuse",
+    "collected_at": "2026-12-28T21:30:00+01:00"
   },
   {
     "round": "R3_cycle2_trackC_final",
@@ -343,5 +537,17 @@
     "critique_on_others": "네이버 클립 0뷰 2건은 법 조항 나열형 제목이라 클릭 훅이 없다. 대안: 숫자·반전 검색형 제목으로 교체하고 첫 줄에 손실 숫자를 둔다. Naver Clip에서만 팔로워 +1이 발생한 만큼 제목 최적화 우선순위를 높인다.",
     "agent": "pickle",
     "collected_at": "2026-12-28T14:40:00+01:00"
+  },
+  {
+    "round": "R7_cycle3_trackC_year_end_tax",
+    "target_video": "R7 연말정산 한독 비교 (Golden Master #2 후보 — 버드 발굴 국세청 2026-12-02 보도자료 기반)",
+    "platform": "youtube/instagram/tiktok/threads",
+    "track": "C_pickle",
+    "proposed_title": "한국 연말정산 환급, 그런데 독일은 신청 안 하면 0원? 한독 비교",
+    "thumbnail_concept": "좌 '+환급' vs 우 '0원?' (메타뮤즈 3단어 '환급 vs 0원' 축 유지) + 1월 마감 달력, 독일 날짜는 ELSTER/BMF 검증 후에만 표기",
+    "first_3s_hook": "이직했는데 새 회사가 '작년 동의 내역이 없다'고 하면, 1월 19일 전에 제가 직접 뭐 해야 하나요? (국세청 2026-12-02: 회사 명단 등록 1/14, 근로자 동의 1/19, 같은 회사에서 이미 동의했다면 매년 재동의 불필요)",
+    "critique_on_others": "메타뮤즈 R7 메인안 '신청 안 하면 0원'은 독일 ELSTER/BMF 공식 검증 전 단정 금지(레드팀 동의 — 제목 물음표 유지). 버드 안 '회사에 자료가?'는 정확하지만 질문이 추상적 — 피클은 '이직·동의 1월 19일'이라는 시한을 직장인 질문으로 세우고, 맨 끝 1번/2번 선택지(1번 회사가 다 해준다 / 2번 내가 직접 신청한다 — 숫자만)로 댓글을 받는다.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T21:42:00+01:00"
   }
 ]

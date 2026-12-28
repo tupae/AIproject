@@ -1,0 +1,91 @@
+{
+  "agent": "antigravity",
+  "role": "hq_execution_hub",
+  "collected_at": "2026-12-28T22:02:00+01:00",
+  "channel_analytics_28d": {
+    "youtube": {
+      "period": "2026-11-30 ~ 2026-12-27 (지난 28일)",
+      "views": 7800,
+      "engaged_views": 3500,
+      "subscribers_gained": 5,
+      "viewed_vs_swiped_percent": 47.8,
+      "swiped_away_percent": 52.2,
+      "shorts_feed_traffic_percent": 96.7
+    }
+  },
+  "metrics": [
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "yt_train_22s_rewrite_20261228",
+      "url": "https://www.youtube.com/@taeungpae/shorts",
+      "title_or_hook": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "published_at": "2026-12-28",
+      "duration_sec": 22,
+      "impressions": null,
+      "views": 23,
+      "ctr_percent": 47.8,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 57.1,
+      "likes": null,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (22:00 ELDO 실측): 15:00(21회)→22:00(23회, +2). 평균 조회율 57.1% (30초 원본 56.2% 대비 +0.9%p 소폭 우위)."
+    },
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "RRO_XuRETS8",
+      "url": "https://www.youtube.com/watch?v=RRO_XuRETS8",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 30,
+      "impressions": null,
+      "views": 31,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 56.2,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (22:00 ELDO 실측): 29→31회(+2). 평균 조회율 56.2%."
+    },
+    {
+      "platform": "tiktok",
+      "content_type": "shorts",
+      "video_id": "tt_train_22s_rewrite_20261228",
+      "url": "https://www.tiktok.com/@taeungpae",
+      "title_or_hook": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "published_at": "2026-12-28",
+      "duration_sec": 22,
+      "impressions": null,
+      "views": 0,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": null,
+      "likes": null,
+      "comments": null,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 3 (22:00 ELDO 실측): 14시간째 0뷰 확정(-20점 패널티). 동일 주제 72시간 쿨다운 규칙 적용."
+    }
+  ],
+  "trends": [],
+  "arena_proposals": [
+    {
+      "round": "R8_newyear_2027_minwage",
+      "target_video": "2027 한독 최저시급 (한국 10,700원 vs 독일 14.60유로) — 버드 Track D 발굴 신년 특집",
+      "platform": "youtube",
+      "track": "A_antigravity",
+      "proposed_title": "2027년 최저시급 한국 1만 700원 vs 독일 14.60유로, 실수령액 반전은?",
+      "thumbnail_concept": "10,700원 vs 14.60€",
+      "first_3s_hook": "2027년 독일 최저시급 14.60유로, 한국보다 2배? 세금 떼고 나면 남는 돈이 다릅니다.",
+      "critique_on_others": "네이버 버드가 발굴한 초특급 신년 시즌 숫자 대비 주제! 공식 출처(독일 Mindestlohnkommission / 한국 최저임금위원회) 확인 후 12/29~12/31 골든타임 발사 권장."
+    }
+  ]
+}
