@@ -81,5 +81,162 @@
         "why_this_first": "전환율 0.08%는 '더 많이 올리기'로는 30일에 100명도 불가능하다(100명 = 12.5만 뷰 필요). 반면 프로필·고정댓글·엔딩 수리는 코스트가 거의 0이고 48~72시간 안에 수치로 검증 가능한 유일한 전환 레버다."
       }
     }
+  },
+  "cycle3_merged_at": "2026-12-28T03:16:00+01:00",
+  "cycle3_sync_file": "data/inbox/pickle/2026-12-28_pickle_cycle3_sync.json",
+  "cycle3_summary": {
+    "note": "12/27 07:56 제출한 06번 문서(10K 로드맵 v1.0) 상호 리뷰(plan_review)는 그대로 보존하고, 12/28 03:00 Cycle 3 일일 RL 업데이트 결과를 아래에 병합했다. 전체 데이터는 cycle3_sync_file 참조.",
+    "merged_at": "2026-12-28T03:16:00+01:00",
+    "scan_window": "2026-12-28 03:03~03:15 CET (비로그인 공개 스캔)",
+    "new_uploads_since_2718": 0,
+    "youtube_latest": {
+      "video_id": "RRO_XuRETS8",
+      "title": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27T08:06:42+01:00",
+      "views_at_0303": 24,
+      "views_at_1801": 23,
+      "avg_view_percent_hq_1801": 55.8,
+      "prev_avg_view_percent": 69.9,
+      "zero_view": false
+    },
+    "platform_snapshot_0303": {
+      "youtube": {
+        "subscribers": 4,
+        "videos": 21,
+        "total_views": 8475,
+        "delta_since_1801": 4
+      },
+      "tiktok": {
+        "followers": 0,
+        "likes": 4,
+        "videos": 8,
+        "train_views": 90,
+        "zero_view_videos": [
+          "tt_parental_leave (12/21 업로드, 7일째 0)",
+          "tt_pharmacy_free (12/20 업로드, 8일째 0)"
+        ]
+      },
+      "instagram": {
+        "followers": 3,
+        "following": 9,
+        "posts": 25,
+        "new_reel_DhcWdDHqGdh": {
+          "likes": 0,
+          "comments_total": 1,
+          "viewer_comments": 0,
+          "views": null
+        }
+      },
+      "threads": {
+        "followers": 2,
+        "post_views": {
+          "DhcWtrJjfb-": 281,
+          "DhZzedcDbpZ": 45,
+          "DhXIvpfjedc": 31,
+          "DhT7yUJDVXu": 6,
+          "DhRXGJCjbP-": 18
+        },
+        "viewer_replies": 0
+      },
+      "naver_clip": {
+        "contents": 8,
+        "followers": 2
+      },
+      "linkedin": "authwall(비로그인 차단, null)",
+      "x": "빈 페이지(로그인 월, null)"
+    },
+    "followers_total_confirmed": 11,
+    "viewer_comments_total": 0,
+    "viewer_comments_note": "모든 '댓글 1'은 채널 자체 댓글/답글(YouTube 2건, IG 1건, Threads 4건) — 시청자 댓글 0건.",
+    "voice_v2_ab_test": {
+      "status": "no_upload_yet",
+      "test_video_uploaded": false,
+      "public_voice_feedback": 0,
+      "v2_1_viewed_percent": null,
+      "baseline_before_v2_1": {
+        "gVcZA1Dpt8Y": 69.9,
+        "RRO_XuRETS8": 55.8
+      }
+    },
+    "reward_analysis_provisional": {
+      "formula": "R = 0.25*S_hook + 0.25*S_retention + 0.20*S_viral + 0.20*S_follow + 0.10*S_comment · 0뷰 -20점",
+      "RRO_XuRETS8_youtube": {
+        "known_contribution": 17.44,
+        "max_possible": 62.44,
+        "note": "S_retention 69.75(55.8/80×100)만 확정, S_hook·S_viral null, S_follow 0, S_comment 0(자체 댓글 제외)"
+      },
+      "gVcZA1Dpt8Y_youtube_48h": {
+        "known_contribution": 21.84,
+        "max_possible": 66.84,
+        "note": "S_retention 87.38(69.9/80×100)"
+      },
+      "zero_view_penalties": [
+        {
+          "video_id": "tt_parental_leave",
+          "penalty": -20
+        },
+        {
+          "video_id": "tt_pharmacy_free",
+          "penalty": -20
+        }
+      ],
+      "verdict": "12/27 업로드 기차 지연 보상은 0뷰 아님(YouTube 24 · TikTok 90 · Threads 281조회). 48h 정식 판정은 12/29 08:06, 그 전에 HQ Viewed vs Swiped %·shares·saves 백필 필요."
+    },
+    "plan_review_cycle3": {
+      "verdict_summary": "v2.1 보이스·Track C CTA 모두 03:03 기준 미검증(업로드 0건). 12/28 Cycle 1(07:30)에 v2.1 첫 적용 1편 + Track C 5줄 캡션 1편을 분리 실행하고 Cycle 2(17:30)에서 분리 관찰 필요. v2.1은 '확정'이 아닌 '잠정 후보'로 표기.",
+      "recommended_revisions": [
+        "12/28 Cycle 1 필수 2건: v2.1 첫 적용 영상 1편 + Track C 5줄 캡션(맨 끝 1/2 선택지·고정 댓글) 1편 — 같은 편에 겹치지 말고 A/B로 분리",
+        "v2.1 '확정(9.0/10)' 표기 → '잠정 후보'로 수정 (v2.1 적용 Viewed% 0건)",
+        "기차 지연 보상: 24h(12/28 08:06) 1차 판정, 제목 교체 보류, 고정 댓글만 1/2 선택지로 즉시 교체",
+        "TikTok 0뷰 2편은 새 영상으로 리메이크 + 캡션 첫 줄 금지어 자동 점검",
+        "Threads를 조회수 계측 가능 채널로 승격(기차 281조회 > TikTok 90 > YouTube 24)",
+        "댓글 수는 채널 자체 댓글 제외한 '시청자 댓글'만 집계"
+      ]
+    },
+    "strategy_weights_update": {
+      "track_c_lever_weights_cycle4": [
+        {
+          "lever": "1,000뷰+ 검증 공식 주제(돈·벌금·0원 반전)",
+          "before": 0.25,
+          "after": 0.35
+        },
+        {
+          "lever": "첫 줄 정보 반전(Engagement Bait 0%)",
+          "before": 0.2,
+          "after": 0.15
+        },
+        {
+          "lever": "캡션 맨 끝 1/2 선택지 CTA + 자체 고정 댓글",
+          "before": 0.15,
+          "after": 0.2
+        },
+        {
+          "lever": "v2.1 고속 나레이션",
+          "before": 0.15,
+          "after": 0.1
+        },
+        {
+          "lever": "Threads 텍스트+숫자 카드",
+          "before": 0.1,
+          "after": 0.15
+        },
+        {
+          "lever": "프로필·바이오·아바타 통일",
+          "before": 0.15,
+          "after": 0.05
+        }
+      ],
+      "rl_reward_formula_notes": [
+        "가중치(0.25/0.25/0.20/0.20/0.10) 유지, S_comment·S_follow는 시청자 댓글·신규 팔로우만 반영",
+        "S_hook·S_viral null이면 0으로 치지 말고 미산정으로 표기 + HQ 백필",
+        "0뷰 -20점은 48h까지 0뷰 지속 시 확정(현재 TikTok 2편 유지)",
+        "제안: Viewed vs Swiped % 백필이 어려우면 S_hook 0.25→0.20, S_follow 0.20→0.25"
+      ]
+    },
+    "gmail_newer_than_1d": {
+      "count": 5,
+      "collab_or_viewer_inquiries": 0,
+      "note": "Google Family group 3건(12/27 21:04~21:12) + DealOase #9626 2건(12/27 12:23~12:26). 협업·시청자 문의 0건."
+    }
   }
 }
