@@ -151,6 +151,86 @@
   },
   {
     "platform": "youtube",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:33 CET YouTube 스캔: 03:20 이후 신규 업로드 1편 '독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건'(ClOT1NA0TjY, 22초, 2시간 전, 10뷰·좋아요 0·자체 고정 댓글 1). 채널 동영상 21 → 22편. 같은 영상이 TikTok·Instagram·Threads·X에 05:22~05:35 CET 동시 게시됨.",
+    "pain_point": "새 영상은 12/27 기차 영상의 질문형 제목 재업로드이지만, 5줄 캡션(맨 끝 1번/2번 숫자만 CTA)과 고정 댓글 선택지 CTA는 아직 적용되지 않았다. 자체 고정 댓글도 열린 질문('가장 길게 연착해 보신 경험은 몇 시간이었나요?')이라 댓글 전환 실험 표본은 여전히 0편.",
+    "lead_priority": "high",
+    "suggested_action": "Cycle 2(17:30)까지 조회가 붙으면 제목 유지, 설명 맨 끝 줄과 고정 댓글만 '1번/2번 숫자만' 선택지로 교체(재편집 불필요). 안 붙으면 제목·첫 줄 교체. 오늘 예정 '독일 퇴근 후 11시간 휴식'에는 Track C 안 A/B를 처음부터 적용.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:35 CET TikTok 신규 영상 7724205640251477270(05:22:50 CET, 22초, 캡션 '독일 기차 2시간 늦으면 반값 환급? … 여러분은 환급과 정시 중 뭐가 더 중요하세요?')이 업로드 약 2시간 12분 경과 시점 0회. 좋아요·댓글·저장·공유 모두 0. 프로필 videoCount 8 → 9.",
+    "pain_point": "기존 0뷰 2편(부모휴직·약국)에 이어 세 번째 0뷰 후보. 다만 2시간 경과 시점이라 아직 확정은 아니며, 전날 '기차' 영상은 첫 줄 Engagement Bait 없이 90뷰로 정상 노출됐던 것과 대조된다. 이번 캡션 첫 줄도 정보 문장이라 첫 줄 문제는 아님 → 업로드 직후 노출 지연 또는 0뷰 테스트 가능성.",
+    "lead_priority": "high",
+    "suggested_action": "Cycle 2(17:30)에서 즉시 재확인. 6시간에도 0회면 캡션 첫 줄·해시태그·영상 길이(22초)·표지 중 무엇이 0뷰 트리거인지 HQ 스튜디오/앱 상태로 백필하고, 48h까지 0뷰면 -20점. 같은 영상의 YouTube는 10뷰로 0뷰가 아님.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "instagram",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:35 CET Instagram /reels/ 탭에서 릴스별 조회수가 공개 확인됨: 신규 DheoZPOKwUV 114회(2시간) / DhUI5l8KzW2 122 / DhRzHQgqv-y 133 / DhMi6w3K4MH 123 / DhHlDq0Ks5n 123 / DhExo1nqL8Q 136 / DhCrez5qSsS 119 / 방학 DhZzMzGKeRV 4 / 보증금 DhXJMIsKEV7 4 / 12/27 기차 DhcWdDHqGdh 0.",
+    "pain_point": "이전 사이클에서 'IG 조회수 비공개(null)'로 기록했으나 /reels/ 탭에서 공개 조회수가 보인다. 12/27 기차 릴스가 0회인데 신규 기차 릴스는 2시간 만에 114회 — 같은 주제의 질문형 제목·재업로드가 IG에서 먼저 반응을 얻었다.",
+    "lead_priority": "medium",
+    "suggested_action": "IG 릴스 조회수를 매 사이클 /reels/ 탭에서 수집하도록 도구 경로에 반영. 신규 릴스 114회가 24h까지 유지·상승하는지 Cycle 2/3에서 기록.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "x",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:36 CET X @taeungpae가 비로그인으로 열람 가능(이전엔 빈 문서): 게시물 22개·팔로잉 24·팔로워 0. 신규 2137403711228149957(05:22 CET) 14뷰·자체 답글 1·좋아요 0. 23시간 전 글 2건은 텍스트 85뷰·동영상 117뷰(답글 0). 12/26 방학 32뷰, 12/25 보증금 38뷰.",
+    "pain_point": "X가 차단 목록에서 해제됐지만 표시 이름이 'TaeUng Pae'로 남아 브랜드 '투패 | 독일 vs 한국'과 불일치. 답글·좋아요는 전부 0~1 자체 답글 수준.",
+    "lead_priority": "medium",
+    "suggested_action": "X 표시 이름만 '투패 | 독일 vs 한국'으로 변경(프로필 편집, 외부 발송 아님). X 신규·기존 포스트 조회수를 매 사이클 기록. 23h 동영상 글 117뷰가 텍스트 85뷰보다 높음 → X에도 영상 첨부 유지.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:34 CET Threads 신규 포스트 DheMS4CjVdJ(2시간) 조회 2회·자체 고정 답글 1. 23시간 전 기차 포스트 DhcWtrJjfb-는 281 → 297조회(+16, 답글 0), 12/28 05:30 신규 글은 2조회에 그침.",
+    "pain_point": "같은 기차 주제라도 전날 글(297조회)은 확산됐는데 오늘 재업로드 글은 2조회로 초반이 매우 약함. 자체 고정 답글은 '덧붙이면…' 설명형이라 1/2 선택지 CTA가 아님.",
+    "lead_priority": "medium",
+    "suggested_action": "Threads 신규 글은 숫자 카드+한 줄 반전+판정 질문(1번/2번)으로 바꿔 재게시 검토. 오늘은 24h까지 추이만 관찰.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:36 CET 네이버 클립 @taeungpae: 콘텐츠 8건·팔로워 2명·팔로잉 0. 개별 조회수 최초 로드: 기차 0, 방학 3, 보증금 0, 돌봄 4, 운전면허 6, 층간소음 17, 부모휴직 1, 약국 1(합 32회). 신규 업로드 없음.",
+    "pain_point": "네이버 클립도 12/27 기차가 0회, 보증금 0회. 최고는 층간소음 17회, 운전면허 6회. 프로필 이름은 '투패'만이고 소개는 '매일 1가지 생활 비교…'로 다른 플랫폼 문구와 다르다.",
+    "lead_priority": "low",
+    "suggested_action": "네이버 클립 개별 조회수를 도구 수집 경로에 반영. 프로필 이름·소개 통일 여부는 사용자 판단으로 남김.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "linkedin",
+    "source_type": "launch_scan",
+    "raw_audience_quote": "07:36 CET https://www.linkedin.com/in/taeungpae/ → authwall(회원가입/로그인) 리다이렉트. 비로그인 확인 불가.",
+    "pain_point": "LinkedIn은 이번 사이클도 null(차단).",
+    "lead_priority": "low",
+    "suggested_action": "HQ ELDO 로그인 프로필로 LinkedIn 프로필 이름·소개·신규 글 백필.",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "conversion_audit",
+    "raw_audience_quote": "6/6 프로필 점검(07:33~07:36 CET): YouTube 구독자 4 · IG 팔로워 3 · Threads 2 · Naver Clip 2 · TikTok 0 · X 0 → 6개 플랫폼 합산 11명(03:03과 동일, 신규 팔로우 0건). 바이오·링크·아바타는 전 플랫폼 노출. 표시 이름은 YT/IG/Threads/TikTok '투패 | 독일 vs 한국', Naver Clip '투패', X 'TaeUng Pae'.",
+    "pain_point": "프로필 통일 이후에도 팔로우 0명 증가. 정확한 통일 브랜드 문구를 표시 이름에 쓴 플랫폼은 0/6이며, X만 이름 불일치가 남아 있다. 프로필 정리는 성장 레버라기보다 완료 조건이다.",
+    "lead_priority": "high",
+    "suggested_action": "X 표시 이름을 '투패 | 독일 vs 한국'으로 변경하고, 팔로우 전환은 4줄 고정 엔딩 + 맨 끝 1번/2번 선택지 CTA + 고정 댓글로만 검증한다(오늘 Track C 적용).",
+    "agent": "pickle",
+    "collected_at": "2026-12-28T07:40:00+01:00"
+  },
+  {
+    "platform": "youtube",
     "source_type": "comment_audit",
     "raw_audience_quote": "YouTube '기차 지연 보상'(RRO_XuRETS8) 댓글 1건 = @taeungpae 자체 댓글(18시간 전, 고정 아님, 좋아요 0): \"보충 메모: 왕복 티켓은 지연된 편도 절반 요금 기준으로 계산되고, 독일 철도 자체 파업은 불가항력이 아니라 보상 대상입니다. 가장 오래 기다려 본 기차 연착은 몇 분이었나요?\" · '방학 12주'(gVcZA1Dpt8Y) 댓글 1건도 @taeungpae 고정 자체 댓글(1일 전): \"참고로 독일은 16개 주(Bundesland)마다 방학 시작·종료 시기와 방학 돌봄 비용이 크게 다릅니다… 여러분 동네나 회사는 방학 돌봄이 어느 정도 지원되나요?\" → 12/27 시청자 댓글 0건.",
     "pain_point": "12/27 17:30 '댓글 1건'은 시청자 VOC가 아니라 채널 자체 댓글이었다. 자체 댓글도 열린 질문으로 끝나 1/2 선택지 CTA가 아니다. 시청자 댓글은 7개 플랫폼 모두 0건(Threads 4건·IG 1건도 전부 자체 답글/댓글).",
