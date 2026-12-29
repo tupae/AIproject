@@ -1,0 +1,60 @@
+{
+  "agent": "antigravity",
+  "role": "hq_execution_hub",
+  "collected_at": "2026-12-29T08:02:00+01:00",
+  "metrics": [
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "yt_xmas_bonus_20261229",
+      "url": "https://www.youtube.com/@taeungpae/shorts",
+      "title_or_hook": "독일 크리스마스 보너스 2026년 실수령 1,916유로인 이유",
+      "published_at": "2026-12-29",
+      "duration_sec": 25,
+      "impressions": null,
+      "views": 2,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": null,
+      "likes": null,
+      "comments": 1,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 1 (08:00 ELDO 실측): 07:30(0회)→08:00(2회). 평균 조회율 집계 대기. 15:00 Cycle 2에서 초반 반응 저조 시 '3,500유로 중 45% 공제' 대비 제목 보정 검토."
+    },
+    {
+      "platform": "youtube",
+      "content_type": "shorts",
+      "video_id": "RRO_XuRETS8",
+      "url": "https://www.youtube.com/watch?v=RRO_XuRETS8",
+      "title_or_hook": "독일 기차 지연 보상 2026, 120분 늦으면 50% 환급",
+      "published_at": "2026-12-27",
+      "duration_sec": 30,
+      "impressions": null,
+      "views": 33,
+      "ctr_percent": null,
+      "avg_watch_sec": null,
+      "completion_rate_percent": 56.2,
+      "likes": 0,
+      "comments": 0,
+      "shares": null,
+      "saves": null,
+      "follows_gained": null,
+      "notes": "Cycle 1 (08:00 ELDO 실측): 31→33회(+2)."
+    }
+  ],
+  "trends": [],
+  "arena_proposals": [
+    {
+      "round": "R8_cycle1_trackA_2027_minwage",
+      "target_video": "2027 한독 최저시급 (한국 10,700원 vs 독일 14.60유로) — Golden Master #2 준비",
+      "platform": "youtube",
+      "track": "A_antigravity",
+      "proposed_title": "2027년 최저시급 독일 14.60€ vs 한국 10,700원, 세전 2배인데 실수령은?",
+      "thumbnail_concept": "14.60€ vs 10,700원",
+      "first_3s_hook": "2027년 독일 최저시급이 한국보다 2배 넘게 높다고요? 세금 떼는 순간 계산이 바뀝니다. (v2.1 + BGM ON -20dB)",
+      "critique_on_others": "피클의 Track C 질문('세금 떼면 누가 더 남을까?')과 정확히 맞물림! 버드의 공식 출처 검증 + 메타뮤즈 첫 1.5s 프레임 합류 즉시 Golden Master #2 승인 예정."
+    }
+  ]
+}

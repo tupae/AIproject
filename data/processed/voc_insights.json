@@ -538,5 +538,115 @@
     "suggested_action": "HQ가 04:00 사이클에서 RRO_XuRETS8·gVcZA1Dpt8Y·TcxzD2D6CSs의 Studio 상세(Viewed vs Swiped %, 노출, CTR, 평균 시청시간, 좋아요·공유·저장)를 백필해 data/inbox/antigravity에 넣는다.",
     "agent": "pickle",
     "collected_at": "2026-12-28T03:16:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "07:35 CET 신규 업로드 1건: '독일 크리스마스 보너스 2026년 실수령 1,916유로인 이유'(og6Xh-y77iw, 20초, 약 07:08 CET = 27분 전). YouTube·Instagram·Threads·X·Naver Clip 5개 플랫폼 동시 업로드, TikTok 공개 그리드에는 없음(stats.videoCount 9→10).",
+    "pain_point": "Golden Master #1('11시간 휴식')은 여전히 미업로드인데, 승인된 적 없던 크리스마스 보너스 주제 쇼츠가 먼저 나갔다. 형식은 5줄 캡션·1/2 CTA 미적용(열린 질문 + 저장 유도), 고정 댓글도 선택지형 아님.",
+    "lead_priority": "high",
+    "suggested_action": "HQ 08:00에서 ① 11시간 휴식(Golden Master #1) 발사 일정 재확정 ② 크리스마스 보너스 영상의 설명 맨 끝·고정 댓글을 1번/2번 선택지형으로 교체(재편집 0) ③ R8 최저시급 발사 순서 확정. 3~6시간 반응은 14:30 Cycle 2에서 확인.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "22초 기차 리라이트 ClOT1NA0TjY 24h 판정(07:35, 약 26h13m): 공개 카운터 22뷰 — 22:00 HQ ELDO 23 → 07:35 22(공개 카운터 변동). 30초 원본 RRO_XuRETS8은 07:35 33뷰(21:41 27 → +6, 47h30m). 평균 조회율 22초 57.1% vs 30초 56.2%(HQ 22:00 실측).",
+    "pain_point": "24h 시점 22~23뷰로 교체 기준선(25뷰) 미달 — 리텐션 우위(+0.9~2.0%p)가 노출로 이어지지 않았다. 30초 원본은 47.5시간에 33뷰로 완만히 증가 중.",
+    "lead_priority": "high",
+    "suggested_action": "HQ 08:00에서 22초 제목 교체안('독일 기차 2시간 늦으면 반값 환급, 4유로 미만은 0원') 실행 여부 결정. 어느 쪽이든 설명 맨 끝·고정 댓글을 1번/2번 선택지 CTA로 교체(재편집 0). RRO_XuRETS8 48h 정산은 08:06.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "tiktok",
+    "source_type": "other",
+    "raw_audience_quote": "TikTok 07:36 CET: 그리드 8카드 그대로(22초 기차 0뷰 약 26h12m · 30초 90 · 방학 27 · 돌봄 80 · 운전면허 172 · 층간소음 154 · 부모휴직 0 · 약국 0). 그런데 stats.videoCount 21:39 9 → 10 (+1) — 공개 그리드에 안 보이는 영상이 2건(10-8)이 됐다.",
+    "pain_point": "TikTok 0뷰 3건 지속 + 새 영상 1건이 비공개/검수중/미노출 상태로 추정된다(비로그인 확인 불가). 계정 단위 노출 제한이면 새 업로드(크리스마스 보너스)도 0뷰가 될 수 있다.",
+    "lead_priority": "high",
+    "suggested_action": "ELDO TikTok 스튜디오에서 ① 0뷰 3건 상태(검수·제한·삭제) ② videoCount 10 중 그리드에 없는 2건 정체 확인. 72h 쿨다운(12/30 05:22) 유지, 22초는 48h(12/30 05:24) 0뷰면 -20 확정 후 삭제/비공개·리메이크.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "comment",
+    "raw_audience_quote": "신규 영상 og6Xh-y77iw 댓글 1 = @taeungpae 고정 자체 댓글(26분 전, 좋아요 0): \"참고로 3,500유로→1,916유로 수치는 … 독일에서 보너스 받아보신 분들은 체감 공제율이 어땠나요?\" → 시청자 댓글 0. Threads DhhZD1qDdzk 답글 1 = 자체 고정 답글 → 시청자 0. IG DhhZSZ2qnXt 댓글 1 = @tupae95 자체 댓글 → 시청자 0. X 최신 1 답글(자체 추정) → 시청자 0.",
+    "pain_point": "7개 플랫폼 통틀어 시청자 댓글 4일째 0건. 5줄 캡션 템플릿·맨 끝 1번/2번 선택지 CTA는 오늘 신규 영상에도 0/1 적용 — 실험(12/27~12/30) 마지막 날까지 미검증.",
+    "lead_priority": "high",
+    "suggested_action": "오늘 올라간 크리스마스 보너스 영상의 설명 맨 끝 줄과 고정 댓글을 1번/2번 선택지형으로 즉시 교체(예: '1번 세금 공제가 아깝다 / 2번 보너스 없는 게 아깝다 — 숫자만'). R8 최저시급에는 Cycle 1 Track C 5줄 캡션·선택지 고정 댓글을 그대로 적용.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "팔로워(07:37): YouTube 구독자 4 · Instagram 3 · Threads 2 · Naver Clip 3 · TikTok 0 · X 0 → 합산 12명(21:42 대비 변동 0). YouTube 23편 합 8,515뷰(21:42 8,506 → +9, 신규 1편 0뷰 포함). Naver Clip 합 38(37 → +1).",
+    "pain_point": "신규 업로드 직후라 팔로우 전환 0 지속. 크리스마스 보너스 영상에도 4줄 고정 엔딩 팔로우 CTA는 없어 보인다(설명 끝 = 열린 질문 + 저장 유도).",
+    "lead_priority": "high",
+    "suggested_action": "모든 신규 업로드에 4줄 고정 엔딩 팔로우 CTA + 5줄 캡션 템플릿을 실제 적용하고 24h 신규 팔로우를 기록.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "threads",
+    "source_type": "other",
+    "raw_audience_quote": "Threads DhhZD1qDdzk(26분): '조회 5회' · 답글 1(자체 고정). 어제 DheMS4CjVdJ는 16시간에 13조회였고 12/27 기차 글 DhcWtrJjfb-는 1일에 301조회였다.",
+    "pain_point": "신규 크리스마스 보너스 글은 초기 5조회로, 12/27 기차 글(301조회) 같은 '숫자 카드+한 줄 반전' 확산이 아직 없다.",
+    "lead_priority": "medium",
+    "suggested_action": "글은 이미 형식(숫자 3,500→1,916 + 질문)으로 나갔으니 3~6시간 뒤 조회를 Cycle 2에서 기록. R8 최저시급 Threads 글은 12/27 기차 글처럼 숫자 카드 1장 + 1번/2번 판정 질문으로 발행.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "x",
+    "source_type": "other",
+    "raw_audience_quote": "X 07:36: 게시물 24(21:41 22 → +2)·팔로잉 24·팔로워 0. 최신 크리스마스 보너스 영상 26분 4조회·1답글·좋아요 0. 12/27 텍스트 글 93조회(88 → +5)가 여전히 최고, 12/27 영상 122(+3), 12/28 영상 22(+1). 표시 이름 'TaeUng Pae' 그대로.",
+    "pain_point": "X 표시 이름 통일 미완. 텍스트 글(93조회)이 신규 영상 글(4조회, 초기)보다 확산이 좋다.",
+    "lead_priority": "medium",
+    "suggested_action": "X 표시 이름 'TaeUng Pae' → '투패 | 독일 vs 한국' 변경 확인. R8 최저시급은 텍스트 1포스트(숫자 대비 + 1번/2번 질문 맨 끝)로 발행.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "instagram",
+    "source_type": "other",
+    "raw_audience_quote": "Instagram 07:35: 팔로워 3·팔로우 9·게시물 27(21:42 26 → +1). 신규 릴스 DhhZSZ2qnXt 0뷰(28분) · 기존 DheoZPOKwUV 116 · DhcWdDHqGdh 2 · DhZzMzGKeRV 4 · DhXJMIsKEV7 4 — 기존 릴스 변동 0.",
+    "pain_point": "신규 릴스 초기 0뷰(가부호). IG는 12/28 22초 기차 릴스가 116조회로 채널 내 최고 수요를 보여준 플랫폼.",
+    "lead_priority": "medium",
+    "suggested_action": "크리스마스 보너스 릴스 3~6시간 조회를 Cycle 2에서 기록. IG 캡션 첫 줄 숫자 훅·저장 유도는 이미 적용 — 맨 끝 1/2 선택지 CTA만 추가 교체.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "naver_clip",
+    "source_type": "other",
+    "raw_audience_quote": "Naver Clip 07:37: 콘텐츠 9(8 → +1)·팔로워 3 유지. 신규 크리스마스 보너스 00:20 0뷰(21분 전). 조회 합 38(37 → +1, 층간소음 20→21). 기차 0·보증금 0 지속.",
+    "pain_point": "새 클립 형식은 좋지만 기차(0뷰 2일)·보증금(0뷰 3일)은 여전히 0뷰 고착.",
+    "lead_priority": "medium",
+    "suggested_action": "기차·보증금 클립 제목을 검색형 숫자·반전 제목으로 교체. Naver Clip은 2027 최저시급 검색 수요가 큰 채널(버드 트렌드) — R8 발행 시 '한국 10,700원 vs 독일 14.60유로' 검색형 제목 사용.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "linkedin",
+    "source_type": "outreach",
+    "raw_audience_quote": "Gmail tupae95@gmail.com after:2026/12/28 4건: 07:29 Globus Baumarkt 20% 할인 프로모션(신규) · 12/28 20:18 DHL 'Ihre KAMAELOT UG Sendung ist unterwegs' · 12/28 18:33 본인 발신 '서른의 지도는 구겨졌지만'(4메시지) · 12/28 16:39 DealOase #9626 발송. 협업·시청자 문의 0건. LinkedIn은 07:37 authwall 차단(null).",
+    "pain_point": "X·LinkedIn은 비로그인 확인 불가(LinkedIn authwall). Gmail 문의·협업 메일 없음.",
+    "lead_priority": "low",
+    "suggested_action": "HQ ELDO 로그인 프로필로 LinkedIn 프로필·신규 글 반응 백필. Gmail 문의 0건 — 별도 응대 없음.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
+  },
+  {
+    "platform": "youtube",
+    "source_type": "other",
+    "raw_audience_quote": "보이스 v2.1 VOC(07:37): 21:42 이후 신규 업로드 1건(크리스마스 보너스 20초, 07:08 CET) — 보이스 버전은 공개 화면·HQ 인박스 문서에 표기 없음(null). 속도·전달력 시청자 반응 0건(시청자 댓글 0).",
+    "pain_point": "v2.1은 4일째 '잠정 후보' — v2.1 적용이 확인된 영상 0편. 새 20초 파일도 v2.1 여부 미표기라 3~6시간 Viewed%가 나와도 v2.1로 귀속 불가.",
+    "lead_priority": "high",
+    "suggested_action": "HQ가 업로드 문서에 파일별 보이스 버전(예: v2.1)을 명시하도록 규칙화. 보이스 버전이 표기된 첫 영상이 나오면 방학 69.9%·기차 56.2%·22초 57.1% 대조표로 비교.",
+    "agent": "pickle",
+    "collected_at": "2026-12-29T07:37:00+01:00"
   }
 ]
