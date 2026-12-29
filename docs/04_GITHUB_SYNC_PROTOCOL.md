@@ -1,47 +1,35 @@
-# 04. GitHub 동기화 프로토콜 (`https://github.com/tupae/AIproject.git`)
+# 04. 토큰 절감형 동기화 & 블라인드 테스트 프로토콜 (`ELDO Desktop + AKAR` 메인)
 
-3개 에이전트 모두 **7개 플랫폼 전체**를 다루지만, GitHub 충돌(Merge Conflict)을 0%로 막기 위해 **에이전트별 전용 Inbox 폴더**에 제출하고 **본사(안티그래비티)가 통합·판정**합니다.
-
----
-
-## 0. 에이전트별 GitHub 자동 동기화 체계 (완전 자동 모드 활성화 ✅)
-
-세 에이전트 모두 GitHub(`https://github.com/tupae/AIproject.git`) 직접 읽기·쓰기가 연결되어 **사용자 수동 복붙 없이 완전 자동 동기화**로 동작합니다.
-
-- **🏢 안티그래비티 (본사 / 로컬)**: 엘도 브라우저(ELDO Browser) 메인 프로필 + 로컬 `git` (`scripts/sync_github.sh`)로 스튜디오 비공개 지표 수집·병합·CTR 분석·스코어보드 판정·Push 총괄.
-- **🎨 메타뮤즈 (크리에이티브 디렉터)**: GitHub 직접 연결로 `reports/action_queue.md`·`config/channels.json` 자동 열람 → 결과물을 `data/inbox/metamuse/YYYY-MM-DD_metamuse_sync.json`에 직접 커밋(또는 Issue 제출).
-- **🤝 피클 (프론트엔드 / 고객 접점)**: GitHub 직접 연결로 `reports/action_queue.md`·`config/channels.json` 자동 열람 → 결과물을 `data/inbox/pickle/YYYY-MM-DD_pickle_sync.json`에 직접 커밋(또는 Issue 제출).
+> 최종 업데이트: **2026-12-29 13:47 (대표님 지시 — GitHub 대용량 JSON 동기화 토큰 과다 → `ELDO Desktop + AKAR` 단일 채널로 전환 ✅)**
 
 ---
 
-## 1. 폴더 소유권 (충돌 방지 원칙)
+## 1. 새로운 핵심 운영 원칙 (토큰 90%+ 절감!)
 
-| 에이전트 | 포지션 | 쓰기 경로 (Write) | 읽기 경로 (Read) |
-|---|---|---|---|
-| **메타뮤즈** | 크리에이티브 디렉터 | `data/inbox/metamuse/YYYY-MM-DD_metamuse_*.json` | `config/channels.json`, `reports/*` |
-| **피클** | 프론트엔드 / 고객 접점 | `data/inbox/pickle/YYYY-MM-DD_pickle_*.json` | `config/channels.json`, `reports/*` |
-| **안티그래비티** | 본사 / 실행 엔진 & 통합 허브 | `data/processed/*`, `reports/*`, `docs/*`, `scripts/*` | 전체 저장소 |
-
----
-
-## 2. 동기화 3가지 방법
-
-1. **방법 A (권장 · 완전 자동)**: GitHub 웹에서 자기 전용 `data/inbox/<agent>/` 폴더에 `YYYY-MM-DD_<agent>_sync.json` 신규 파일 추가 커밋 (기존 파일 삭제·수정 금지)
-2. **방법 B (안전 · Issue 기반)**: GitHub Issue 등록 (제목: `[SYNC][metamuse] YYYY-MM-DD` 또는 `[SYNC][pickle] YYYY-MM-DD`, 본문에 JSON 붙여넣기) → 안티그래비티가 병합 후 Close
-3. **방법 C (Day 1 초기 복붙)**: 채팅창 JSON 출력 → 안티그래비티에 전달 → 안티그래비티가 `data/inbox/` 저장 및 GitHub Push
+- **기존 문제**: 4개 에이전트가 하루 3회씩 1,500~2,400줄 JSON을 GitHub에 올리고 읽으면서 **토큰 사용량 폭증 + GitHub Allow 반복 발생**.
+- **신규 방식 (메인)**: **`ELDO Desktop (cab.mjs desktop)` + `AKAR (127.0.0.1:8795)`** 단일 채널!
+  - **GitHub Allow 0회**, 상시 로그인, **~550 토큰/회**
+  - **GitHub(`tupae/AIproject`)**은 이제 **핵심 요약·정책·최종 스냅샷 보관용(Archive)**으로만 사용 (대용량 일일 JSON 업로드 중단!)
 
 ---
 
-## 3. 매 작업 전 필독 URL (전 에이전트 공통)
-- 오늘의 미션 보드: `https://github.com/tupae/AIproject/blob/main/reports/action_queue.md`
-- 3-에이전트 A/B/C 경쟁 스코어보드: `https://github.com/tupae/AIproject/blob/main/reports/arena_scoreboard.md`
-- 7개 플랫폼 통합 성과 리포트: `https://github.com/tupae/AIproject/blob/main/reports/latest_report.md`
-- 7개 플랫폼 마스터 설정: `https://github.com/tupae/AIproject/blob/main/config/channels.json`
+## 2. 에이전트별 실행 규격 (AKAR `블라인드 테스트 ELDO Desktop 운영 규격` 기준)
 
----
+### 🎨 MetaMuse (`com.meta.endo` · `/Applications/Muse.app`)
+- 입력: `textbox "Message"` (`fill @eN`) → `button "Send"` (`click @eN --confirm`)
+- 우측 Approvals 패널이 열려 있으면 `button "Close panel"` 먼저 클릭
+- 응답 회수: **단일 ```` ```json ```` 코드블록 강제** → **`button "Copy code"`** 클릭 후 클립보드 JSON의 `"text"` 필드 언랩 (약 8~14초, 절단 0%)
 
-## 4. 안티그래비티 원클릭 동기화
-```bash
-cd /Users/taeung.pae/Documents/AI개발팀/AIproject
-./scripts/sync_github.sh
-```
+### 🤝 Pickle (`com.pickle.desktop` · `/Applications/Pickle.app`)
+- 앱 깨우기: `open -b com.pickle.desktop` + `cab desktop open com.pickle.desktop` (2초 대기)
+- **반드시 `button "Chat"` (1:1 채팅 탭)** 클릭 *(My Pickle 클릭 금지 — 채팅 이탈)*
+- 입력: `textbox "Ask 피클"` (`fill @eN`) → 전송 버튼 또는 `press return --app Pickle`
+- 타임아웃/한도 보호: `timeout 90s`, **한도 초과(`quota_skipped`) 시 재시도 0회 즉시 `PASS_FALLBACK`**
+
+### 🐦 NAVER Bird (웹/모바일)
+- 데스크톱 앱이 없으므로 **필요한 시즌 키워드/트렌드 브리핑만 경량 5~10줄 JSON**으로 전달 (대용량 파일 업로드 금지)
+
+### 🏢 안티그래비티 (HQ · 메인 오케스트레이터)
+- 스크립트: `/Users/taeung.pae/Documents/TUpreneur/비주얼바이브코딩/daily-video-posting-v2/scripts/blind_gate.py` (`recall / run / record / feedback`)
+- **비한도 실패 복구 규칙**: 미연결·타임아웃 발생 시 AKAR에서 해결책 조회 → **딱 1회 재시도** → 실패 시 `PASS_FALLBACK` + 새 원인을 AKAR `trajectory`에 기록
+- **블라인드 게이트**: 영상 완성(Step 5) 직후 1회 채점 → **`8.5/10` 미만 또는 `kill=true`**일 때만 1회 부분 보완(`out/film_v1_before_blind.mp4` 백업) → **AKAR `record`** → 크로스포스팅 진행
