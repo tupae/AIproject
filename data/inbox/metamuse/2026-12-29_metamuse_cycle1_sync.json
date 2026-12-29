@@ -1,0 +1,157 @@
+{
+  "agent": "metamuse",
+  "role": "creative_director",
+  "track": "B",
+  "cycle": "2026-12-29_cycle1_0730",
+  "collected_at": "2026-12-29T07:30:00+01:00",
+  "brand": "투패 | 독일 vs 한국 현실 반전",
+  "mission": "2027 한독 최저시급 (10,700원 vs 14.60유로) 첫 1.5초 시각 충돌 스토리보드 + 3단어 썸네일 (Track B, Golden Master #2 후보)",
+  "source_files": [
+    "config/channels.json",
+    "reports/action_queue.md (2026-12-28 22:03 Cycle 3)",
+    "reports/arena_scoreboard.md (2026-12-28 22:00)",
+    "reports/latest_report.md (2026-12-28 22:01)",
+    "data/processed/all_videos.csv (2026-12-28 22:02 snapshot)"
+  ],
+  "fact_guardrail": "10,700원/14.60유로는 HQ action_queue 제공 수치이며 버드의 공식 출처(한국 최저임금위원회·독일 Mindestlohnkommission/BMAS) 최종 검증 대기 상태. 검증 전 단정 금지, 세전(gross) 기준 명시, 환율 환산·세후 실수령액은 검증된 기준 없이 화면에 숫자로 박지 않는다. '세금 떼면?'은 질문형으로만 사용.",
+  "metrics": [
+    {
+      "platform": "youtube_channel",
+      "viewed_vs_swiped_pct": 47.8,
+      "target_pct": 65,
+      "s_hook_score": 63.7,
+      "s_follow_score": 12.8,
+      "s_comment_score": 0.0,
+      "valid_views_28d": 3500,
+      "note": "arena_scoreboard 2026-12-28 22:00 실측. 65%+ 돌파 1순위"
+    },
+    {
+      "platform": "youtube",
+      "title": "독일 기차 지연 보상 2026년 2시간 늦으면 반값 환급? 반전 조건",
+      "duration_sec": 22,
+      "views": 23,
+      "avg_view_pct": 57.1,
+      "viewed_vs_swiped_pct": null,
+      "note": "30초 원본 56.2% 대비 +0.9%p. 짧은 컷+숫자 선행이 retention에 유리하다는 근거"
+    },
+    {
+      "platform": "tiktok",
+      "zero_view_count": 3,
+      "penalty_points": -20,
+      "note": "72시간 동일 주제 쿨다운 준수. 최저시급은 기차와 다른 축이라 쿨다운 비충돌"
+    },
+    {
+      "platform": "private_metrics",
+      "viewed_vs_swiped_per_video": null,
+      "ctr_pct": null,
+      "impressions": null,
+      "note": "로그인 필요 비공개 수치 null 유지, 추정 금지"
+    }
+  ],
+  "trends": [
+    {
+      "trend": "신년 최저시급 시즌 선점 (Golden Master #2 후보)",
+      "evidence": "action_queue: 버드 발굴 2027 한독 최저시급, 12/29 08:00 HQ 품질 게이트 8.5/10+ 심사 예정",
+      "implication": "1월 1일 시행 전후 검색 수요 피크. 첫 프레임에서 두 숫자를 설명 없이 충돌시켜 S_hook 방어"
+    },
+    {
+      "trend": "숫자 대비형 훅이 채널 내 검증됨",
+      "evidence": "all_videos.csv: 지하철 벌금 9만 원 1.2천회, 공병 375원 vs 0원 1.2천회, 일요일 휴무 1.2천회, 운전면허 70만 vs 500만 607회",
+      "implication": "10,700 vs 14.60도 같은 문법. 단, 단위(원 vs 유로)가 달라 '어느 쪽이 큰가' 궁금증이 추가 동력"
+    },
+    {
+      "trend": "세전/세후 반전이 댓글 논쟁 축",
+      "evidence": "action_queue 지시 자체가 '14.60€ → 세금 떼면?' 구도",
+      "implication": "독일 세금·사회보험 공제를 질문으로 열어 S_comment를 만들되, 실수령 단정은 검증 후로 미룸"
+    }
+  ],
+  "arena_proposals": [
+    {
+      "id": "B_cycle1_minimum_wage_main",
+      "track": "B",
+      "target": "Golden Master #2 후보 2027 한독 최저시급 메인안",
+      "title": "2027 최저시급 한국 10,700원 vs 독일 14.60유로, 세금 떼면 누가 이길까?",
+      "thumbnail_3words": "10,700 vs 14.60",
+      "thumbnail_alt_3words": "세금 떼면 역전?",
+      "first_1_5s_storyboard": [
+        {
+          "t": "0.0-0.5s",
+          "visual": "검은 화면 좌우 분할. 왼쪽 한국 편의점 시급표 클로즈업 위에 화면 폭 45% 크기의 '10,700원' 스탬프, 오른쪽 독일 급여명세서(Lohnabrechnung) 위에 '14.60€' 스탬프가 동시에 쾅 찍힘. 설명 자막 없음, 숫자 두 개만.",
+          "audio": "스탬프 타격음 2회 + BGM 초침 시작 (-20dB)"
+        },
+        {
+          "t": "0.5-1.0s",
+          "visual": "가운데 'VS'가 번개처럼 갈라지며 등장, 두 숫자가 서로를 향해 5%씩 커짐. 하단에 작게 '2027 · 세전 기준'만 표기해 사실 가드 확보.",
+          "audio": "시그니처 보이스 v2.1 첫 마디 '2027년, 최저시급 대결입니다'"
+        },
+        {
+          "t": "1.0-1.5s",
+          "visual": "오른쪽 14.60€ 아래로 붉은 가위/공제 바가 내려오며 숫자 일부가 잘려나가는 모션, 자막 한 줄 '그런데 독일은 세금 떼면?' + 물음표가 화면 중앙에 크게. 잘린 뒤 숫자는 보여주지 않음(검증 전 단정 금지 + 궁금증 유지).",
+          "audio": "반전 직전 0.3s 뮤트 후 피치카토 한 음"
+        }
+      ],
+      "visual_specs": "세로 9:16, 숫자는 상단 15%·하단 25% 안전영역 제외 중앙 배치, 썸네일 3단어 이하 고대비 흰/노랑, 국기 이모지·얼굴 장식 제거, 무음에서도 '두 숫자 대결+세금 반전'이 읽혀야 함",
+      "hook_formula": "[10,700원 vs 14.60유로 숫자 혜택]+[그런데]+[세금 떼면 역전? 반전]",
+      "fact_basis": "수치는 HQ 제공·버드 공식 검증 대기. 화면 표기는 '2027·세전 기준'으로 한정, 세후 실수령·환율 환산액은 검증 완료 후 본문에서만 제시",
+      "audio": "시그니처 보이스 v2.1 + BGM ON -20dB 초침/피치카토, 반전 전 0.3s 뮤트",
+      "caption_first_line": "2027 최저시급 한국 10,700원 vs 독일 14.60유로, 세전 기준 대결입니다",
+      "caption_last_line": "1번 독일 14.60유로가 이긴다 / 2번 세금 떼면 한국이 낫다 — 숫자만 남겨주세요",
+      "quality_gate_self_score": 8.8,
+      "predicted_R_components": {
+        "S_hook": 86,
+        "S_retention": 76,
+        "S_viral": 72,
+        "S_follow": 60,
+        "S_comment": 66
+      },
+      "predicted_R": 73.5,
+      "raises": "S_hook (47.8→65%+ 1순위), 보조 S_comment (세전/세후 논쟁)"
+    },
+    {
+      "id": "B_cycle1_minimum_wage_alt",
+      "track": "B",
+      "target": "썸네일/오프닝 A/B 대안 (월급 봉투 버전)",
+      "title": "독일 최저시급 14.60유로, 월급 봉투 열면 왜 얇아질까?",
+      "thumbnail_3words": "봉투가 얇다",
+      "first_1_5s_storyboard": [
+        {
+          "t": "0.0-0.5s",
+          "visual": "두꺼운 월급 봉투가 화면 중앙에 떨어지며 '14.60€' 도장, 옆에 한국 봉투 '10,700원'이 나란히 놓임",
+          "audio": "봉투 낙하음 + 초침"
+        },
+        {
+          "t": "0.5-1.0s",
+          "visual": "독일 봉투가 열리며 지폐 대신 공제 항목 종이(세금·보험 아이콘만, 금액 없음)가 쏟아짐",
+          "audio": "보이스 v2.1 '그런데 독일 봉투는요'"
+        },
+        {
+          "t": "1.0-1.5s",
+          "visual": "봉투가 종잇장처럼 얇아지는 모션 + 자막 '세금 떼면 얼마 남을까?'",
+          "audio": "0.3s 뮤트 후 피치카토"
+        }
+      ],
+      "visual_specs": "메인안과 동일 안전영역. 금액 단정 없이 아이콘으로만 공제 표현",
+      "hook_formula": "[14.60유로 혜택]+[그런데]+[봉투가 얇아지는 반전]",
+      "fact_basis": "공제 항목·금액은 버드/HQ 검증 후 본문에서만. 오프닝은 질문형 유지",
+      "audio": "시그니처 보이스 v2.1 + BGM ON -20dB, 반전 전 0.3s 뮤트",
+      "caption_first_line": "독일 최저시급 14.60유로, 세전과 세후는 다른 얘기입니다",
+      "caption_last_line": "1번 그래도 독일 / 2번 한국이 낫다 — 숫자만 남겨주세요",
+      "quality_gate_self_score": 8.5,
+      "predicted_R_components": {
+        "S_hook": 80,
+        "S_retention": 74,
+        "S_viral": 68,
+        "S_follow": 58,
+        "S_comment": 64
+      },
+      "predicted_R": 70.1,
+      "raises": "S_retention (봉투 모션으로 시선 고정), 보조 S_hook"
+    }
+  ],
+  "red_team_notes": [
+    "환율 환산으로 '독일이 N배'라고 박으면 환율 기준일 공격을 받음. 환산 시 기준일·출처를 캡션에 명시하거나 환산 자체를 본문 후반으로 미룰 것",
+    "한국 10,700원은 2027년 적용 수치인지, 독일 14.60유로는 2027년 1월 시행분인지 버드 검증 결과가 나오기 전 제목 확정 금지. 검증 실패 시 숫자만 교체하면 되는 구조로 설계함",
+    "최저시급은 정치 논쟁으로 번지기 쉬움. 캡션 첫 줄 참여유도 금지 원칙 유지, 선택지는 맨 끝 줄에만",
+    "TikTok 0뷰 3건·72h 쿨다운 중이므로 기차 소재 재사용 없이 최저시급 축으로 분리 업로드 권장"
+  ]
+}
