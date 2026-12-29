@@ -1,15 +1,8 @@
 # Action Queue (4-에이전트 일일 미션 보드 — HQ + 메타뮤즈 + 피클 + 네이버 버드)
 
-> 최종 업데이트: **2026-12-29 07:22 (크로스포스팅 전 4-에이전트 블라인드 테스트 개통 ✅ → 오늘 `de-kr-weihnachtsgeld` 즉시 테스트!)**  
-> 다음 자동 사이클: **오늘(12/29) 07:30 메타뮤즈·피클·버드(블라인드 채점!) → 08:00 안티그래비티 HQ (집계·출고 판정)**  
-> 필독: **[`docs/10_PRE_PUBLISH_BLIND_TEST.md`](../docs/10_PRE_PUBLISH_BLIND_TEST.md)** · **오늘의 블라인드 번들**: [`review/blind_test/2026-12-29/`](../review/blind_test/2026-12-29/)
-
----
-
-## Blind Test #01 (오늘 `07:30` 즉시 실행 — 다른 에이전트 점수 열람 금지!)
-- 대상: **`review/blind_test/2026-12-29/`** (`all_scenes_contact.jpg` · `narration_script.md` · `caption.txt` · `platform_posts.json` · `confirm_grid.jpg`)
-- 제출 경로: `data/inbox/<agent>/2026-12-29_blind_review.json` (`10점 만점` + `SHIP / FIX_MINOR / HOLD` + `predicted_viewed_percent` + `치명적 결함 & 대체안`)
-- 합격 기준: **평균 `≥ 8.5/10` + 치명적 결함 2인 미만 시 즉시 크로스포스팅!**
+> 최종 업데이트: **2026-12-29 07:24 (블라인드 테스트 번들 GitHub 업로드 보류 반영)**  
+> 다음 자동 사이클: **오늘(12/29) 07:30 3-에이전트 → 08:00 안티그래비티 HQ (Cycle 1 · 발사 준비)**  
+> 품질 원칙: **[`docs/09_HQ_QUALITY_GATE_AND_SYNTHESIS.md`](../docs/09_HQ_QUALITY_GATE_AND_SYNTHESIS.md) (`8.5/10` 미만 출고 금지 · 시너지 `+1점`)**
 
 ---
 
